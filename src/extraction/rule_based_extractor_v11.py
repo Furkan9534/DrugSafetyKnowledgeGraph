@@ -551,6 +551,86 @@ def test_nervous_system_overlap():
 
     print("Total detected:", len(positions))
 
+def test_adverse_reaction_section_mapping():
+
+    test_text = """
+    GASTROINTESTINAL: nausea, vomiting.
+    CENTRAL NERVOUS SYSTEM: headache, dizziness.
+    """
+
+    repeated_text = """
+    GASTROINTESTINAL: nausea, vomiting.
+    CENTRAL NERVOUS SYSTEM: nausea, headache.
+    """
+
+    repeated_nausea = find_adverse_reaction_occurrences(
+        repeated_text,
+        "nausea"
+    )
+
+    after_section = find_adverse_reaction_occurrences(
+        "GASTROINTESTINAL: vomiting. Nausea was reported.",
+        "Nausea"
+    )
+
+    next_section = find_adverse_reaction_occurrences(
+        "GASTROINTESTINAL: nausea. "
+        "CENTRAL NERVOUS SYSTEM: headache.",
+        "headache"
+    )
+
+    missing_reaction = find_adverse_reaction_occurrences(
+        test_text,
+        "chest pain"
+    )
+
+    before_section = find_adverse_reaction_occurrences(
+        "Nausea was reported. GASTROINTESTINAL: vomiting.",
+        "Nausea"
+    )
+
+    nausea = find_adverse_reaction_occurrences(
+        test_text,
+        "nausea"
+    )
+
+    headache = find_adverse_reaction_occurrences(
+        test_text,
+        "headache"
+    )
+
+    print("\nADVERSE REACTION SECTION MAPPING TEST")
+    print("=" * 60)
+
+    print("Nausea section:", nausea[0]["section"])
+    print("Headache section:", headache[0]["section"])
+    print(
+        "Reaction before section:",
+        before_section[0]["section"]
+    )
+    print("\nRepeated reaction test:")
+
+    for item in repeated_nausea:
+        print(
+            "Reaction:", item["reaction"],
+            "| Section:", item["section"]
+        )
+
+    print("Total occurrences:", len(repeated_nausea))
+    print("\nReaction after section test:")
+    print(
+        "Reaction after section:",
+        after_section[0]["section"]
+    )
+    print("\nNext section boundary test:")
+    print(
+        "Headache section:",
+        next_section[0]["section"]
+    )
+    print("\nMissing reaction test:")
+    print("Occurrences:", len(missing_reaction))
+    print("Result:", missing_reaction)
+
 def audit_all_fda_adverse_sections():
     with open(
         PASSAGES_FILE,
@@ -1958,3 +2038,5 @@ def test_v11_real_fda_passage():
 if __name__ == "__main__":
     audit_all_fda_adverse_sections()
     test_nervous_system_overlap()
+    test_adverse_reaction_section_mapping()
+    main()

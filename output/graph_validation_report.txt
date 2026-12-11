@@ -1,0 +1,34 @@
+========== KNOWLEDGE GRAPH VALIDATION ==========
+Total nodes: 394
+Total edges: 324
+
+Node types:
+Disease: 7
+Drug: 237
+Manufacturer: 136
+SideEffect: 14
+
+Relationship types:
+CAUSES: 15
+MANUFACTURED_BY: 300
+TREATS: 9
+
+Provenance checks:
+Node stable IDs checked.
+Node source_label_id checked.
+Node source_label_ids checked.
+Edge source_label_id checked.
+
+Duplicate analysis:
+Exact duplicate relationships: 0
+Repeated logical fact groups across records: 35
+Additional repeated facts across records: 63
+
+Graph structure:
+Isolated nodes: 0
+Weakly connected components: 135
+
+Errors: 0
+Warnings: 0
+
+VALIDATION PASSED

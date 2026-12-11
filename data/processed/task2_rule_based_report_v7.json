@@ -1,0 +1,39 @@
+{
+    "version": "V7",
+    "total_passages": 6530,
+    "total_drug_aliases": 186,
+    "conflicting_aliases": [],
+    "total_candidates": 3135,
+    "unique_products": 11,
+    "candidates_by_relation": {
+        "TREATS": 286,
+        "CAUSES": 1848,
+        "INTERACTS_WITH": 1001
+    },
+    "candidates_by_field": {
+        "indications_and_usage": 286,
+        "adverse_reactions": 1848,
+        "drug_interactions": 1001
+    },
+    "candidates_by_review_status": {
+        "PENDING": 1899,
+        "MANUAL_REVIEW": 1236
+    },
+    "adverse_evidence_context": {
+        "UNSPECIFIED_CONTEXT": 707,
+        "STRONG_CONTEXT": 1140,
+        "WEAK_CONTEXT": 1
+    },
+    "interaction_evidence_scope": {
+        "DRUG_CLASS_GENERAL": 513,
+        "DRUG_SPECIFIC": 488
+    },
+    "attributed_component_counts": {
+        "NAPROXEN": 4
+    },
+    "filtered_self_interaction_mentions": 1900,
+    "unique_candidate_ids": 3135,
+    "evaluation_status": "NOT_EVALUATED",
+    "review_status": "PENDING",
+    "adverse_reaction_semantics": "Reported adverse reaction in FDA labeling; not proof of causality."
+}

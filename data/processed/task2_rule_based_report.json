@@ -1,0 +1,18 @@
+{
+    "total_passages": 6530,
+    "total_drug_aliases": 186,
+    "total_candidates": 4831,
+    "candidates_by_relation": {
+        "TREATS": 288,
+        "CAUSES": 1848,
+        "INTERACTS_WITH": 2695
+    },
+    "candidates_by_field": {
+        "indications_and_usage": 288,
+        "adverse_reactions": 1848,
+        "drug_interactions": 2695
+    },
+    "unique_candidate_ids": 4831,
+    "evaluation_status": "NOT_EVALUATED",
+    "review_status": "PENDING"
+}

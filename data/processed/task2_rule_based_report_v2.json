@@ -1,0 +1,29 @@
+{
+    "total_passages": 6530,
+    "total_drug_aliases": 186,
+    "conflicting_aliases": [],
+    "total_candidates": 3532,
+    "candidates_by_relation": {
+        "TREATS": 320,
+        "CAUSES": 2102,
+        "INTERACTS_WITH": 1110
+    },
+    "candidates_by_field": {
+        "indications_and_usage": 320,
+        "adverse_reactions": 2102,
+        "drug_interactions": 1110
+    },
+    "candidates_by_normalization_status": {
+        "MAPPED": 3496,
+        "MANUAL_REVIEW": 36
+    },
+    "candidates_by_review_status": {
+        "PENDING": 3496,
+        "MANUAL_REVIEW": 36
+    },
+    "filtered_self_interaction_mentions": 2121,
+    "unique_candidate_ids": 3532,
+    "evaluation_status": "NOT_EVALUATED",
+    "review_status": "PENDING",
+    "adverse_reaction_semantics": "Reported adverse reaction in FDA labeling; not proof of causality."
+}

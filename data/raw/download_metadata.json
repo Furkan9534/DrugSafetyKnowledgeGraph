@@ -1,0 +1,33 @@
+{
+  "source": "openFDA Drug Label API",
+  "downloaded_at_utc": "2026-11-30T16:14:01.722923+00:00",
+  "ingredients": [
+    "ibuprofen",
+    "naproxen",
+    "aspirin",
+    "diclofenac"
+  ],
+  "summary": [
+    {
+      "ingredient": "ibuprofen",
+      "records_downloaded": 100,
+      "total_available": 1183
+    },
+    {
+      "ingredient": "naproxen",
+      "records_downloaded": 100,
+      "total_available": 452
+    },
+    {
+      "ingredient": "aspirin",
+      "records_downloaded": 100,
+      "total_available": 712
+    },
+    {
+      "ingredient": "diclofenac",
+      "records_downloaded": 100,
+      "total_available": 457
+    }
+  ],
+  "total_unique_records": 400
+}

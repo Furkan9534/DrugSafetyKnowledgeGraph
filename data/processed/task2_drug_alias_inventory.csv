@@ -1,0 +1,176 @@
+﻿name,name_types,passage_count,source_record_count,example_passage_ids
+NAPROXEN,"brand_name, generic_name",2071,2071,"passage:0018c8cc68a9c642, passage:004c5946bd8433b0, passage:009e82f64eb0b772, passage:00e76d9e097ecede, passage:00ed866e9c1e9bd6"
+DICLOFENAC SODIUM,"brand_name, generic_name",1707,1707,"passage:0017b517d77102a2, passage:0032c85f75e86fe7, passage:008f610006e9d8e4, passage:00ba0aac7dd385a7, passage:00c0f7c4db3bc5c5"
+DICLOFENAC POTASSIUM,"brand_name, generic_name",631,631,"passage:002d510b7f2c3064, passage:01b02f97152d95c4, passage:01e35a5a00c74f39, passage:01e74627ef9d226f, passage:02c7a4f5163c6d27"
+IBUPROFEN,"brand_name, generic_name",447,447,"passage:006e67b363eadae5, passage:00d29fa17a33904e, passage:01d3307f9278e59c, passage:01e1d24b47f25ca0, passage:01fefa8a1eeb331b"
+NAPROXEN SODIUM,"brand_name, generic_name",425,425,"passage:004a743512e563ba, passage:0120153d0005c304, passage:023cccc30adb5413, passage:02790af7027decce, passage:031a78ab3f68be34"
+DICLOFENAC SODIUM DELAYED RELEASE,brand_name,270,270,"passage:015c24e83cbbe527, passage:01683310c8ba2c1a, passage:018baf706d34a106, passage:028d030f8d4c5846, passage:02bc0588bd303dcf"
+DICLOFENAC EPOLAMINE,"brand_name, generic_name",266,266,"passage:00a621ba6ee084f9, passage:0170dfff65a2d723, passage:02491bb85386de17, passage:02d6044e30d3d406, passage:03458cc316621c9e"
+"DICLOFENAC POTASSIUM, FILM COATED",generic_name,199,199,"passage:01b02f97152d95c4, passage:02c7a4f5163c6d27, passage:039be9a0eb773036, passage:03a9566d36aa8571, passage:047dda164d00a18c"
+DICLOFENAC SODIUM AND MISOPROSTOL,generic_name,196,196,"passage:0020c9a9d9779840, passage:00cb541495752eb1, passage:00cf0c2f10532884, passage:018172b6a66122b6, passage:01881f529c979141"
+DICLOFENAC POTASSIUM TABLETS,generic_name,141,141,"passage:03ba92b5c44ab5e0, passage:0609c44d933d7db0, passage:077efdf80c069f0c, passage:07aea4dc8d850103, passage:0a58ccd61b56d2ad"
+DICLOFENAC SODIUM TOPICAL SOLUTION,"brand_name, generic_name",125,125,"passage:0131226834d9bd6f, passage:020b7c800ac6075a, passage:02f876c16f0ad860, passage:07cda3aea47db829, passage:08c735d273ecb1ed"
+NAPROXEN AND ESOMEPRAZOLE MAGNESIUM,"brand_name, generic_name",106,106,"passage:006665f5a8720d16, passage:01aa868ac2d09877, passage:07be9ba6b3241841, passage:0b84d57e101e27e0, passage:0c23ad23be37b6f4"
+DICLOFENAC SODIUM AND MISOPROSTOL DR,brand_name,98,98,"passage:0549a1ac56d8d2c2, passage:09bf2d522bc92f84, passage:1023b68f8e075f63, passage:113f4c7600b46a90, passage:13fc64de3e5d84af"
+DICLOFENAC SODIUM MISOPROSTOL,brand_name,98,98,"passage:0020c9a9d9779840, passage:00cb541495752eb1, passage:00cf0c2f10532884, passage:018172b6a66122b6, passage:01881f529c979141"
+DICLOFENAC SODIUM/MISOPROSTOL,generic_name,98,98,"passage:004a25a87b77ced0, passage:04da2ececd066ac0, passage:069a07c53f1486c1, passage:0bb72df1bae5b446, passage:0d3ebe688e774422"
+DICLOFENAC SODIUM/MISOPROSTOL DICLOFENAC-SODIUM-MISOPROSTOL,brand_name,98,98,"passage:004a25a87b77ced0, passage:04da2ececd066ac0, passage:069a07c53f1486c1, passage:0bb72df1bae5b446, passage:0d3ebe688e774422"
+NAPROXEN ORAL,generic_name,84,84,"passage:0107d021a068e29f, passage:067c6a88d12a3583, passage:087c36887584d9eb, passage:088b85ed16cca5cf, passage:0d2f87e401ec4252"
+NAPROXEN ORAL SUSPENSION,brand_name,84,84,"passage:0107d021a068e29f, passage:067c6a88d12a3583, passage:087c36887584d9eb, passage:088b85ed16cca5cf, passage:0d2f87e401ec4252"
+FLECTOR,brand_name,71,71,"passage:02491bb85386de17, passage:04f9317cca693fbf, passage:085a6565a2b1dcf8, passage:14f2a013c01ee7fb, passage:165d7ee07ea081e3"
+"DICLOFENAC SODIUM AND MENTHOL, METHYL SALICYLATE",generic_name,68,68,"passage:0220e13290c0062e, passage:0436b61dba726a5d, passage:0496164f8f06fed8, passage:050ebd569a78fb53, passage:05296672d4909370"
+"DICLOFENAC SODIUM, CAMPHOR AND MENTHOL",generic_name,68,68,"passage:0309a7b0be77b52b, passage:0968051234f3b766, passage:0e74a76704d444db, passage:0e82ff9ffc5add2a, passage:11118bd7db71ee41"
+"DICLOFENAC SODIUM, CAPSAICIN",generic_name,68,68,"passage:09059ff15220692c, passage:0aadb9c6bce447be, passage:0d3c27d18b04c983, passage:0e35a9fc074a32eb, passage:1716c19051fb91ac"
+"DICLOFENAC SODIUM, KINESIOLOGY TAPE",generic_name,68,68,"passage:0a0b598f7a549f79, passage:0e15764a0e798205, passage:0ec2e9f875bf4e9a, passage:13bade4ceee149e2, passage:1a1554cd03225c9c"
+DICLOGEN,brand_name,68,68,"passage:0309a7b0be77b52b, passage:0968051234f3b766, passage:0e74a76704d444db, passage:0e82ff9ffc5add2a, passage:11118bd7db71ee41"
+LEXTOL,brand_name,68,68,"passage:09059ff15220692c, passage:0aadb9c6bce447be, passage:0d3c27d18b04c983, passage:0e35a9fc074a32eb, passage:1716c19051fb91ac"
+LIXOFEN,brand_name,68,68,"passage:0a0b598f7a549f79, passage:0e15764a0e798205, passage:0ec2e9f875bf4e9a, passage:13bade4ceee149e2, passage:1a1554cd03225c9c"
+VAROPHEN,brand_name,68,68,"passage:0220e13290c0062e, passage:0436b61dba726a5d, passage:0496164f8f06fed8, passage:050ebd569a78fb53, passage:05296672d4909370"
+ASPIRIN,"brand_name, generic_name",67,67,"passage:01f138a233727983, passage:0453520dc8f447ad, passage:050db217e852c514, passage:0780d4472062aa51, passage:083dc5f171124ae1"
+DICLOFENAC SODIUM TOPICAL,generic_name,64,64,"passage:04cf3a7af542da32, passage:05d916add21fb22d, passage:0a889b6864de2430, passage:0c77dc6392116900, passage:0d4f1ff9ff0c2ae4"
+ASPIRIN AND EXTENDED-RELEASE DIPYRIDAMOLE,"brand_name, generic_name",44,44,"passage:0de388e1f7965b69, passage:1b05da44ea728aff, passage:1e0ccf8e620cfb93, passage:258000bd7cf2722c, passage:25c4b60b8aac024a"
+"DICLOFENAC SODIUM, METHYL SALICYLATE",generic_name,24,24,"passage:217a35c37de87266, passage:340cc12235b30a75, passage:3862560c96702a53, passage:3fdef57aa6d0f84e, passage:46acab9707c8ff16"
+XICLOFEN,brand_name,24,24,"passage:217a35c37de87266, passage:340cc12235b30a75, passage:3862560c96702a53, passage:3fdef57aa6d0f84e, passage:46acab9707c8ff16"
+ARTHRITIS PAIN RELIEVER,brand_name,8,8,"passage:3c0931b5ff5eb7d4, passage:5bf5daef0f60dbe8, passage:7712843a0a9564ce, passage:9fcef6d24468335d, passage:c4bef7104566ce08"
+"DICLOFENAC SODIUM TOPICAL GEL, 1%",generic_name,8,8,"passage:48ae0a8f59a09219, passage:6a1ea00cdc394dbf, passage:750d7deaec857809, passage:7c5a15761ac3d073, passage:80214ac0c3dc0ec3"
+LOW DOSE ASPIRIN,brand_name,8,8,"passage:083dc5f171124ae1, passage:3657513269f79ff1, passage:438da57e5b73eaf0, passage:590b756d19e0c6a2, passage:99e2762ef3429925"
+"ACETAMINOPHEN, ASPIRIN, CAFFEINE",generic_name,7,7,"passage:13e8d4cb815feede, passage:219eea890a388635, passage:4ae214eac20ef53a, passage:6e82aef875609dad, passage:713a14b440640971"
+CHILDRENS IBUPROFEN,brand_name,5,5,"passage:10ce86953210dad5, passage:22436b8880177c13, passage:d4155f67ca93fa3c, passage:e754b9225fe47b5c, passage:f0c50ef7e9703796"
+ACETAMINOPHEN AND IBUPROFEN,"brand_name, generic_name",4,4,"passage:079632ab81b33768, passage:135b96cb7eb438c4, passage:8cd5c7fc656f1a94, passage:d4d93aa5844042af"
+ASPIRIN LOW DOSE,brand_name,4,4,"passage:111286f6d5f6a104, passage:742cfa2085e60766, passage:7c2604b04e217b21, passage:846d5cd324298051"
+NAPROXEN SODIUM 220MG,"brand_name, generic_name",4,4,"passage:92f68954817fd1a8, passage:991f7ad48bcee7d1, passage:d540026a8cb2924d, passage:dab4529a62b1b74b"
+"ACETAMINOPHEN, ASPIRIN AND CAFFEINE","brand_name, generic_name",3,3,"passage:33e5e6d590358560, passage:a1cbf986525c5227, passage:b01092213d6ff1e1"
+ASPIRN,brand_name,3,3,"passage:89527b8657286ea6, passage:8cf649678e9e9d59, passage:b7d9c7df2919cb44"
+"HYDROCORTISONE, BACITRACIN ZINC, NEOMYCIN SULFATE, POLYMYXIN B SULFATE, IBUPROFEN",generic_name,3,3,"passage:48f8f0848149a3e2, passage:9df9d63057af021d, passage:edd2d1de15f5f4f5"
+WELLY FIRST AID KIT,brand_name,3,3,"passage:48f8f0848149a3e2, passage:9df9d63057af021d, passage:edd2d1de15f5f4f5"
+"ACETAMINOPHEN, ASPIRIN (NSAID), AND CAFFEINE",generic_name,2,2,"passage:31cc9560b480595c, passage:6f75d3ebae9a50ea"
+ADULT LOW DOSE ENTERIC COATED ASPIRIN,brand_name,2,2,"passage:4005ab2bff94656c, passage:6b00af7adf96ad2c"
+ALEVE,brand_name,2,2,"passage:3b3955a00e2ac400, passage:7e8f8fee98418efe"
+ARTHRITIS PAIN RELIEVING,brand_name,2,2,"passage:3373c50bd5e8b2b0, passage:4df9444e85f458c8"
+ASPIRIN 81 MG LOW DOSE,brand_name,2,2,"passage:3a5dea467afe2a66, passage:b3574f18da9372eb"
+ASPIRIN 81MG ADULT LOW DOSE,brand_name,2,2,"passage:99b1d227974fa801, passage:a056bb05b9bb85e0"
+ASPIRIN ENTERIC COATED LOW DOSE,brand_name,2,2,"passage:19cba0b687acc82f, passage:1b95a1492ce32fd2"
+"ASPIRIN, CAFFEINE",generic_name,2,2,"passage:5ea28dcee26f712e, passage:ef88b3c8404bb751"
+"ASPIRIN, CHLORPHENIRAMINE MALEATE, PHENYLEPHRINE BITARTRATE",generic_name,2,2,"passage:e6e969b530182700, passage:f4e87177681a2977"
+BASIC CARE CHILDRENS IBUPROFEN,brand_name,2,2,"passage:272df35017875aa0, passage:c6c0c9f4971179a3"
+BAYER ASPIRIN REGIMEN ENTERIC COATED,brand_name,2,2,"passage:ae230f740588b1bb, passage:cc683c7a1ec4c766"
+BAYER LOW DOSE,brand_name,2,2,"passage:342da2a051cca425, passage:c583e155fb7b44ce"
+CARDIASPIRIN PROTECT,brand_name,2,2,"passage:9b7c498c5ae2344f, passage:9f02431f483d34f4"
+DICLOFENAC SODIUM TOPICAL 1%,brand_name,2,2,"passage:4711ed0d94ffc7bf, passage:62435a08f290680e"
+EXCEDRIN EXTRA STRENGTH PAIN RELIEVER,brand_name,2,2,"passage:31cc9560b480595c, passage:6f75d3ebae9a50ea"
+HEADACHE RELIEF,brand_name,2,2,"passage:6e82aef875609dad, passage:d34191692728d49d"
+HEADACHE RELIEF EXTRA STRENGTH,brand_name,2,2,"passage:13e8d4cb815feede, passage:713a14b440640971"
+"IBUPROFEN, CASEYS 4GOOD",brand_name,2,2,"passage:1a7ba2f6d34d8af0, passage:1badcdf2433d9064"
+MEIJER LOW DOSE ASPIRIN,brand_name,2,2,"passage:2f8a622a97f9b278, passage:62c24e03086db612"
+NAPROXEN SODIUM AND PSEUDOEPHEDRINE HYDROCHLORIDE,generic_name,2,2,"passage:31b0ef5ca3fb52b0, passage:b578cc94f31fc4d7"
+TOPCARE ARTHRITIS PAIN RELIEVER,brand_name,2,2,"passage:851b5250fb462919, passage:f96de465c6883372"
+UP AND UP ARTHRITIS PAIN RELIEVER,brand_name,2,2,"passage:9c013d15163f74ab, passage:c2ec91140b31370a"
+"ACETAMINOPHEN, ASPIRIN (NSAID), CAFFEINE",generic_name,1,1,passage:38e6d568b927d744
+"ACETAMINOPHEN, ASPIRIN, AND CAFFEINE",generic_name,1,1,passage:d580a8ddb353bb61
+"ACETAMINOPHEN, ASPIRIN, CAFFEINE TABLET",generic_name,1,1,passage:6f060461b2783b77
+"ACETAMINOPHEN, IBUPROFEN",generic_name,1,1,passage:cb2acc03e314632a
+ADVIL COLD AND SINUS,brand_name,1,1,passage:a9401d5a7b895f1a
+ADVIL DUAL ACTION WITH ACETAMINOPHEN,brand_name,1,1,passage:f865087d56d41826
+"ADVIL DUAL ACTION WITH ACETAMINOPHEN, TRAVEL BASIX",brand_name,1,1,passage:f865087d56d41826
+AGRIFEN,brand_name,1,1,passage:219eea890a388635
+ALEVE CAPLETS,brand_name,1,1,passage:9be6763def1fbd88
+ALEVE CAPLETS EASY OPEN ARTHRITIS,brand_name,1,1,passage:9be6763def1fbd88
+ALEVE CAPLETS SOFT GRIP ARTHRITIS,brand_name,1,1,passage:9be6763def1fbd88
+ALEVE GELCAPS,brand_name,1,1,passage:90ba871e7a137334
+ALKA-SELTZER,brand_name,1,1,passage:c62336bd578258d9
+ALL DAY BACK AND MUSCLE PAIN RELIEF,brand_name,1,1,passage:e9c2cdaeca04b958
+ANA-DENT PAIN RELIEF,brand_name,1,1,passage:cb9108b83b16d54e
+ANADENT,brand_name,1,1,passage:e48373f43bebed84
+ASPIRIN 81MG,brand_name,1,1,passage:2c0dc05d066351ca
+ASPIRIN AND CAFFEINE,generic_name,1,1,passage:9ef3d208523b4b3c
+"ASPIRIN ENTERIC COATED, REGULAR STRENGTH",brand_name,1,1,passage:d5a866cf57b94599
+ASPIRIN LOW DOSE CHEWABLE ORANGE PAIN RELIEVER,"brand_name, generic_name",1,1,passage:59045e1d1a0b5ebc
+ASPIRIN NSAID,brand_name,1,1,passage:0780d4472062aa51
+"ASPIRIN, ANHYDROUS CITRIC ACID, SODIUM BICARBONATE",generic_name,1,1,passage:b362fc2d25e82021
+"ASPIRIN, SODIUM BICARBONATE, CITRIC ACID TABLET",generic_name,1,1,passage:cceba168c7a58bde
+"ASPIRIN,CAFFEINE",generic_name,1,1,passage:0548a9cef6f966f1
+ASSURED IBUPROFEN,brand_name,1,1,passage:153def2c18e5cd71
+BAYER ASPIRIN EXTRA STRENGTH,generic_name,1,1,passage:34af8e8eaeddfcb8
+BAYER ASPIRIN EXTRA STRENGTH CAPLETS,brand_name,1,1,passage:34af8e8eaeddfcb8
+BAYER ASPIRIN REGIMEN CHEWABLE LOW DOSE ASPIRIN ORANGE,brand_name,1,1,passage:84c41e4708eb506b
+BAYER BACK AND BODY EXTRA STRENGTH,brand_name,1,1,passage:0548a9cef6f966f1
+BAYER CHEWABLE - ASPIRIN REGIMEN LOW DOSE ASPIRIN CHERRY FLAVORED,brand_name,1,1,passage:2609dc17ddc785d7
+BEST CHOICE EFFERVESCENT PAIN RELIEVER 36,brand_name,1,1,passage:c5c7dd5a6e6de97b
+BLOWFISH,brand_name,1,1,passage:ef88b3c8404bb751
+BUFFERED ASPIRIN,generic_name,1,1,passage:c62336bd578258d9
+CAREONE IBUPROFEN,brand_name,1,1,passage:b3e93f965f2a2793
+CHILDRENS IBUPROFEN ORAL SUSPENSION,brand_name,1,1,passage:fb2f40e2b7b200f3
+CHILDRENS IBUPROFEN ORAL SUSPENSION DYE FREE,brand_name,1,1,passage:0f7407b2ccad28f0
+CHILDRENS MOTRIN,brand_name,1,1,passage:a899ce58092afb12
+COLD AND SINUS RELIEF,brand_name,1,1,passage:a83098e950108550
+CVS EFFERVESCENT PAIN RELIEVER,brand_name,1,1,passage:08f927f80762e6a8
+DG HEALTH ASPIRIN,brand_name,1,1,passage:f0ef7f26ed215071
+DG HEALTH CHILDRENS IBUPROFEN,brand_name,1,1,passage:f629c7dd63823e31
+"DIPHENHYDRAMINE CITRATE, IBUPROFEN",generic_name,1,1,passage:450a53d06ca67106
+DIRECT SAFETY IBUPROFEN,brand_name,1,1,passage:b0325a96e5158ecc
+DOLEX FLEX,brand_name,1,1,passage:5eb20f485d678c68
+DOLLAR GENERAL EFFERVESCENT PAIN RELIEVER,brand_name,1,1,passage:e9d4a8453ec97a9d
+DOVER ADDAPRIN,brand_name,1,1,passage:b6b1790ab548b259
+DRUG MART EFFERVESCENT PAIN RELIEF,brand_name,1,1,passage:305eb9300a044495
+DRX CHOICE EXTRA STRENGTH HEADACHE RELIEF,brand_name,1,1,passage:38e6d568b927d744
+DUAL ACTION PAIN RELIEF,brand_name,1,1,passage:cb2acc03e314632a
+ECOTRIN,brand_name,1,1,passage:58e6df0768335480
+ENTERIC COATED ASPIRIN,brand_name,1,1,passage:6387a09a8bdd0a63
+EQUALINE EFFERVESCENT PAIN RELIEVER,brand_name,1,1,passage:97c3ce46b0e4a8e6
+EQUATE IBUPROFEN,brand_name,1,1,passage:06b7c630365416fa
+"EXTRA STRENGHT HEADACHE RELIEF- ACETAMINOPHEN, ASPIRIN, CAFFEINE TABLET",generic_name,1,1,passage:2add7904394e0777
+EXTRA STRENGTH HEADACHE RELIEF,brand_name,1,1,passage:4ae214eac20ef53a
+"EXTRA STRENGTH HEADACHE, CASEYS 4GOOD",brand_name,1,1,passage:6f060461b2783b77
+"EXTRA STRENGTH HEADACHE, LIL DRUG STORE",brand_name,1,1,passage:2add7904394e0777
+FAMILY WELLNESS PAIN RELIEVER,brand_name,1,1,passage:431f4f04fc444705
+FLANAX,brand_name,1,1,passage:733a3d651b3bb030
+FLANAX MENSTRUAL PAIN RELIEVER,brand_name,1,1,passage:13506a4e97af61cf
+GEMMA CUT THE CRAMP,brand_name,1,1,passage:5ea28dcee26f712e
+GOOD NEIGHBOR PHARMACY IBUPROFEN,brand_name,1,1,passage:366d7dff8c494dcf
+GOOD SENSE EFFERVESCENT PAIN RELIEF,brand_name,1,1,passage:fbf70699aaf865cc
+GOOD SENSE NAPROXEN SODIUM,brand_name,1,1,passage:96d4dca38cc52082
+GOODYS HANGOVER,brand_name,1,1,passage:9ef3d208523b4b3c
+GOODYS MAX,brand_name,1,1,passage:d580a8ddb353bb61
+GREEN GUARD CHEWABLE ASPIRIN 81 MG,brand_name,1,1,passage:b4fe335538acb1a4
+GREEN GUARD IBUPROFEN RELIEF,brand_name,1,1,passage:00d29fa17a33904e
+HEB EFFERVESCENT PAIN RELIEF,brand_name,1,1,passage:050db217e852c514
+IBUPROFEN AND PSEUDOEPHEDRINE HCL,generic_name,1,1,passage:a83098e950108550
+IBUPROFEN CAPSULE,generic_name,1,1,passage:1fc648d357c1b4d5
+IBUPROFEN DYE FREE,brand_name,1,1,passage:31d1432e026c6e49
+IBUPROFEN PM,brand_name,1,1,passage:450a53d06ca67106
+"IBUPROFEN TABLET, FILM-COATED",generic_name,1,1,passage:1badcdf2433d9064
+IBUPROFEN TABLETS,generic_name,1,1,passage:1a7ba2f6d34d8af0
+"IBUPROFEN TABLETS USP, 200MG",generic_name,1,1,passage:4a1ee268185f4a3c
+"IBUPROFEN, ACETAMINOPHEN TABLET, FILM COATED",generic_name,1,1,passage:f865087d56d41826
+"IBUPROFEN, PSEUDOEPHEDRINE HYDROCHLORIDE",generic_name,1,1,passage:a9401d5a7b895f1a
+IBUWIN FORTE,brand_name,1,1,passage:b637ef73edb7c80a
+JUNIOR STRENGTH ADVIL,brand_name,1,1,passage:bf81add5aed99a8e
+MARKET BASKET EFFERVESCENT PAIN RELIEF,brand_name,1,1,passage:475eac1d66dd652e
+MEDI-FIRST IBUPROFEN,brand_name,1,1,passage:b6b1790ab548b259
+MEDI-FIRST PLUS IBUPROFEN,brand_name,1,1,passage:b6b1790ab548b259
+MEDIQUE AT HOME ASPIRIN,brand_name,1,1,passage:db267ae982ed9713
+MEDIQUE IPRIN,brand_name,1,1,passage:b6b1790ab548b259
+MEDIQUE PRODUCTS CHEWABLE LOW DOSE ASPIRIN,brand_name,1,1,passage:e73120e2a4c66173
+MEIJER EFFERVESCENT PAIN RELIEF,brand_name,1,1,passage:ff5dd5a0cfad0a2a
+MIGRAINE RELIEF,brand_name,1,1,passage:33e5e6d590358560
+NAPROXEN SODIUM AND DIPHENHYDRAMINE HCL,"brand_name, generic_name",1,1,passage:e4f334fea7089097
+NAPROXEN SODIUM AND PSEUDOEPHEDRINE HYDROCHLORIDE SINUS AND HEADACHE,brand_name,1,1,passage:b578cc94f31fc4d7
+NAPROXEN SODIUM HEADACHE PAIN,brand_name,1,1,passage:639af13ef15eea6d
+PAIN RELIEVER / LOW DOSE ASPIRIN,brand_name,1,1,passage:f1ba88ea05d48264
+PROXEN NP 660,brand_name,1,1,passage:d43698b2744ce8d2
+PUBLIX FAST RELIEF EFFERVESCENT - ORIGINAL FLAVOR,brand_name,1,1,passage:a9e8f302c397be46
+PUBLIX SUPER MARKETS INC,brand_name,1,1,passage:b01092213d6ff1e1
+QUALITY CHOICE EFFERVESCENT ANTACID AND PAIN RELIEF - EXTRA STRENGTH,brand_name,1,1,passage:b362fc2d25e82021
+QUALITY CHOICE EFFERVESCENT COLD RELIEF - ORANGE,brand_name,1,1,passage:e6e969b530182700
+QUALITY CHOICE EFFERVESCENT COLD RELIEF - PLUS,brand_name,1,1,passage:f4e87177681a2977
+QUALITY CHOICE EFFERVESCENT PAIN RELIEF,brand_name,1,1,passage:b304bbcf00bf9e0c
+RAPIDOL ASPIRIN,brand_name,1,1,passage:3a318feacb2f650d
+REGULAR STRENGTH ASPIRIN 325 MG,brand_name,1,1,passage:a46cb31d2a665bbf
+RUGBY ALL DAY RELIEF,brand_name,1,1,passage:5fd0ff0a713c0cdb
+SUDAFED SINUS 12 HOUR PRESSURE PLUS PAIN,brand_name,1,1,passage:31b0ef5ca3fb52b0
+TOPCARE ALL DAY PAIN RELIEF,brand_name,1,1,passage:94d5c45a42ce2811
+TOPCARE EFFERVESCENT PAIN RELIEF,brand_name,1,1,passage:7d558f8f8520787c
+UP AND UP NAPROXEN SODIUM,brand_name,1,1,passage:053c96d644d48d7b
+VALUMEDS EXTRA STRENGTH HEADACHE RELIEF,brand_name,1,1,passage:c581eaf124312a65
+WINCO FOODS EFFERVESCENT ANTACID AND PAIN RELIEF,brand_name,1,1,passage:cceba168c7a58bde
+WINCO FOODS EFFERVESCENT PAIN RELIEF,brand_name,1,1,passage:bf575eec58b90523

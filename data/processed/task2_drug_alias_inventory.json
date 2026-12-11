@@ -1,0 +1,2129 @@
+[
+    {
+        "name": "NAPROXEN",
+        "name_types": [
+            "brand_name",
+            "generic_name"
+        ],
+        "passage_count": 2071,
+        "source_record_count": 2071,
+        "example_passage_ids": [
+            "passage:0018c8cc68a9c642",
+            "passage:004c5946bd8433b0",
+            "passage:009e82f64eb0b772",
+            "passage:00e76d9e097ecede",
+            "passage:00ed866e9c1e9bd6"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM",
+        "name_types": [
+            "brand_name",
+            "generic_name"
+        ],
+        "passage_count": 1707,
+        "source_record_count": 1707,
+        "example_passage_ids": [
+            "passage:0017b517d77102a2",
+            "passage:0032c85f75e86fe7",
+            "passage:008f610006e9d8e4",
+            "passage:00ba0aac7dd385a7",
+            "passage:00c0f7c4db3bc5c5"
+        ]
+    },
+    {
+        "name": "DICLOFENAC POTASSIUM",
+        "name_types": [
+            "brand_name",
+            "generic_name"
+        ],
+        "passage_count": 631,
+        "source_record_count": 631,
+        "example_passage_ids": [
+            "passage:002d510b7f2c3064",
+            "passage:01b02f97152d95c4",
+            "passage:01e35a5a00c74f39",
+            "passage:01e74627ef9d226f",
+            "passage:02c7a4f5163c6d27"
+        ]
+    },
+    {
+        "name": "IBUPROFEN",
+        "name_types": [
+            "brand_name",
+            "generic_name"
+        ],
+        "passage_count": 447,
+        "source_record_count": 447,
+        "example_passage_ids": [
+            "passage:006e67b363eadae5",
+            "passage:00d29fa17a33904e",
+            "passage:01d3307f9278e59c",
+            "passage:01e1d24b47f25ca0",
+            "passage:01fefa8a1eeb331b"
+        ]
+    },
+    {
+        "name": "NAPROXEN SODIUM",
+        "name_types": [
+            "brand_name",
+            "generic_name"
+        ],
+        "passage_count": 425,
+        "source_record_count": 425,
+        "example_passage_ids": [
+            "passage:004a743512e563ba",
+            "passage:0120153d0005c304",
+            "passage:023cccc30adb5413",
+            "passage:02790af7027decce",
+            "passage:031a78ab3f68be34"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM DELAYED RELEASE",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 270,
+        "source_record_count": 270,
+        "example_passage_ids": [
+            "passage:015c24e83cbbe527",
+            "passage:01683310c8ba2c1a",
+            "passage:018baf706d34a106",
+            "passage:028d030f8d4c5846",
+            "passage:02bc0588bd303dcf"
+        ]
+    },
+    {
+        "name": "DICLOFENAC EPOLAMINE",
+        "name_types": [
+            "brand_name",
+            "generic_name"
+        ],
+        "passage_count": 266,
+        "source_record_count": 266,
+        "example_passage_ids": [
+            "passage:00a621ba6ee084f9",
+            "passage:0170dfff65a2d723",
+            "passage:02491bb85386de17",
+            "passage:02d6044e30d3d406",
+            "passage:03458cc316621c9e"
+        ]
+    },
+    {
+        "name": "DICLOFENAC POTASSIUM, FILM COATED",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 199,
+        "source_record_count": 199,
+        "example_passage_ids": [
+            "passage:01b02f97152d95c4",
+            "passage:02c7a4f5163c6d27",
+            "passage:039be9a0eb773036",
+            "passage:03a9566d36aa8571",
+            "passage:047dda164d00a18c"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM AND MISOPROSTOL",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 196,
+        "source_record_count": 196,
+        "example_passage_ids": [
+            "passage:0020c9a9d9779840",
+            "passage:00cb541495752eb1",
+            "passage:00cf0c2f10532884",
+            "passage:018172b6a66122b6",
+            "passage:01881f529c979141"
+        ]
+    },
+    {
+        "name": "DICLOFENAC POTASSIUM TABLETS",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 141,
+        "source_record_count": 141,
+        "example_passage_ids": [
+            "passage:03ba92b5c44ab5e0",
+            "passage:0609c44d933d7db0",
+            "passage:077efdf80c069f0c",
+            "passage:07aea4dc8d850103",
+            "passage:0a58ccd61b56d2ad"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM TOPICAL SOLUTION",
+        "name_types": [
+            "brand_name",
+            "generic_name"
+        ],
+        "passage_count": 125,
+        "source_record_count": 125,
+        "example_passage_ids": [
+            "passage:0131226834d9bd6f",
+            "passage:020b7c800ac6075a",
+            "passage:02f876c16f0ad860",
+            "passage:07cda3aea47db829",
+            "passage:08c735d273ecb1ed"
+        ]
+    },
+    {
+        "name": "NAPROXEN AND ESOMEPRAZOLE MAGNESIUM",
+        "name_types": [
+            "brand_name",
+            "generic_name"
+        ],
+        "passage_count": 106,
+        "source_record_count": 106,
+        "example_passage_ids": [
+            "passage:006665f5a8720d16",
+            "passage:01aa868ac2d09877",
+            "passage:07be9ba6b3241841",
+            "passage:0b84d57e101e27e0",
+            "passage:0c23ad23be37b6f4"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM AND MISOPROSTOL DR",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 98,
+        "source_record_count": 98,
+        "example_passage_ids": [
+            "passage:0549a1ac56d8d2c2",
+            "passage:09bf2d522bc92f84",
+            "passage:1023b68f8e075f63",
+            "passage:113f4c7600b46a90",
+            "passage:13fc64de3e5d84af"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM MISOPROSTOL",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 98,
+        "source_record_count": 98,
+        "example_passage_ids": [
+            "passage:0020c9a9d9779840",
+            "passage:00cb541495752eb1",
+            "passage:00cf0c2f10532884",
+            "passage:018172b6a66122b6",
+            "passage:01881f529c979141"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM/MISOPROSTOL",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 98,
+        "source_record_count": 98,
+        "example_passage_ids": [
+            "passage:004a25a87b77ced0",
+            "passage:04da2ececd066ac0",
+            "passage:069a07c53f1486c1",
+            "passage:0bb72df1bae5b446",
+            "passage:0d3ebe688e774422"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM/MISOPROSTOL DICLOFENAC-SODIUM-MISOPROSTOL",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 98,
+        "source_record_count": 98,
+        "example_passage_ids": [
+            "passage:004a25a87b77ced0",
+            "passage:04da2ececd066ac0",
+            "passage:069a07c53f1486c1",
+            "passage:0bb72df1bae5b446",
+            "passage:0d3ebe688e774422"
+        ]
+    },
+    {
+        "name": "NAPROXEN ORAL",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 84,
+        "source_record_count": 84,
+        "example_passage_ids": [
+            "passage:0107d021a068e29f",
+            "passage:067c6a88d12a3583",
+            "passage:087c36887584d9eb",
+            "passage:088b85ed16cca5cf",
+            "passage:0d2f87e401ec4252"
+        ]
+    },
+    {
+        "name": "NAPROXEN ORAL SUSPENSION",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 84,
+        "source_record_count": 84,
+        "example_passage_ids": [
+            "passage:0107d021a068e29f",
+            "passage:067c6a88d12a3583",
+            "passage:087c36887584d9eb",
+            "passage:088b85ed16cca5cf",
+            "passage:0d2f87e401ec4252"
+        ]
+    },
+    {
+        "name": "FLECTOR",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 71,
+        "source_record_count": 71,
+        "example_passage_ids": [
+            "passage:02491bb85386de17",
+            "passage:04f9317cca693fbf",
+            "passage:085a6565a2b1dcf8",
+            "passage:14f2a013c01ee7fb",
+            "passage:165d7ee07ea081e3"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM AND MENTHOL, METHYL SALICYLATE",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 68,
+        "source_record_count": 68,
+        "example_passage_ids": [
+            "passage:0220e13290c0062e",
+            "passage:0436b61dba726a5d",
+            "passage:0496164f8f06fed8",
+            "passage:050ebd569a78fb53",
+            "passage:05296672d4909370"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM, CAMPHOR AND MENTHOL",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 68,
+        "source_record_count": 68,
+        "example_passage_ids": [
+            "passage:0309a7b0be77b52b",
+            "passage:0968051234f3b766",
+            "passage:0e74a76704d444db",
+            "passage:0e82ff9ffc5add2a",
+            "passage:11118bd7db71ee41"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM, CAPSAICIN",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 68,
+        "source_record_count": 68,
+        "example_passage_ids": [
+            "passage:09059ff15220692c",
+            "passage:0aadb9c6bce447be",
+            "passage:0d3c27d18b04c983",
+            "passage:0e35a9fc074a32eb",
+            "passage:1716c19051fb91ac"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM, KINESIOLOGY TAPE",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 68,
+        "source_record_count": 68,
+        "example_passage_ids": [
+            "passage:0a0b598f7a549f79",
+            "passage:0e15764a0e798205",
+            "passage:0ec2e9f875bf4e9a",
+            "passage:13bade4ceee149e2",
+            "passage:1a1554cd03225c9c"
+        ]
+    },
+    {
+        "name": "DICLOGEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 68,
+        "source_record_count": 68,
+        "example_passage_ids": [
+            "passage:0309a7b0be77b52b",
+            "passage:0968051234f3b766",
+            "passage:0e74a76704d444db",
+            "passage:0e82ff9ffc5add2a",
+            "passage:11118bd7db71ee41"
+        ]
+    },
+    {
+        "name": "LEXTOL",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 68,
+        "source_record_count": 68,
+        "example_passage_ids": [
+            "passage:09059ff15220692c",
+            "passage:0aadb9c6bce447be",
+            "passage:0d3c27d18b04c983",
+            "passage:0e35a9fc074a32eb",
+            "passage:1716c19051fb91ac"
+        ]
+    },
+    {
+        "name": "LIXOFEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 68,
+        "source_record_count": 68,
+        "example_passage_ids": [
+            "passage:0a0b598f7a549f79",
+            "passage:0e15764a0e798205",
+            "passage:0ec2e9f875bf4e9a",
+            "passage:13bade4ceee149e2",
+            "passage:1a1554cd03225c9c"
+        ]
+    },
+    {
+        "name": "VAROPHEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 68,
+        "source_record_count": 68,
+        "example_passage_ids": [
+            "passage:0220e13290c0062e",
+            "passage:0436b61dba726a5d",
+            "passage:0496164f8f06fed8",
+            "passage:050ebd569a78fb53",
+            "passage:05296672d4909370"
+        ]
+    },
+    {
+        "name": "ASPIRIN",
+        "name_types": [
+            "brand_name",
+            "generic_name"
+        ],
+        "passage_count": 67,
+        "source_record_count": 67,
+        "example_passage_ids": [
+            "passage:01f138a233727983",
+            "passage:0453520dc8f447ad",
+            "passage:050db217e852c514",
+            "passage:0780d4472062aa51",
+            "passage:083dc5f171124ae1"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM TOPICAL",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 64,
+        "source_record_count": 64,
+        "example_passage_ids": [
+            "passage:04cf3a7af542da32",
+            "passage:05d916add21fb22d",
+            "passage:0a889b6864de2430",
+            "passage:0c77dc6392116900",
+            "passage:0d4f1ff9ff0c2ae4"
+        ]
+    },
+    {
+        "name": "ASPIRIN AND EXTENDED-RELEASE DIPYRIDAMOLE",
+        "name_types": [
+            "brand_name",
+            "generic_name"
+        ],
+        "passage_count": 44,
+        "source_record_count": 44,
+        "example_passage_ids": [
+            "passage:0de388e1f7965b69",
+            "passage:1b05da44ea728aff",
+            "passage:1e0ccf8e620cfb93",
+            "passage:258000bd7cf2722c",
+            "passage:25c4b60b8aac024a"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM, METHYL SALICYLATE",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 24,
+        "source_record_count": 24,
+        "example_passage_ids": [
+            "passage:217a35c37de87266",
+            "passage:340cc12235b30a75",
+            "passage:3862560c96702a53",
+            "passage:3fdef57aa6d0f84e",
+            "passage:46acab9707c8ff16"
+        ]
+    },
+    {
+        "name": "XICLOFEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 24,
+        "source_record_count": 24,
+        "example_passage_ids": [
+            "passage:217a35c37de87266",
+            "passage:340cc12235b30a75",
+            "passage:3862560c96702a53",
+            "passage:3fdef57aa6d0f84e",
+            "passage:46acab9707c8ff16"
+        ]
+    },
+    {
+        "name": "ARTHRITIS PAIN RELIEVER",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 8,
+        "source_record_count": 8,
+        "example_passage_ids": [
+            "passage:3c0931b5ff5eb7d4",
+            "passage:5bf5daef0f60dbe8",
+            "passage:7712843a0a9564ce",
+            "passage:9fcef6d24468335d",
+            "passage:c4bef7104566ce08"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM TOPICAL GEL, 1%",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 8,
+        "source_record_count": 8,
+        "example_passage_ids": [
+            "passage:48ae0a8f59a09219",
+            "passage:6a1ea00cdc394dbf",
+            "passage:750d7deaec857809",
+            "passage:7c5a15761ac3d073",
+            "passage:80214ac0c3dc0ec3"
+        ]
+    },
+    {
+        "name": "LOW DOSE ASPIRIN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 8,
+        "source_record_count": 8,
+        "example_passage_ids": [
+            "passage:083dc5f171124ae1",
+            "passage:3657513269f79ff1",
+            "passage:438da57e5b73eaf0",
+            "passage:590b756d19e0c6a2",
+            "passage:99e2762ef3429925"
+        ]
+    },
+    {
+        "name": "ACETAMINOPHEN, ASPIRIN, CAFFEINE",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 7,
+        "source_record_count": 7,
+        "example_passage_ids": [
+            "passage:13e8d4cb815feede",
+            "passage:219eea890a388635",
+            "passage:4ae214eac20ef53a",
+            "passage:6e82aef875609dad",
+            "passage:713a14b440640971"
+        ]
+    },
+    {
+        "name": "CHILDRENS IBUPROFEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 5,
+        "source_record_count": 5,
+        "example_passage_ids": [
+            "passage:10ce86953210dad5",
+            "passage:22436b8880177c13",
+            "passage:d4155f67ca93fa3c",
+            "passage:e754b9225fe47b5c",
+            "passage:f0c50ef7e9703796"
+        ]
+    },
+    {
+        "name": "ACETAMINOPHEN AND IBUPROFEN",
+        "name_types": [
+            "brand_name",
+            "generic_name"
+        ],
+        "passage_count": 4,
+        "source_record_count": 4,
+        "example_passage_ids": [
+            "passage:079632ab81b33768",
+            "passage:135b96cb7eb438c4",
+            "passage:8cd5c7fc656f1a94",
+            "passage:d4d93aa5844042af"
+        ]
+    },
+    {
+        "name": "ASPIRIN LOW DOSE",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 4,
+        "source_record_count": 4,
+        "example_passage_ids": [
+            "passage:111286f6d5f6a104",
+            "passage:742cfa2085e60766",
+            "passage:7c2604b04e217b21",
+            "passage:846d5cd324298051"
+        ]
+    },
+    {
+        "name": "NAPROXEN SODIUM 220MG",
+        "name_types": [
+            "brand_name",
+            "generic_name"
+        ],
+        "passage_count": 4,
+        "source_record_count": 4,
+        "example_passage_ids": [
+            "passage:92f68954817fd1a8",
+            "passage:991f7ad48bcee7d1",
+            "passage:d540026a8cb2924d",
+            "passage:dab4529a62b1b74b"
+        ]
+    },
+    {
+        "name": "ACETAMINOPHEN, ASPIRIN AND CAFFEINE",
+        "name_types": [
+            "brand_name",
+            "generic_name"
+        ],
+        "passage_count": 3,
+        "source_record_count": 3,
+        "example_passage_ids": [
+            "passage:33e5e6d590358560",
+            "passage:a1cbf986525c5227",
+            "passage:b01092213d6ff1e1"
+        ]
+    },
+    {
+        "name": "ASPIRN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 3,
+        "source_record_count": 3,
+        "example_passage_ids": [
+            "passage:89527b8657286ea6",
+            "passage:8cf649678e9e9d59",
+            "passage:b7d9c7df2919cb44"
+        ]
+    },
+    {
+        "name": "HYDROCORTISONE, BACITRACIN ZINC, NEOMYCIN SULFATE, POLYMYXIN B SULFATE, IBUPROFEN",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 3,
+        "source_record_count": 3,
+        "example_passage_ids": [
+            "passage:48f8f0848149a3e2",
+            "passage:9df9d63057af021d",
+            "passage:edd2d1de15f5f4f5"
+        ]
+    },
+    {
+        "name": "WELLY FIRST AID KIT",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 3,
+        "source_record_count": 3,
+        "example_passage_ids": [
+            "passage:48f8f0848149a3e2",
+            "passage:9df9d63057af021d",
+            "passage:edd2d1de15f5f4f5"
+        ]
+    },
+    {
+        "name": "ACETAMINOPHEN, ASPIRIN (NSAID), AND CAFFEINE",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:31cc9560b480595c",
+            "passage:6f75d3ebae9a50ea"
+        ]
+    },
+    {
+        "name": "ADULT LOW DOSE ENTERIC COATED ASPIRIN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:4005ab2bff94656c",
+            "passage:6b00af7adf96ad2c"
+        ]
+    },
+    {
+        "name": "ALEVE",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:3b3955a00e2ac400",
+            "passage:7e8f8fee98418efe"
+        ]
+    },
+    {
+        "name": "ARTHRITIS PAIN RELIEVING",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:3373c50bd5e8b2b0",
+            "passage:4df9444e85f458c8"
+        ]
+    },
+    {
+        "name": "ASPIRIN 81 MG LOW DOSE",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:3a5dea467afe2a66",
+            "passage:b3574f18da9372eb"
+        ]
+    },
+    {
+        "name": "ASPIRIN 81MG ADULT LOW DOSE",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:99b1d227974fa801",
+            "passage:a056bb05b9bb85e0"
+        ]
+    },
+    {
+        "name": "ASPIRIN ENTERIC COATED LOW DOSE",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:19cba0b687acc82f",
+            "passage:1b95a1492ce32fd2"
+        ]
+    },
+    {
+        "name": "ASPIRIN, CAFFEINE",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:5ea28dcee26f712e",
+            "passage:ef88b3c8404bb751"
+        ]
+    },
+    {
+        "name": "ASPIRIN, CHLORPHENIRAMINE MALEATE, PHENYLEPHRINE BITARTRATE",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:e6e969b530182700",
+            "passage:f4e87177681a2977"
+        ]
+    },
+    {
+        "name": "BASIC CARE CHILDRENS IBUPROFEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:272df35017875aa0",
+            "passage:c6c0c9f4971179a3"
+        ]
+    },
+    {
+        "name": "BAYER ASPIRIN REGIMEN ENTERIC COATED",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:ae230f740588b1bb",
+            "passage:cc683c7a1ec4c766"
+        ]
+    },
+    {
+        "name": "BAYER LOW DOSE",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:342da2a051cca425",
+            "passage:c583e155fb7b44ce"
+        ]
+    },
+    {
+        "name": "CARDIASPIRIN PROTECT",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:9b7c498c5ae2344f",
+            "passage:9f02431f483d34f4"
+        ]
+    },
+    {
+        "name": "DICLOFENAC SODIUM TOPICAL 1%",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:4711ed0d94ffc7bf",
+            "passage:62435a08f290680e"
+        ]
+    },
+    {
+        "name": "EXCEDRIN EXTRA STRENGTH PAIN RELIEVER",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:31cc9560b480595c",
+            "passage:6f75d3ebae9a50ea"
+        ]
+    },
+    {
+        "name": "HEADACHE RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:6e82aef875609dad",
+            "passage:d34191692728d49d"
+        ]
+    },
+    {
+        "name": "HEADACHE RELIEF EXTRA STRENGTH",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:13e8d4cb815feede",
+            "passage:713a14b440640971"
+        ]
+    },
+    {
+        "name": "IBUPROFEN, CASEYS 4GOOD",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:1a7ba2f6d34d8af0",
+            "passage:1badcdf2433d9064"
+        ]
+    },
+    {
+        "name": "MEIJER LOW DOSE ASPIRIN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:2f8a622a97f9b278",
+            "passage:62c24e03086db612"
+        ]
+    },
+    {
+        "name": "NAPROXEN SODIUM AND PSEUDOEPHEDRINE HYDROCHLORIDE",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:31b0ef5ca3fb52b0",
+            "passage:b578cc94f31fc4d7"
+        ]
+    },
+    {
+        "name": "TOPCARE ARTHRITIS PAIN RELIEVER",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:851b5250fb462919",
+            "passage:f96de465c6883372"
+        ]
+    },
+    {
+        "name": "UP AND UP ARTHRITIS PAIN RELIEVER",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 2,
+        "source_record_count": 2,
+        "example_passage_ids": [
+            "passage:9c013d15163f74ab",
+            "passage:c2ec91140b31370a"
+        ]
+    },
+    {
+        "name": "ACETAMINOPHEN, ASPIRIN (NSAID), CAFFEINE",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:38e6d568b927d744"
+        ]
+    },
+    {
+        "name": "ACETAMINOPHEN, ASPIRIN, AND CAFFEINE",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:d580a8ddb353bb61"
+        ]
+    },
+    {
+        "name": "ACETAMINOPHEN, ASPIRIN, CAFFEINE TABLET",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:6f060461b2783b77"
+        ]
+    },
+    {
+        "name": "ACETAMINOPHEN, IBUPROFEN",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:cb2acc03e314632a"
+        ]
+    },
+    {
+        "name": "ADVIL COLD AND SINUS",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:a9401d5a7b895f1a"
+        ]
+    },
+    {
+        "name": "ADVIL DUAL ACTION WITH ACETAMINOPHEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:f865087d56d41826"
+        ]
+    },
+    {
+        "name": "ADVIL DUAL ACTION WITH ACETAMINOPHEN, TRAVEL BASIX",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:f865087d56d41826"
+        ]
+    },
+    {
+        "name": "AGRIFEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:219eea890a388635"
+        ]
+    },
+    {
+        "name": "ALEVE CAPLETS",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:9be6763def1fbd88"
+        ]
+    },
+    {
+        "name": "ALEVE CAPLETS EASY OPEN ARTHRITIS",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:9be6763def1fbd88"
+        ]
+    },
+    {
+        "name": "ALEVE CAPLETS SOFT GRIP ARTHRITIS",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:9be6763def1fbd88"
+        ]
+    },
+    {
+        "name": "ALEVE GELCAPS",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:90ba871e7a137334"
+        ]
+    },
+    {
+        "name": "ALKA-SELTZER",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:c62336bd578258d9"
+        ]
+    },
+    {
+        "name": "ALL DAY BACK AND MUSCLE PAIN RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:e9c2cdaeca04b958"
+        ]
+    },
+    {
+        "name": "ANA-DENT PAIN RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:cb9108b83b16d54e"
+        ]
+    },
+    {
+        "name": "ANADENT",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:e48373f43bebed84"
+        ]
+    },
+    {
+        "name": "ASPIRIN 81MG",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:2c0dc05d066351ca"
+        ]
+    },
+    {
+        "name": "ASPIRIN AND CAFFEINE",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:9ef3d208523b4b3c"
+        ]
+    },
+    {
+        "name": "ASPIRIN ENTERIC COATED, REGULAR STRENGTH",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:d5a866cf57b94599"
+        ]
+    },
+    {
+        "name": "ASPIRIN LOW DOSE CHEWABLE ORANGE PAIN RELIEVER",
+        "name_types": [
+            "brand_name",
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:59045e1d1a0b5ebc"
+        ]
+    },
+    {
+        "name": "ASPIRIN NSAID",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:0780d4472062aa51"
+        ]
+    },
+    {
+        "name": "ASPIRIN, ANHYDROUS CITRIC ACID, SODIUM BICARBONATE",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:b362fc2d25e82021"
+        ]
+    },
+    {
+        "name": "ASPIRIN, SODIUM BICARBONATE, CITRIC ACID TABLET",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:cceba168c7a58bde"
+        ]
+    },
+    {
+        "name": "ASPIRIN,CAFFEINE",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:0548a9cef6f966f1"
+        ]
+    },
+    {
+        "name": "ASSURED IBUPROFEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:153def2c18e5cd71"
+        ]
+    },
+    {
+        "name": "BAYER ASPIRIN EXTRA STRENGTH",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:34af8e8eaeddfcb8"
+        ]
+    },
+    {
+        "name": "BAYER ASPIRIN EXTRA STRENGTH CAPLETS",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:34af8e8eaeddfcb8"
+        ]
+    },
+    {
+        "name": "BAYER ASPIRIN REGIMEN CHEWABLE LOW DOSE ASPIRIN ORANGE",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:84c41e4708eb506b"
+        ]
+    },
+    {
+        "name": "BAYER BACK AND BODY EXTRA STRENGTH",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:0548a9cef6f966f1"
+        ]
+    },
+    {
+        "name": "BAYER CHEWABLE - ASPIRIN REGIMEN LOW DOSE ASPIRIN CHERRY FLAVORED",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:2609dc17ddc785d7"
+        ]
+    },
+    {
+        "name": "BEST CHOICE EFFERVESCENT PAIN RELIEVER 36",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:c5c7dd5a6e6de97b"
+        ]
+    },
+    {
+        "name": "BLOWFISH",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:ef88b3c8404bb751"
+        ]
+    },
+    {
+        "name": "BUFFERED ASPIRIN",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:c62336bd578258d9"
+        ]
+    },
+    {
+        "name": "CAREONE IBUPROFEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:b3e93f965f2a2793"
+        ]
+    },
+    {
+        "name": "CHILDRENS IBUPROFEN ORAL SUSPENSION",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:fb2f40e2b7b200f3"
+        ]
+    },
+    {
+        "name": "CHILDRENS IBUPROFEN ORAL SUSPENSION DYE FREE",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:0f7407b2ccad28f0"
+        ]
+    },
+    {
+        "name": "CHILDRENS MOTRIN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:a899ce58092afb12"
+        ]
+    },
+    {
+        "name": "COLD AND SINUS RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:a83098e950108550"
+        ]
+    },
+    {
+        "name": "CVS EFFERVESCENT PAIN RELIEVER",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:08f927f80762e6a8"
+        ]
+    },
+    {
+        "name": "DG HEALTH ASPIRIN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:f0ef7f26ed215071"
+        ]
+    },
+    {
+        "name": "DG HEALTH CHILDRENS IBUPROFEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:f629c7dd63823e31"
+        ]
+    },
+    {
+        "name": "DIPHENHYDRAMINE CITRATE, IBUPROFEN",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:450a53d06ca67106"
+        ]
+    },
+    {
+        "name": "DIRECT SAFETY IBUPROFEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:b0325a96e5158ecc"
+        ]
+    },
+    {
+        "name": "DOLEX FLEX",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:5eb20f485d678c68"
+        ]
+    },
+    {
+        "name": "DOLLAR GENERAL EFFERVESCENT PAIN RELIEVER",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:e9d4a8453ec97a9d"
+        ]
+    },
+    {
+        "name": "DOVER ADDAPRIN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:b6b1790ab548b259"
+        ]
+    },
+    {
+        "name": "DRUG MART EFFERVESCENT PAIN RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:305eb9300a044495"
+        ]
+    },
+    {
+        "name": "DRX CHOICE EXTRA STRENGTH HEADACHE RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:38e6d568b927d744"
+        ]
+    },
+    {
+        "name": "DUAL ACTION PAIN RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:cb2acc03e314632a"
+        ]
+    },
+    {
+        "name": "ECOTRIN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:58e6df0768335480"
+        ]
+    },
+    {
+        "name": "ENTERIC COATED ASPIRIN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:6387a09a8bdd0a63"
+        ]
+    },
+    {
+        "name": "EQUALINE EFFERVESCENT PAIN RELIEVER",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:97c3ce46b0e4a8e6"
+        ]
+    },
+    {
+        "name": "EQUATE IBUPROFEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:06b7c630365416fa"
+        ]
+    },
+    {
+        "name": "EXTRA STRENGHT HEADACHE RELIEF- ACETAMINOPHEN, ASPIRIN, CAFFEINE TABLET",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:2add7904394e0777"
+        ]
+    },
+    {
+        "name": "EXTRA STRENGTH HEADACHE RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:4ae214eac20ef53a"
+        ]
+    },
+    {
+        "name": "EXTRA STRENGTH HEADACHE, CASEYS 4GOOD",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:6f060461b2783b77"
+        ]
+    },
+    {
+        "name": "EXTRA STRENGTH HEADACHE, LIL DRUG STORE",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:2add7904394e0777"
+        ]
+    },
+    {
+        "name": "FAMILY WELLNESS PAIN RELIEVER",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:431f4f04fc444705"
+        ]
+    },
+    {
+        "name": "FLANAX",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:733a3d651b3bb030"
+        ]
+    },
+    {
+        "name": "FLANAX MENSTRUAL PAIN RELIEVER",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:13506a4e97af61cf"
+        ]
+    },
+    {
+        "name": "GEMMA CUT THE CRAMP",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:5ea28dcee26f712e"
+        ]
+    },
+    {
+        "name": "GOOD NEIGHBOR PHARMACY IBUPROFEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:366d7dff8c494dcf"
+        ]
+    },
+    {
+        "name": "GOOD SENSE EFFERVESCENT PAIN RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:fbf70699aaf865cc"
+        ]
+    },
+    {
+        "name": "GOOD SENSE NAPROXEN SODIUM",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:96d4dca38cc52082"
+        ]
+    },
+    {
+        "name": "GOODYS HANGOVER",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:9ef3d208523b4b3c"
+        ]
+    },
+    {
+        "name": "GOODYS MAX",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:d580a8ddb353bb61"
+        ]
+    },
+    {
+        "name": "GREEN GUARD CHEWABLE ASPIRIN 81 MG",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:b4fe335538acb1a4"
+        ]
+    },
+    {
+        "name": "GREEN GUARD IBUPROFEN RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:00d29fa17a33904e"
+        ]
+    },
+    {
+        "name": "HEB EFFERVESCENT PAIN RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:050db217e852c514"
+        ]
+    },
+    {
+        "name": "IBUPROFEN AND PSEUDOEPHEDRINE HCL",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:a83098e950108550"
+        ]
+    },
+    {
+        "name": "IBUPROFEN CAPSULE",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:1fc648d357c1b4d5"
+        ]
+    },
+    {
+        "name": "IBUPROFEN DYE FREE",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:31d1432e026c6e49"
+        ]
+    },
+    {
+        "name": "IBUPROFEN PM",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:450a53d06ca67106"
+        ]
+    },
+    {
+        "name": "IBUPROFEN TABLET, FILM-COATED",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:1badcdf2433d9064"
+        ]
+    },
+    {
+        "name": "IBUPROFEN TABLETS",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:1a7ba2f6d34d8af0"
+        ]
+    },
+    {
+        "name": "IBUPROFEN TABLETS USP, 200MG",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:4a1ee268185f4a3c"
+        ]
+    },
+    {
+        "name": "IBUPROFEN, ACETAMINOPHEN TABLET, FILM COATED",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:f865087d56d41826"
+        ]
+    },
+    {
+        "name": "IBUPROFEN, PSEUDOEPHEDRINE HYDROCHLORIDE",
+        "name_types": [
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:a9401d5a7b895f1a"
+        ]
+    },
+    {
+        "name": "IBUWIN FORTE",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:b637ef73edb7c80a"
+        ]
+    },
+    {
+        "name": "JUNIOR STRENGTH ADVIL",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:bf81add5aed99a8e"
+        ]
+    },
+    {
+        "name": "MARKET BASKET EFFERVESCENT PAIN RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:475eac1d66dd652e"
+        ]
+    },
+    {
+        "name": "MEDI-FIRST IBUPROFEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:b6b1790ab548b259"
+        ]
+    },
+    {
+        "name": "MEDI-FIRST PLUS IBUPROFEN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:b6b1790ab548b259"
+        ]
+    },
+    {
+        "name": "MEDIQUE AT HOME ASPIRIN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:db267ae982ed9713"
+        ]
+    },
+    {
+        "name": "MEDIQUE IPRIN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:b6b1790ab548b259"
+        ]
+    },
+    {
+        "name": "MEDIQUE PRODUCTS CHEWABLE LOW DOSE ASPIRIN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:e73120e2a4c66173"
+        ]
+    },
+    {
+        "name": "MEIJER EFFERVESCENT PAIN RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:ff5dd5a0cfad0a2a"
+        ]
+    },
+    {
+        "name": "MIGRAINE RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:33e5e6d590358560"
+        ]
+    },
+    {
+        "name": "NAPROXEN SODIUM AND DIPHENHYDRAMINE HCL",
+        "name_types": [
+            "brand_name",
+            "generic_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:e4f334fea7089097"
+        ]
+    },
+    {
+        "name": "NAPROXEN SODIUM AND PSEUDOEPHEDRINE HYDROCHLORIDE SINUS AND HEADACHE",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:b578cc94f31fc4d7"
+        ]
+    },
+    {
+        "name": "NAPROXEN SODIUM HEADACHE PAIN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:639af13ef15eea6d"
+        ]
+    },
+    {
+        "name": "PAIN RELIEVER / LOW DOSE ASPIRIN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:f1ba88ea05d48264"
+        ]
+    },
+    {
+        "name": "PROXEN NP 660",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:d43698b2744ce8d2"
+        ]
+    },
+    {
+        "name": "PUBLIX FAST RELIEF EFFERVESCENT - ORIGINAL FLAVOR",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:a9e8f302c397be46"
+        ]
+    },
+    {
+        "name": "PUBLIX SUPER MARKETS INC",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:b01092213d6ff1e1"
+        ]
+    },
+    {
+        "name": "QUALITY CHOICE EFFERVESCENT ANTACID AND PAIN RELIEF - EXTRA STRENGTH",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:b362fc2d25e82021"
+        ]
+    },
+    {
+        "name": "QUALITY CHOICE EFFERVESCENT COLD RELIEF - ORANGE",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:e6e969b530182700"
+        ]
+    },
+    {
+        "name": "QUALITY CHOICE EFFERVESCENT COLD RELIEF - PLUS",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:f4e87177681a2977"
+        ]
+    },
+    {
+        "name": "QUALITY CHOICE EFFERVESCENT PAIN RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:b304bbcf00bf9e0c"
+        ]
+    },
+    {
+        "name": "RAPIDOL ASPIRIN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:3a318feacb2f650d"
+        ]
+    },
+    {
+        "name": "REGULAR STRENGTH ASPIRIN 325 MG",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:a46cb31d2a665bbf"
+        ]
+    },
+    {
+        "name": "RUGBY ALL DAY RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:5fd0ff0a713c0cdb"
+        ]
+    },
+    {
+        "name": "SUDAFED SINUS 12 HOUR PRESSURE PLUS PAIN",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:31b0ef5ca3fb52b0"
+        ]
+    },
+    {
+        "name": "TOPCARE ALL DAY PAIN RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:94d5c45a42ce2811"
+        ]
+    },
+    {
+        "name": "TOPCARE EFFERVESCENT PAIN RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:7d558f8f8520787c"
+        ]
+    },
+    {
+        "name": "UP AND UP NAPROXEN SODIUM",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:053c96d644d48d7b"
+        ]
+    },
+    {
+        "name": "VALUMEDS EXTRA STRENGTH HEADACHE RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:c581eaf124312a65"
+        ]
+    },
+    {
+        "name": "WINCO FOODS EFFERVESCENT ANTACID AND PAIN RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:cceba168c7a58bde"
+        ]
+    },
+    {
+        "name": "WINCO FOODS EFFERVESCENT PAIN RELIEF",
+        "name_types": [
+            "brand_name"
+        ],
+        "passage_count": 1,
+        "source_record_count": 1,
+        "example_passage_ids": [
+            "passage:bf575eec58b90523"
+        ]
+    }
+]

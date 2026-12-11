@@ -1,0 +1,25 @@
+﻿source_label_id,drug,relation,target,source_field,evidence,verification_status
+5e595111-8477-4ec7-8d32-a0aeabc04e1a,IBUPROFEN,TREATS,Rheumatoid arthritis,indications_and_usage,indicated for relief of the signs and symptoms of rheumatoid arthritis,VERIFIED
+5e595111-8477-4ec7-8d32-a0aeabc04e1a,IBUPROFEN,TREATS,Osteoarthritis,indications_and_usage,indicated for relief of the signs and symptoms of rheumatoid arthritis and osteoarthritis,VERIFIED
+5e595111-8477-4ec7-8d32-a0aeabc04e1a,IBUPROFEN,TREATS,Primary dysmenorrhea,indications_and_usage,indicated for the treatment of primary dysmenorrhea,VERIFIED
+5e595111-8477-4ec7-8d32-a0aeabc04e1a,IBUPROFEN,CAUSES,Nausea,adverse_reactions,Nausea,VERIFIED
+5e595111-8477-4ec7-8d32-a0aeabc04e1a,IBUPROFEN,CAUSES,Epigastric pain,adverse_reactions,epigastric pain,VERIFIED
+5e595111-8477-4ec7-8d32-a0aeabc04e1a,IBUPROFEN,CAUSES,Heartburn,adverse_reactions,heartburn,VERIFIED
+5e595111-8477-4ec7-8d32-a0aeabc04e1a,IBUPROFEN,CAUSES,Diarrhea,adverse_reactions,diarrhea,VERIFIED
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,TREATS,Rheumatoid arthritis,indications_and_usage,rheumatoid arthritis,VERIFIED
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,TREATS,Osteoarthritis,indications_and_usage,osteoarthritis,VERIFIED
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,TREATS,Ankylosing spondylitis,indications_and_usage,ankylosing spondylitis,VERIFIED
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,TREATS,Polyarticular juvenile idiopathic arthritis,indications_and_usage,Polyarticular Juvenile Idiopathic Arthritis,VERIFIED
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,TREATS,Acute gout,indications_and_usage,acute gout,VERIFIED
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,CAUSES,Dyspepsia,adverse_reactions,Most common adverse reactions to naproxen were dyspepsia,VERIFIED
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,CAUSES,Abdominal pain,adverse_reactions,abdominal pain,VERIFIED
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,CAUSES,Nausea,adverse_reactions,nausea,VERIFIED
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,CAUSES,Headache,adverse_reactions,headache,VERIFIED
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,CAUSES,Rash,adverse_reactions,rash,VERIFIED
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,CAUSES,Edema,adverse_reactions,edema,VERIFIED
+9f0592a4-9652-4315-8f56-0774af4c5fb5,DICLOFENAC SODIUM,TREATS,Osteoarthritis of the knee,indications_and_usage,treatment of the pain of osteoarthritis of the knee(s),VERIFIED
+9f0592a4-9652-4315-8f56-0774af4c5fb5,DICLOFENAC SODIUM,CAUSES,Application site dryness,adverse_reactions,dryness (22%),VERIFIED
+9f0592a4-9652-4315-8f56-0774af4c5fb5,DICLOFENAC SODIUM,CAUSES,Application site exfoliation,adverse_reactions,exfoliation (7%),VERIFIED
+9f0592a4-9652-4315-8f56-0774af4c5fb5,DICLOFENAC SODIUM,CAUSES,Application site erythema,adverse_reactions,erythema (4%),VERIFIED
+9f0592a4-9652-4315-8f56-0774af4c5fb5,DICLOFENAC SODIUM,CAUSES,Application site pruritus,adverse_reactions,pruritus (2%),VERIFIED
+9f0592a4-9652-4315-8f56-0774af4c5fb5,DICLOFENAC SODIUM,CAUSES,Application site rash,adverse_reactions,rash (2%),VERIFIED

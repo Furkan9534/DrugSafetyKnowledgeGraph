@@ -1,0 +1,78 @@
+{
+  "Q1_ibuprofen_treatments": [
+    {
+      "drug": "IBUPROFEN",
+      "treats": "Rheumatoid arthritis"
+    },
+    {
+      "drug": "IBUPROFEN",
+      "treats": "Osteoarthritis"
+    },
+    {
+      "drug": "IBUPROFEN",
+      "treats": "Primary dysmenorrhea"
+    }
+  ],
+  "Q2_drugs_for_rheumatoid_arthritis": [
+    {
+      "disease": "Rheumatoid arthritis",
+      "drug": "IBUPROFEN"
+    },
+    {
+      "disease": "Rheumatoid arthritis",
+      "drug": "NAPROXEN"
+    }
+  ],
+  "Q3_multi_hop_side_effects": [
+    {
+      "disease": "Rheumatoid arthritis",
+      "drug": "IBUPROFEN",
+      "side_effect": "Nausea"
+    },
+    {
+      "disease": "Rheumatoid arthritis",
+      "drug": "IBUPROFEN",
+      "side_effect": "Epigastric pain"
+    },
+    {
+      "disease": "Rheumatoid arthritis",
+      "drug": "IBUPROFEN",
+      "side_effect": "Heartburn"
+    },
+    {
+      "disease": "Rheumatoid arthritis",
+      "drug": "IBUPROFEN",
+      "side_effect": "Diarrhea"
+    },
+    {
+      "disease": "Rheumatoid arthritis",
+      "drug": "NAPROXEN",
+      "side_effect": "Dyspepsia"
+    },
+    {
+      "disease": "Rheumatoid arthritis",
+      "drug": "NAPROXEN",
+      "side_effect": "Abdominal pain"
+    },
+    {
+      "disease": "Rheumatoid arthritis",
+      "drug": "NAPROXEN",
+      "side_effect": "Nausea"
+    },
+    {
+      "disease": "Rheumatoid arthritis",
+      "drug": "NAPROXEN",
+      "side_effect": "Headache"
+    },
+    {
+      "disease": "Rheumatoid arthritis",
+      "drug": "NAPROXEN",
+      "side_effect": "Rash"
+    },
+    {
+      "disease": "Rheumatoid arthritis",
+      "drug": "NAPROXEN",
+      "side_effect": "Edema"
+    }
+  ]
+}

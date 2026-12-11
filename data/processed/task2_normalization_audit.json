@@ -1,0 +1,1488 @@
+{
+    "metadata": {
+        "total_brand_names": 138,
+        "mapped": 129,
+        "review_required": 9,
+        "unmapped": 0,
+        "normalization_dictionary_entries": 52
+    },
+    "results": [
+        {
+            "product_name": "ACETAMINOPHEN AND IBUPROFEN",
+            "generic_names": [
+                "ACETAMINOPHEN AND IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ACETAMINOPHEN, ASPIRIN AND CAFFEINE",
+            "generic_names": [
+                "ACETAMINOPHEN, ASPIRIN AND CAFFEINE"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ADULT LOW DOSE ENTERIC COATED ASPIRIN",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ADVIL COLD AND SINUS",
+            "generic_names": [
+                "IBUPROFEN, PSEUDOEPHEDRINE HYDROCHLORIDE"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN",
+                "PSEUDOEPHEDRINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ADVIL DUAL ACTION WITH ACETAMINOPHEN",
+            "generic_names": [
+                "IBUPROFEN, ACETAMINOPHEN TABLET, FILM COATED"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ADVIL DUAL ACTION WITH ACETAMINOPHEN, TRAVEL BASIX",
+            "generic_names": [
+                "IBUPROFEN, ACETAMINOPHEN TABLET, FILM COATED"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "AGRIFEN",
+            "generic_names": [
+                "ACETAMINOPHEN, ASPIRIN, CAFFEINE"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ALEVE",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ALEVE CAPLETS",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ALEVE CAPLETS EASY OPEN ARTHRITIS",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ALEVE CAPLETS SOFT GRIP ARTHRITIS",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ALEVE GELCAPS",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ALKA-SELTZER",
+            "generic_names": [
+                "BUFFERED ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ALL DAY BACK AND MUSCLE PAIN RELIEF",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ANA-DENT PAIN RELIEF",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ANADENT",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ARTHRITIS PAIN RELIEVER",
+            "generic_names": [
+                "DICLOFENAC SODIUM"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ARTHRITIS PAIN RELIEVING",
+            "generic_names": [
+                "DICLOFENAC SODIUM"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ASPIRIN",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ASPIRIN 81 MG LOW DOSE",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ASPIRIN 81MG",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ASPIRIN 81MG ADULT LOW DOSE",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ASPIRIN AND EXTENDED-RELEASE DIPYRIDAMOLE",
+            "generic_names": [
+                "ASPIRIN AND EXTENDED-RELEASE DIPYRIDAMOLE"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN",
+                "DIPYRIDAMOLE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ASPIRIN ENTERIC COATED LOW DOSE",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ASPIRIN ENTERIC COATED, REGULAR STRENGTH",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ASPIRIN LOW DOSE",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ASPIRIN LOW DOSE CHEWABLE ORANGE PAIN RELIEVER",
+            "generic_names": [
+                "ASPIRIN LOW DOSE CHEWABLE ORANGE PAIN RELIEVER"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ASPIRIN NSAID",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ASPIRN",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ASSURED IBUPROFEN",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "BASIC CARE CHILDRENS IBUPROFEN",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "BAYER ASPIRIN EXTRA STRENGTH CAPLETS",
+            "generic_names": [
+                "BAYER ASPIRIN EXTRA STRENGTH"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "REVIEW_REQUIRED"
+        },
+        {
+            "product_name": "BAYER ASPIRIN REGIMEN CHEWABLE LOW DOSE ASPIRIN ORANGE",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "BAYER ASPIRIN REGIMEN ENTERIC COATED",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "BAYER BACK AND BODY EXTRA STRENGTH",
+            "generic_names": [
+                "ASPIRIN,CAFFEINE"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "BAYER CHEWABLE - ASPIRIN REGIMEN LOW DOSE ASPIRIN CHERRY FLAVORED",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "BAYER LOW DOSE",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "BEST CHOICE EFFERVESCENT PAIN RELIEVER 36",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "BLOWFISH",
+            "generic_names": [
+                "ASPIRIN, CAFFEINE"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "CARDIASPIRIN PROTECT",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "CAREONE IBUPROFEN",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "CHILDRENS IBUPROFEN",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "CHILDRENS IBUPROFEN ORAL SUSPENSION",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "CHILDRENS IBUPROFEN ORAL SUSPENSION DYE FREE",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "CHILDRENS MOTRIN",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "COLD AND SINUS RELIEF",
+            "generic_names": [
+                "IBUPROFEN AND PSEUDOEPHEDRINE HCL"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN",
+                "PSEUDOEPHEDRINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "CVS EFFERVESCENT PAIN RELIEVER",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DG HEALTH ASPIRIN",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DG HEALTH CHILDRENS IBUPROFEN",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DICLOFENAC EPOLAMINE",
+            "generic_names": [
+                "DICLOFENAC EPOLAMINE"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DICLOFENAC POTASSIUM",
+            "generic_names": [
+                "DICLOFENAC POTASSIUM",
+                "DICLOFENAC POTASSIUM TABLETS",
+                "DICLOFENAC POTASSIUM, FILM COATED"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC"
+            ],
+            "status": "REVIEW_REQUIRED"
+        },
+        {
+            "product_name": "DICLOFENAC SODIUM",
+            "generic_names": [
+                "DICLOFENAC SODIUM",
+                "DICLOFENAC SODIUM TOPICAL",
+                "DICLOFENAC SODIUM TOPICAL GEL, 1%"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC"
+            ],
+            "status": "REVIEW_REQUIRED"
+        },
+        {
+            "product_name": "DICLOFENAC SODIUM AND MISOPROSTOL DR",
+            "generic_names": [
+                "DICLOFENAC SODIUM AND MISOPROSTOL"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC",
+                "MISOPROSTOL"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DICLOFENAC SODIUM DELAYED RELEASE",
+            "generic_names": [
+                "DICLOFENAC SODIUM"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DICLOFENAC SODIUM MISOPROSTOL",
+            "generic_names": [
+                "DICLOFENAC SODIUM AND MISOPROSTOL"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC",
+                "MISOPROSTOL"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DICLOFENAC SODIUM TOPICAL 1%",
+            "generic_names": [
+                "DICLOFENAC SODIUM"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DICLOFENAC SODIUM TOPICAL SOLUTION",
+            "generic_names": [
+                "DICLOFENAC SODIUM TOPICAL SOLUTION"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DICLOFENAC SODIUM/MISOPROSTOL DICLOFENAC-SODIUM-MISOPROSTOL",
+            "generic_names": [
+                "DICLOFENAC SODIUM/MISOPROSTOL"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC",
+                "MISOPROSTOL"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DICLOGEN",
+            "generic_names": [
+                "DICLOFENAC SODIUM, CAMPHOR AND MENTHOL"
+            ],
+            "canonical_ingredients": [
+                "CAMPHOR",
+                "DICLOFENAC",
+                "MENTHOL"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DIRECT SAFETY IBUPROFEN",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DOLEX FLEX",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DOLLAR GENERAL EFFERVESCENT PAIN RELIEVER",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DOVER ADDAPRIN",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DRUG MART EFFERVESCENT PAIN RELIEF",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DRX CHOICE EXTRA STRENGTH HEADACHE RELIEF",
+            "generic_names": [
+                "ACETAMINOPHEN, ASPIRIN (NSAID), CAFFEINE"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "DUAL ACTION PAIN RELIEF",
+            "generic_names": [
+                "ACETAMINOPHEN, IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ECOTRIN",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "ENTERIC COATED ASPIRIN",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "EQUALINE EFFERVESCENT PAIN RELIEVER",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "EQUATE IBUPROFEN",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "EXCEDRIN EXTRA STRENGTH PAIN RELIEVER",
+            "generic_names": [
+                "ACETAMINOPHEN, ASPIRIN (NSAID), AND CAFFEINE"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "EXTRA STRENGTH HEADACHE RELIEF",
+            "generic_names": [
+                "ACETAMINOPHEN, ASPIRIN, CAFFEINE"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "EXTRA STRENGTH HEADACHE, CASEYS 4GOOD",
+            "generic_names": [
+                "ACETAMINOPHEN, ASPIRIN, CAFFEINE TABLET"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "EXTRA STRENGTH HEADACHE, LIL DRUG STORE",
+            "generic_names": [
+                "EXTRA STRENGHT HEADACHE RELIEF- ACETAMINOPHEN, ASPIRIN, CAFFEINE TABLET"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "FAMILY WELLNESS PAIN RELIEVER",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "FLANAX",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "FLANAX MENSTRUAL PAIN RELIEVER",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "FLECTOR",
+            "generic_names": [
+                "DICLOFENAC EPOLAMINE"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "GEMMA CUT THE CRAMP",
+            "generic_names": [
+                "ASPIRIN, CAFFEINE"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "GOOD NEIGHBOR PHARMACY IBUPROFEN",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "GOOD SENSE EFFERVESCENT PAIN RELIEF",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "GOOD SENSE NAPROXEN SODIUM",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "GOODYS HANGOVER",
+            "generic_names": [
+                "ASPIRIN AND CAFFEINE"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "GOODYS MAX",
+            "generic_names": [
+                "ACETAMINOPHEN, ASPIRIN, AND CAFFEINE"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "GREEN GUARD CHEWABLE ASPIRIN 81 MG",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "GREEN GUARD IBUPROFEN RELIEF",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "HEADACHE RELIEF",
+            "generic_names": [
+                "ACETAMINOPHEN, ASPIRIN, CAFFEINE"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "HEADACHE RELIEF EXTRA STRENGTH",
+            "generic_names": [
+                "ACETAMINOPHEN, ASPIRIN, CAFFEINE"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "HEB EFFERVESCENT PAIN RELIEF",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "IBUPROFEN",
+            "generic_names": [
+                "IBUPROFEN",
+                "IBUPROFEN CAPSULE",
+                "IBUPROFEN TABLETS USP, 200MG"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "REVIEW_REQUIRED"
+        },
+        {
+            "product_name": "IBUPROFEN DYE FREE",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "IBUPROFEN PM",
+            "generic_names": [
+                "DIPHENHYDRAMINE CITRATE, IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "DIPHENHYDRAMINE",
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "IBUPROFEN, CASEYS 4GOOD",
+            "generic_names": [
+                "IBUPROFEN TABLET, FILM-COATED",
+                "IBUPROFEN TABLETS"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "REVIEW_REQUIRED"
+        },
+        {
+            "product_name": "IBUWIN FORTE",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "JUNIOR STRENGTH ADVIL",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "LEXTOL",
+            "generic_names": [
+                "DICLOFENAC SODIUM, CAPSAICIN"
+            ],
+            "canonical_ingredients": [
+                "CAPSAICIN",
+                "DICLOFENAC"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "LIXOFEN",
+            "generic_names": [
+                "DICLOFENAC SODIUM, KINESIOLOGY TAPE"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC"
+            ],
+            "status": "REVIEW_REQUIRED"
+        },
+        {
+            "product_name": "LOW DOSE ASPIRIN",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "MARKET BASKET EFFERVESCENT PAIN RELIEF",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "MEDI-FIRST IBUPROFEN",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "MEDI-FIRST PLUS IBUPROFEN",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "MEDIQUE AT HOME ASPIRIN",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "MEDIQUE IPRIN",
+            "generic_names": [
+                "IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "IBUPROFEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "MEDIQUE PRODUCTS CHEWABLE LOW DOSE ASPIRIN",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "MEIJER EFFERVESCENT PAIN RELIEF",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "MEIJER LOW DOSE ASPIRIN",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "MIGRAINE RELIEF",
+            "generic_names": [
+                "ACETAMINOPHEN, ASPIRIN AND CAFFEINE"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "NAPROXEN",
+            "generic_names": [
+                "NAPROXEN",
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "REVIEW_REQUIRED"
+        },
+        {
+            "product_name": "NAPROXEN AND ESOMEPRAZOLE MAGNESIUM",
+            "generic_names": [
+                "NAPROXEN AND ESOMEPRAZOLE MAGNESIUM"
+            ],
+            "canonical_ingredients": [
+                "ESOMEPRAZOLE",
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "NAPROXEN ORAL SUSPENSION",
+            "generic_names": [
+                "NAPROXEN ORAL"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "NAPROXEN SODIUM",
+            "generic_names": [
+                "NAPROXEN SODIUM",
+                "NAPROXEN SODIUM 220MG"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "REVIEW_REQUIRED"
+        },
+        {
+            "product_name": "NAPROXEN SODIUM 220MG",
+            "generic_names": [
+                "NAPROXEN SODIUM 220MG"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "NAPROXEN SODIUM AND DIPHENHYDRAMINE HCL",
+            "generic_names": [
+                "NAPROXEN SODIUM AND DIPHENHYDRAMINE HCL"
+            ],
+            "canonical_ingredients": [
+                "DIPHENHYDRAMINE",
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "NAPROXEN SODIUM AND PSEUDOEPHEDRINE HYDROCHLORIDE SINUS AND HEADACHE",
+            "generic_names": [
+                "NAPROXEN SODIUM AND PSEUDOEPHEDRINE HYDROCHLORIDE"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN",
+                "PSEUDOEPHEDRINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "NAPROXEN SODIUM HEADACHE PAIN",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "PAIN RELIEVER / LOW DOSE ASPIRIN",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "PROXEN NP 660",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "PUBLIX FAST RELIEF EFFERVESCENT - ORIGINAL FLAVOR",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "PUBLIX SUPER MARKETS INC",
+            "generic_names": [
+                "ACETAMINOPHEN, ASPIRIN AND CAFFEINE"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "QUALITY CHOICE EFFERVESCENT ANTACID AND PAIN RELIEF - EXTRA STRENGTH",
+            "generic_names": [
+                "ASPIRIN, ANHYDROUS CITRIC ACID, SODIUM BICARBONATE"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN",
+                "CITRIC ACID",
+                "SODIUM BICARBONATE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "QUALITY CHOICE EFFERVESCENT COLD RELIEF - ORANGE",
+            "generic_names": [
+                "ASPIRIN, CHLORPHENIRAMINE MALEATE, PHENYLEPHRINE BITARTRATE"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN",
+                "CHLORPHENIRAMINE",
+                "PHENYLEPHRINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "QUALITY CHOICE EFFERVESCENT COLD RELIEF - PLUS",
+            "generic_names": [
+                "ASPIRIN, CHLORPHENIRAMINE MALEATE, PHENYLEPHRINE BITARTRATE"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN",
+                "CHLORPHENIRAMINE",
+                "PHENYLEPHRINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "QUALITY CHOICE EFFERVESCENT PAIN RELIEF",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "RAPIDOL ASPIRIN",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "REGULAR STRENGTH ASPIRIN 325 MG",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "RUGBY ALL DAY RELIEF",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "SUDAFED SINUS 12 HOUR PRESSURE PLUS PAIN",
+            "generic_names": [
+                "NAPROXEN SODIUM AND PSEUDOEPHEDRINE HYDROCHLORIDE"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN",
+                "PSEUDOEPHEDRINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "TOPCARE ALL DAY PAIN RELIEF",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "TOPCARE ARTHRITIS PAIN RELIEVER",
+            "generic_names": [
+                "DICLOFENAC SODIUM"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "TOPCARE EFFERVESCENT PAIN RELIEF",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "UP AND UP ARTHRITIS PAIN RELIEVER",
+            "generic_names": [
+                "DICLOFENAC SODIUM"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "UP AND UP NAPROXEN SODIUM",
+            "generic_names": [
+                "NAPROXEN SODIUM"
+            ],
+            "canonical_ingredients": [
+                "NAPROXEN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "VALUMEDS EXTRA STRENGTH HEADACHE RELIEF",
+            "generic_names": [
+                "ACETAMINOPHEN, ASPIRIN, CAFFEINE"
+            ],
+            "canonical_ingredients": [
+                "ACETAMINOPHEN",
+                "ASPIRIN",
+                "CAFFEINE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "VAROPHEN",
+            "generic_names": [
+                "DICLOFENAC SODIUM AND MENTHOL, METHYL SALICYLATE"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC",
+                "MENTHOL",
+                "METHYL SALICYLATE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "WELLY FIRST AID KIT",
+            "generic_names": [
+                "HYDROCORTISONE, BACITRACIN ZINC, NEOMYCIN SULFATE, POLYMYXIN B SULFATE, IBUPROFEN"
+            ],
+            "canonical_ingredients": [
+                "BACITRACIN",
+                "HYDROCORTISONE",
+                "IBUPROFEN",
+                "NEOMYCIN",
+                "POLYMYXIN B"
+            ],
+            "status": "REVIEW_REQUIRED"
+        },
+        {
+            "product_name": "WINCO FOODS EFFERVESCENT ANTACID AND PAIN RELIEF",
+            "generic_names": [
+                "ASPIRIN, SODIUM BICARBONATE, CITRIC ACID TABLET"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN",
+                "CITRIC ACID",
+                "SODIUM BICARBONATE"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "WINCO FOODS EFFERVESCENT PAIN RELIEF",
+            "generic_names": [
+                "ASPIRIN"
+            ],
+            "canonical_ingredients": [
+                "ASPIRIN"
+            ],
+            "status": "MAPPED"
+        },
+        {
+            "product_name": "XICLOFEN",
+            "generic_names": [
+                "DICLOFENAC SODIUM, METHYL SALICYLATE"
+            ],
+            "canonical_ingredients": [
+                "DICLOFENAC",
+                "METHYL SALICYLATE"
+            ],
+            "status": "MAPPED"
+        }
+    ],
+    "ingredient_frequency": {
+        "ASPIRIN": 65,
+        "IBUPROFEN": 30,
+        "NAPROXEN": 24,
+        "DICLOFENAC": 19,
+        "ACETAMINOPHEN": 17,
+        "CAFFEINE": 17,
+        "PSEUDOEPHEDRINE": 4,
+        "MISOPROSTOL": 3,
+        "MENTHOL": 2,
+        "DIPHENHYDRAMINE": 2,
+        "CITRIC ACID": 2,
+        "SODIUM BICARBONATE": 2,
+        "CHLORPHENIRAMINE": 2,
+        "PHENYLEPHRINE": 2,
+        "METHYL SALICYLATE": 2,
+        "DIPYRIDAMOLE": 1,
+        "CAMPHOR": 1,
+        "CAPSAICIN": 1,
+        "ESOMEPRAZOLE": 1,
+        "BACITRACIN": 1,
+        "HYDROCORTISONE": 1,
+        "NEOMYCIN": 1,
+        "POLYMYXIN B": 1
+    }
+}

@@ -1,0 +1,25 @@
+﻿source_label_id,drug,manufacturer,relation,target,target_type,source_field,evidence
+5e595111-8477-4ec7-8d32-a0aeabc04e1a,IBUPROFEN,Aurobindo Pharma Limited,TREATS,Rheumatoid arthritis,Disease,indications_and_usage,indicated for relief of the signs and symptoms of rheumatoid arthritis
+5e595111-8477-4ec7-8d32-a0aeabc04e1a,IBUPROFEN,Aurobindo Pharma Limited,TREATS,Osteoarthritis,Disease,indications_and_usage,indicated for relief of the signs and symptoms of rheumatoid arthritis and osteoarthritis
+5e595111-8477-4ec7-8d32-a0aeabc04e1a,IBUPROFEN,Aurobindo Pharma Limited,TREATS,Primary dysmenorrhea,Disease,indications_and_usage,indicated for the treatment of primary dysmenorrhea
+5e595111-8477-4ec7-8d32-a0aeabc04e1a,IBUPROFEN,Aurobindo Pharma Limited,CAUSES,Nausea,SideEffect,adverse_reactions,Nausea
+5e595111-8477-4ec7-8d32-a0aeabc04e1a,IBUPROFEN,Aurobindo Pharma Limited,CAUSES,Epigastric pain,SideEffect,adverse_reactions,epigastric pain
+5e595111-8477-4ec7-8d32-a0aeabc04e1a,IBUPROFEN,Aurobindo Pharma Limited,CAUSES,Heartburn,SideEffect,adverse_reactions,heartburn
+5e595111-8477-4ec7-8d32-a0aeabc04e1a,IBUPROFEN,Aurobindo Pharma Limited,CAUSES,Diarrhea,SideEffect,adverse_reactions,diarrhea
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,A-S Medication Solutions,TREATS,Rheumatoid arthritis,Disease,indications_and_usage,rheumatoid arthritis
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,A-S Medication Solutions,TREATS,Osteoarthritis,Disease,indications_and_usage,osteoarthritis
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,A-S Medication Solutions,TREATS,Ankylosing spondylitis,Disease,indications_and_usage,ankylosing spondylitis
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,A-S Medication Solutions,TREATS,Polyarticular juvenile idiopathic arthritis,Disease,indications_and_usage,Polyarticular Juvenile Idiopathic Arthritis
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,A-S Medication Solutions,TREATS,Acute gout,Disease,indications_and_usage,acute gout
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,A-S Medication Solutions,CAUSES,Dyspepsia,SideEffect,adverse_reactions,Most common adverse reactions to naproxen were dyspepsia
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,A-S Medication Solutions,CAUSES,Abdominal pain,SideEffect,adverse_reactions,abdominal pain
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,A-S Medication Solutions,CAUSES,Nausea,SideEffect,adverse_reactions,nausea
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,A-S Medication Solutions,CAUSES,Headache,SideEffect,adverse_reactions,headache
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,A-S Medication Solutions,CAUSES,Rash,SideEffect,adverse_reactions,rash
+8c45ef1f-f708-485b-bc20-60aa87ce6289,NAPROXEN,A-S Medication Solutions,CAUSES,Edema,SideEffect,adverse_reactions,edema
+9f0592a4-9652-4315-8f56-0774af4c5fb5,DICLOFENAC SODIUM,Alembic Pharmaceuticals Inc.,TREATS,Osteoarthritis of the knee,Disease,indications_and_usage,treatment of the pain of osteoarthritis of the knee(s)
+9f0592a4-9652-4315-8f56-0774af4c5fb5,DICLOFENAC SODIUM,Alembic Pharmaceuticals Inc.,CAUSES,Application site dryness,SideEffect,adverse_reactions,dryness (22%)
+9f0592a4-9652-4315-8f56-0774af4c5fb5,DICLOFENAC SODIUM,Alembic Pharmaceuticals Inc.,CAUSES,Application site exfoliation,SideEffect,adverse_reactions,exfoliation (7%)
+9f0592a4-9652-4315-8f56-0774af4c5fb5,DICLOFENAC SODIUM,Alembic Pharmaceuticals Inc.,CAUSES,Application site erythema,SideEffect,adverse_reactions,erythema (4%)
+9f0592a4-9652-4315-8f56-0774af4c5fb5,DICLOFENAC SODIUM,Alembic Pharmaceuticals Inc.,CAUSES,Application site pruritus,SideEffect,adverse_reactions,pruritus (2%)
+9f0592a4-9652-4315-8f56-0774af4c5fb5,DICLOFENAC SODIUM,Alembic Pharmaceuticals Inc.,CAUSES,Application site rash,SideEffect,adverse_reactions,rash (2%)

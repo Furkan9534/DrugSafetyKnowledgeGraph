@@ -188,6 +188,26 @@ def find_lexicon_matches(text, terms):
     return matches
 
 
+def find_lexicon_match_spans(text, terms):
+    matches = []
+
+    for term in terms:
+        pattern = r"(?<!\w)" + re.escape(term) + r"(?!\w)"
+
+        for match in re.finditer(
+            pattern,
+            text,
+            flags=re.IGNORECASE
+        ):
+            matches.append({
+                "term": term,
+                "start": match.start(),
+                "end": match.end()
+            })
+
+    return sorted(matches, key=lambda x: x["start"])
+
+
 def split_into_evidence_units(text):
     """
     Split a passage into sentence/list evidence units.

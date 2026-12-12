@@ -89,17 +89,26 @@
     <div class="research-parameters">
       <label>
         Disease name (Q3)
-        <input [ngModel]="researchDisease()" (ngModelChange)="researchDisease.set($event)" />
+        <input
+          [ngModel]="researchDisease()"
+          (ngModelChange)="researchDisease.set($event)"
+        />
       </label>
 
       <label>
         First drug (Q4 / Q5)
-        <input [ngModel]="researchDrugA()" (ngModelChange)="researchDrugA.set($event)" />
+        <input
+          [ngModel]="researchDrugA()"
+          (ngModelChange)="researchDrugA.set($event)"
+        />
       </label>
 
       <label>
         Second drug (Q4 / Q5)
-        <input [ngModel]="researchDrugB()" (ngModelChange)="researchDrugB.set($event)" />
+        <input
+          [ngModel]="researchDrugB()"
+          (ngModelChange)="researchDrugB.set($event)"
+        />
       </label>
     </div>
 
@@ -113,33 +122,67 @@
 
     @if (researchResult(); as result) {
       <div class="result-panel">
+
         <div class="result-heading">
           <div>
             <span class="eyebrow">QUERY RESULT</span>
             <h3>{{ result.research_question }}</h3>
           </div>
-          <button class="secondary-button" (click)="researchResult.set(null)">Clear</button>
+          <button
+            class="secondary-button"
+            (click)="researchResult.set(null)"
+          >
+            Clear
+          </button>
         </div>
 
         <div class="result-stats">
+
           @if (result.total_treatment_relationships !== undefined) {
-            <div><strong>{{ result.total_treatment_relationships }}</strong><span>Treatment relationships</span></div>
+            <div>
+              <strong>{{ result.total_treatment_relationships }}</strong>
+              <span>Treatment relationships</span>
+            </div>
           }
+
           @if (result.total_adverse_effect_candidates !== undefined) {
-            <div><strong>{{ result.total_adverse_effect_candidates }}</strong><span>Adverse effect candidates</span></div>
+            <div>
+              <strong>{{ result.total_adverse_effect_candidates }}</strong>
+              <span>Adverse effect candidates</span>
+            </div>
           }
+
           @if (result.total_results !== undefined) {
-            <div><strong>{{ result.total_results }}</strong><span>Total results</span></div>
+            <div>
+              <strong>{{ result.total_results }}</strong>
+              <span>Total results</span>
+            </div>
           }
+
           @if (result.unique_interaction_evidence_count !== undefined) {
-            <div><strong>{{ result.unique_interaction_evidence_count }}</strong><span>Interaction evidence</span></div>
+            <div>
+              <strong>{{ result.unique_interaction_evidence_count }}</strong>
+              <span>Interaction evidence</span>
+            </div>
           }
+
           @if (result.total_common_side_effects !== undefined) {
-            <div><strong>{{ result.total_common_side_effects }}</strong><span>Common effects</span></div>
+            <div>
+              <strong>{{ result.total_common_side_effects }}</strong>
+              <span>Common effects</span>
+            </div>
           }
+
         </div>
 
-        @if (result.adverse_effect_candidates?.length || result.results?.length || result.common_side_effects?.length || result.relationships?.length || result.treatment_relationships?.length) {
+        @if (
+          result.adverse_effect_candidates?.length ||
+          result.results?.length ||
+          result.common_side_effects?.length ||
+          result.relationships?.length ||
+          result.treatment_relationships?.length
+        ) {
+
           <div class="table-wrapper">
             <table>
               <thead>
@@ -152,26 +195,106 @@
                 </tr>
               </thead>
 
-<tbody>
-  @for (item of (result.adverse_effect_candidates || result.results || result.relationships || result.treatment_relationships || result.common_side_effects); track $index) {
-    <tr>
-      <td>{{ item.source?.name || item.source || item.drug || item.subject || item.side_effect || '—' }}</td>
-      <td>{{ item.relation || (item.side_effect ? 'COMMON_EFFECT' : '—') }}</td>
-      <td>{{ item.target?.name || item.target || item.object || item.disease || item.side_effect || '—' }}</td>
-      <td>{{ item.review_status || item.status || '—' }}</td>
-      <td>{{ item.candidate_id || '—' }}</td>
-    </tr>
-  }
-</tbody>
+              <tbody>
+                @for (
+                  item of (
+                    result.adverse_effect_candidates ||
+                    result.results ||
+                    result.relationships ||
+                    result.treatment_relationships ||
+                    result.common_side_effects ||
+                    []
+                  ).filter(item =>
+                    (
+                      item.subject ||
+                      item.drug?.name ||
+                      item.drug ||
+                      item.source?.name ||
+                      item.source
+                    ) &&
+                    (
+                      item.object ||
+                      item.target?.name ||
+                      item.target ||
+                      item.disease?.name ||
+                      item.disease ||
+                      item.side_effect
+                    )
+                  );
+                  track $index
+                ) {
 
+                  <tr>
+                    <td>
+                      {{
+                        item.side_effect
+                          ? (researchResult()?.drug_a + ' + ' + researchResult()?.drug_b)
+                          : (
+                              item.drug?.name ||
+                              item.drug ||
+                              item.source?.name ||
+                              item.source ||
+                              item.subject ||
+                              item.drug_name ||
+                              '—'
+                            )
+                      }}
+                    </td>
+
+                    <td>
+                      {{
+                        item.relation ||
+                        (
+                          item.drug || item.disease || item.source
+                            ? 'TREATS'
+                            : item.side_effect
+                              ? 'COMMON_EFFECT'
+                              : '—'
+                        )
+                      }}
+                    </td>
+
+                    <td>
+                      {{
+                        item.disease?.name ||
+                        item.disease ||
+                        item.target?.name ||
+                        item.target ||
+                        item.object ||
+                        item.side_effect ||
+                        '—'
+                      }}
+                    </td>
+
+                    <td>
+                      {{ item.review_status || item.status || '—' }}
+                    </td>
+
+                    <td>
+                      {{
+                        item.candidate_id ||
+                        (
+                          item.source_type === 'TASK1_GRAPH' ||
+                          item.status === 'manually_annotated'
+                            ? 'TASK 1'
+                            : '—'
+                        )
+                      }}
+                    </td>
+                  </tr>
+
+                }
+              </tbody>
             </table>
           </div>
+
         }
 
         <details>
           <summary>View complete JSON response</summary>
           <pre>{{ result | json }}</pre>
         </details>
+
       </div>
     }
   </section>
@@ -186,9 +309,13 @@
     </div>
 
     <div class="query-form">
+
       <label>
         Query type
-        <select [ngModel]="queryMode()" (ngModelChange)="queryMode.set($event)">
+        <select
+          [ngModel]="queryMode()"
+          (ngModelChange)="queryMode.set($event)"
+        >
           <option value="drug">Drug relationships</option>
           <option value="disease">Drugs for disease</option>
           <option value="manufacturer">Manufacturer</option>
@@ -202,22 +329,41 @@
 
       @if (['drug', 'disease', 'manufacturer', 'interactions', 'shared-diseases'].includes(queryMode())) {
         <label>
-          {{ queryMode() === 'drug' ? 'Drug name' : queryMode() === 'disease' ? 'Disease name' : queryMode() === 'manufacturer' ? 'Manufacturer name' : 'First drug' }}
-          <input [ngModel]="queryInput()" (ngModelChange)="queryInput.set($event)" placeholder="Enter a search term" />
+          {{
+            queryMode() === 'drug'
+              ? 'Drug name'
+              : queryMode() === 'disease'
+                ? 'Disease name'
+                : queryMode() === 'manufacturer'
+                  ? 'Manufacturer name'
+                  : 'First drug'
+          }}
+          <input
+            [ngModel]="queryInput()"
+            (ngModelChange)="queryInput.set($event)"
+            placeholder="Enter a search term"
+          />
         </label>
       }
 
       @if (queryMode() === 'interactions' || queryMode() === 'shared-diseases') {
         <label>
           Second drug
-          <input [ngModel]="queryInput2()" (ngModelChange)="queryInput2.set($event)" placeholder="Enter second drug" />
+          <input
+            [ngModel]="queryInput2()"
+            (ngModelChange)="queryInput2.set($event)"
+            placeholder="Enter second drug"
+          />
         </label>
       }
 
       @if (queryMode() === 'top') {
         <label>
           Relation
-          <select [ngModel]="queryRelation()" (ngModelChange)="queryRelation.set($event)">
+          <select
+            [ngModel]="queryRelation()"
+            (ngModelChange)="queryRelation.set($event)"
+          >
             <option value="CAUSES">CAUSES</option>
             <option value="TREATS">TREATS</option>
             <option value="INTERACTS_WITH">INTERACTS_WITH</option>
@@ -228,7 +374,10 @@
       @if (queryMode() === 'review') {
         <label>
           Review status
-          <select [ngModel]="queryReviewStatus()" (ngModelChange)="queryReviewStatus.set($event)">
+          <select
+            [ngModel]="queryReviewStatus()"
+            (ngModelChange)="queryReviewStatus.set($event)"
+          >
             <option value="PENDING">PENDING</option>
             <option value="MANUAL_REVIEW">MANUAL_REVIEW</option>
           </select>
@@ -238,22 +387,37 @@
       @if (queryMode() === 'evidence') {
         <label>
           Candidate ID
-          <input [ngModel]="candidateId()" (ngModelChange)="candidateId.set($event)" placeholder="RB11-000040" />
+          <input
+            [ngModel]="candidateId()"
+            (ngModelChange)="candidateId.set($event)"
+            placeholder="RB11-000040"
+          />
         </label>
       }
 
       @if (['top', 'review'].includes(queryMode())) {
         <label>
           Result limit
-          <input type="number" [ngModel]="queryLimit()" (ngModelChange)="queryLimit.set(+$event)" />
+          <input
+            type="number"
+            [ngModel]="queryLimit()"
+            (ngModelChange)="queryLimit.set(+$event)"
+          />
         </label>
       }
 
-      <button class="primary-button" (click)="runQuery()" [disabled]="queryLoading()">
+      <button
+        class="primary-button"
+        (click)="runQuery()"
+        [disabled]="queryLoading()"
+      >
         {{ queryLoading() ? 'Searching...' : 'Run query' }}
       </button>
 
-      <button class="secondary-button" (click)="resetQuery()">Reset</button>
+      <button class="secondary-button" (click)="resetQuery()">
+        Reset
+      </button>
+
     </div>
 
     @if (queryError()) {
@@ -266,6 +430,7 @@
         <pre>{{ result | json }}</pre>
       </div>
     }
+
   </section>
 
   <section class="panel">
@@ -278,24 +443,32 @@
     </div>
 
     <div class="filters">
+
       <input
         placeholder="Search drugs, effects or evidence..."
         [ngModel]="searchTerm()"
         (ngModelChange)="searchTerm.set($event)"
       />
 
-      <select [ngModel]="selectedRelation()" (ngModelChange)="selectedRelation.set($event)">
+      <select
+        [ngModel]="selectedRelation()"
+        (ngModelChange)="selectedRelation.set($event)"
+      >
         <option value="ALL">All relationships</option>
         <option value="TREATS">TREATS</option>
         <option value="CAUSES">CAUSES</option>
         <option value="INTERACTS_WITH">INTERACTS_WITH</option>
       </select>
 
-      <select [ngModel]="selectedStatus()" (ngModelChange)="selectedStatus.set($event)">
+      <select
+        [ngModel]="selectedStatus()"
+        (ngModelChange)="selectedStatus.set($event)"
+      >
         <option value="ALL">All statuses</option>
         <option value="PENDING">PENDING</option>
         <option value="MANUAL_REVIEW">MANUAL_REVIEW</option>
       </select>
+
     </div>
 
     <div class="table-wrapper">
@@ -311,22 +484,20 @@
           </tr>
         </thead>
 
-
-
-<tbody>
-  @for (item of filteredCandidates(); track item.candidate_id) {
-    <tr>
-      <td>{{ item.candidate_id }}</td>
-      <td>{{ item.subject }}</td>
-      <td>{{ item.relation }}</td>
-      <td>{{ item.object }}</td>
-      <td><span class="status">{{ item.review_status }}</span></td>
-      <td class="evidence-cell">{{ item.evidence }}</td>
-    </tr>
-  }
-</tbody>
-
-
+        <tbody>
+          @for (item of filteredCandidates(); track item.candidate_id) {
+            <tr>
+              <td>{{ item.candidate_id }}</td>
+              <td>{{ item.subject }}</td>
+              <td>{{ item.relation }}</td>
+              <td>{{ item.object }}</td>
+              <td>
+                <span class="status">{{ item.review_status }}</span>
+              </td>
+              <td class="evidence-cell">{{ item.evidence }}</td>
+            </tr>
+          }
+        </tbody>
 
       </table>
     </div>
@@ -334,6 +505,7 @@
     @if (filteredCandidates().length === 0 && !loading()) {
       <p class="empty-state">No matching records found.</p>
     }
+
   </section>
 
   <footer>

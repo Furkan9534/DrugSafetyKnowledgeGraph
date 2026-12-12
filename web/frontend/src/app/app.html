@@ -81,7 +81,7 @@
 
       <button (click)="runResearchQuestion('Q5')" [disabled]="researchLoading()">
         <span class="question-id">Q5</span>
-        <strong>Common adverse reactions</strong>
+        <strong>Drug Interaction Evidence</strong>
         <small>Compare Naproxen and Aspirin.</small>
       </button>
     </div>
@@ -184,8 +184,6 @@
   result.treatment_relationships?.length
 ) {
 
-        {
-
           <div class="table-wrapper">
             <table>
               <thead>
@@ -255,9 +253,18 @@
                       }}
                     </td>
 
-                    <td>
-                      {{ item.review_status || item.status || '—' }}
-                    </td>
+
+<td>
+  <span
+    class="status"
+    [class.status-manual-review]="(item.review_status || item.status || '').toUpperCase() === 'MANUAL_REVIEW'"
+    [class.status-pending]="(item.review_status || item.status || '').toUpperCase() === 'PENDING'"
+    [class.status-annotated]="(item.review_status || item.status || '').toLowerCase() === 'manually_annotated'"
+  >
+    {{ item.review_status || item.status || '—' }}
+  </span>
+</td>
+
 
                     <td>
                       {{
@@ -277,7 +284,7 @@
             </table>
           </div>
 
-        }
+
 
         <details>
           <summary>View complete JSON response</summary>
@@ -480,9 +487,16 @@
               <td>{{ item.subject }}</td>
               <td>{{ item.relation }}</td>
               <td>{{ item.object }}</td>
-              <td>
-                <span class="status">{{ item.review_status }}</span>
-              </td>
+   <td>
+  <span
+    class="status"
+     [class.status-manual-review]="(item.review_status || item.status || '').toUpperCase() === 'MANUAL_REVIEW'"
+     [class.status-pending]="(item.review_status || item.status || '').toUpperCase() === 'PENDING'"
+     [class.status-annotated]="(item.review_status || item.status || '').toLowerCase() === 'manually_annotated'"
+  >
+    {{ item.review_status }}
+  </span>
+</td>
               <td class="evidence-cell">{{ item.evidence }}</td>
             </tr>
           }

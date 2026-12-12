@@ -175,13 +175,16 @@
 
         </div>
 
-        @if (
-          result.adverse_effect_candidates?.length ||
-          result.results?.length ||
-          result.common_side_effects?.length ||
-          result.relationships?.length ||
-          result.treatment_relationships?.length
-        ) {
+      @if (
+  result.interaction_evidence?.length ||
+  result.adverse_effect_candidates?.length ||
+  result.results?.length ||
+  result.common_side_effects?.length ||
+  result.relationships?.length ||
+  result.treatment_relationships?.length
+) {
+
+        {
 
           <div class="table-wrapper">
             <table>
@@ -196,33 +199,19 @@
               </thead>
 
               <tbody>
-                @for (
-                  item of (
-                    result.adverse_effect_candidates ||
-                    result.results ||
-                    result.relationships ||
-                    result.treatment_relationships ||
-                    result.common_side_effects ||
-                    []
-                  ).filter(item =>
-                    (
-                      item.subject ||
-                      item.drug?.name ||
-                      item.drug ||
-                      item.source?.name ||
-                      item.source
-                    ) &&
-                    (
-                      item.object ||
-                      item.target?.name ||
-                      item.target ||
-                      item.disease?.name ||
-                      item.disease ||
-                      item.side_effect
-                    )
-                  );
-                  track $index
-                ) {
+                 @for (
+  item of (
+    result.interaction_evidence ||
+    result.adverse_effect_candidates ||
+    result.results ||
+    result.relationships ||
+    result.treatment_relationships ||
+    result.common_side_effects ||
+    []
+  );
+  track $index
+) {
+
 
                   <tr>
                     <td>

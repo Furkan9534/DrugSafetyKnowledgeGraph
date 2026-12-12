@@ -1,1 +1,77 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #203b3a;
+  background: #f3f7f6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  --teal-950: #103b39;
+  --teal-900: #164b47;
+  --teal-800: #1d625c;
+  --teal-700: #247d74;
+  --teal-600: #31978b;
+  --teal-100: #dff2ee;
+  --teal-50: #eff8f6;
+
+  --ink: #203b3a;
+  --muted: #718582;
+  --line: #e2ece9;
+  --surface: #ffffff;
+  --page: #f3f7f6;
+
+  --shadow-sm: 0 2px 8px rgba(20, 59, 55, 0.04);
+  --shadow-md: 0 8px 24px rgba(20, 59, 55, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--page);
+  color: var(--ink);
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+input,
+select,
+textarea {
+  color: var(--ink);
+}
+
+::selection {
+  color: #ffffff;
+  background: var(--teal-700);
+}
+
+:focus-visible {
+  outline: 3px solid rgba(49, 151, 139, 0.25);
+  outline-offset: 2px;
+}

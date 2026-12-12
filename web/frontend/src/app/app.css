@@ -1,0 +1,342 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f6fa;
+  color: #202b3c;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.topbar {
+  background: #17243a;
+  color: white;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: #3569d4;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.brand h1 {
+  font-size: 19px;
+  margin: 0 0 5px;
+}
+
+.brand p {
+  margin: 0;
+  font-size: 12px;
+  color: #b6c3d8;
+}
+
+.version {
+  font-size: 13px;
+  color: #d7e4f7;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #36c991;
+  margin-right: 7px;
+}
+
+.container {
+  max-width: 1500px;
+  margin: auto;
+  padding: 36px 5%;
+}
+
+.page-heading,
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.eyebrow {
+  color: #3569d4;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.page-heading h2 {
+  font-size: 30px;
+  margin: 8px 0;
+}
+
+.subtitle,
+.section-heading p {
+  color: #78869a;
+  font-size: 14px;
+}
+
+.refresh-button {
+  background: #3569d4;
+  color: white;
+  border: 0;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.stat-card,
+.review-card,
+.data-section {
+  background: white;
+  border: 1px solid #e6eaf0;
+  border-radius: 12px;
+}
+
+.stat-card {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stat-label {
+  color: #748196;
+  font-size: 13px;
+}
+
+.stat-card strong {
+  font-size: 32px;
+  color: #25344d;
+}
+
+.stat-description {
+  font-size: 12px;
+  color: #929eaf;
+}
+
+.primary-card {
+  border-top: 3px solid #3569d4;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.review-card {
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.review-card div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.review-card span {
+  font-size: 12px;
+  color: #78869a;
+}
+
+.review-card strong {
+  font-size: 22px;
+}
+
+.review-indicator {
+  width: 10px;
+  height: 36px;
+  border-radius: 8px;
+}
+
+.pending { background: #e7a63b; }
+.manual { background: #8b70d8; }
+.mapped { background: #35ad83; }
+.warning { background: #dc755b; }
+
+.data-section {
+  margin-top: 30px;
+  padding: 24px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.record-count {
+  background: #edf2fb;
+  color: #3569d4;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.filters input,
+.filters select {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #dfe5ee;
+  border-radius: 8px;
+  background: white;
+  font-size: 13px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+}
+
+th {
+  background: #f7f9fc;
+  color: #718096;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+
+th, td {
+  padding: 15px 12px;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 13px;
+}
+
+td {
+  color: #4a586d;
+}
+
+.drug-name {
+  font-weight: bold;
+  color: #25344d;
+}
+
+.relation-tag,
+.review-tag {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.relation-tag.causes {
+  background: #fff0ed;
+  color: #bd5948;
+}
+
+.relation-tag.treats {
+  background: #e8f7ef;
+  color: #26865b;
+}
+
+.relation-tag.interacts {
+  background: #edf1ff;
+  color: #526bc1;
+}
+
+.review-tag.pending {
+  background: #fff4dc;
+  color: #a87517;
+}
+
+.review-tag.manual {
+  background: #f0ebff;
+  color: #7658b8;
+}
+
+.empty-state,
+.message {
+  text-align: center;
+  padding: 40px;
+  color: #78869a;
+}
+
+.error-message {
+  margin-top: 25px;
+  padding: 18px;
+  background: #fff0ed;
+  color: #a33e32;
+  border-radius: 8px;
+}
+
+footer {
+  margin-top: 28px;
+  text-align: center;
+  color: #8995a6;
+  font-size: 11px;
+}
+
+@media (max-width: 900px) {
+  .stats-grid,
+  .review-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .filters {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .topbar,
+  .page-heading,
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .stats-grid,
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 24px 4%;
+  }
+}

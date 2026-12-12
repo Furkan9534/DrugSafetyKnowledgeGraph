@@ -1,0 +1,198 @@
+
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">DS</div>
+      <div>
+        <h1>Drug Safety Knowledge Graph</h1>
+        <p>FDA Drug Information Analysis · Task 2</p>
+      </div>
+    </div>
+
+    <div class="version">
+      <span class="status-dot"></span>
+      V11 · API Connected
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-heading">
+      <div>
+        <p class="eyebrow">KNOWLEDGE GRAPH ANALYTICS</p>
+        <h2>Drug Safety Dashboard</h2>
+        <p class="subtitle">
+          Explore extracted drug relationships and FDA safety evidence.
+        </p>
+      </div>
+
+      <button class="refresh-button" (click)="loadData()">
+        ↻ Refresh data
+      </button>
+    </section>
+
+    @if (loading()) {
+      <div class="message">Loading drug safety data...</div>
+    }
+
+    @if (error()) {
+      <div class="error-message">{{ error() }}</div>
+    }
+
+    @if (!loading() && !error()) {
+      <section class="stats-grid">
+        <article class="stat-card primary-card">
+          <span class="stat-label">Total Candidates</span>
+          <strong>{{ totalCandidates() }}</strong>
+          <span class="stat-description">Extracted relationships</span>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-label">Treats</span>
+          <strong>{{ treatsCount() }}</strong>
+          <span class="stat-description">Treatment relationships</span>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-label">Causes</span>
+          <strong>{{ causesCount() }}</strong>
+          <span class="stat-description">Reported adverse reactions</span>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-label">Interactions</span>
+          <strong>{{ interactionsCount() }}</strong>
+          <span class="stat-description">Drug interactions</span>
+        </article>
+      </section>
+
+      <section class="review-grid">
+        <article class="review-card">
+          <div class="review-indicator pending"></div>
+          <div>
+            <span>Pending</span>
+            <strong>{{ pendingCount() }}</strong>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-indicator manual"></div>
+          <div>
+            <span>Manual Review</span>
+            <strong>{{ manualReviewCount() }}</strong>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-indicator mapped"></div>
+          <div>
+            <span>Normalization Mapped</span>
+            <strong>{{ normalizationMetadata().mapped ?? 0 }}</strong>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-indicator warning"></div>
+          <div>
+            <span>Review Required</span>
+            <strong>{{ normalizationMetadata().review_required ?? 0 }}</strong>
+          </div>
+        </article>
+      </section>
+
+      <section class="data-section">
+        <div class="section-heading">
+          <div>
+            <h2>Extracted Relationships</h2>
+            <p>Search and inspect FDA-derived candidate records.</p>
+          </div>
+          <span class="record-count">
+            {{ filteredCandidates().length }} records
+          </span>
+        </div>
+
+        <div class="filters">
+          <input
+            type="text"
+            placeholder="Search drug, reaction or evidence..."
+            [ngModel]="searchTerm()"
+            (ngModelChange)="searchTerm.set($event)"
+          />
+
+          <select
+            [ngModel]="selectedRelation()"
+            (ngModelChange)="selectedRelation.set($event)"
+          >
+            <option value="ALL">All relationships</option>
+            <option value="TREATS">TREATS</option>
+            <option value="CAUSES">CAUSES</option>
+            <option value="INTERACTS_WITH">INTERACTS_WITH</option>
+          </select>
+
+          <select
+            [ngModel]="selectedStatus()"
+            (ngModelChange)="selectedStatus.set($event)"
+          >
+            <option value="ALL">All review statuses</option>
+            <option value="PENDING">PENDING</option>
+            <option value="MANUAL_REVIEW">MANUAL_REVIEW</option>
+          </select>
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Drug / Subject</th>
+                <th>Relationship</th>
+                <th>Target / Object</th>
+                <th>Review Status</th>
+                <th>Evidence Context</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              @for (item of filteredCandidates(); track $index) {
+                <tr>
+                  <td class="drug-name">{{ item.subject || 'N/A' }}</td>
+                  <td>
+                    <span class="relation-tag"
+                      [class.causes]="item.relation === 'CAUSES'"
+                      [class.treats]="item.relation === 'TREATS'"
+                      [class.interacts]="item.relation === 'INTERACTS_WITH'">
+                      {{ item.relation }}
+                    </span>
+                  </td>
+                  <td>{{ item.object || 'N/A' }}</td>
+                  <td>
+                    <span class="review-tag"
+                      [class.pending]="item.review_status === 'PENDING'"
+                      [class.manual]="item.review_status === 'MANUAL_REVIEW'">
+                      {{ item.review_status || 'N/A' }}
+                    </span>
+                  </td>
+                  <td>{{ item.evidence_context_status || 'N/A' }}</td>
+                </tr>
+              } @empty {
+                <tr>
+                  <td colspan="5" class="empty-state">
+                    No matching records found.
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer>
+        <p>
+          Drug Safety Knowledge Graph · Task 2 · Rule-Based Extraction V11
+        </p>
+        <p>
+          Reported adverse reactions do not independently establish causality.
+        </p>
+      </footer>
+    }
+  </main>
+</div>
+

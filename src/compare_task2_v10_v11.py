@@ -60,6 +60,17 @@ def build_candidate_index(candidates):
 
     return index, duplicates
 
+SUSPICIOUS_WARNING_TERMS = [
+    "Hematologic Toxicity",
+    "Cardiovascular Thrombotic Events",
+    "GI Bleeding",
+    "GI Bleeding, Ulceration and Perforation",
+    "Hepatotoxicity",
+    "Renal Toxicity and Hyperkalemia",
+    "Anaphylactic Reactions",
+    "Serious Skin Reactions",
+]
+
 
 def main():
 
@@ -159,10 +170,11 @@ def main():
     suspicious_samples = [
         (old_candidate, new_candidate)
         for old_candidate, new_candidate in changed_evidence
-        if (
-            "Hematologic Toxicity" in str(new_candidate.get("evidence", ""))
-            or "Cardiovascular Thrombotic Events" in str(new_candidate.get("evidence", ""))
-            or "GI Bleeding" in str(new_candidate.get("evidence", ""))
+        if any(
+            term.lower() in str(
+                new_candidate.get("evidence", "")
+            ).lower()
+            for term in SUSPICIOUS_WARNING_TERMS
         )
     ]
 

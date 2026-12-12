@@ -359,6 +359,7 @@ def find_adverse_section_positions(text):
         "cystitis",
         "dysuria",
         "hematuria",
+        "syndrome",
     ]
 
     for section in sorted(
@@ -1987,6 +1988,7 @@ def test_v11_real_fda_passage():
         print("Target passage not found.")
         return
 
+    print("\nDETECTED SECTIONS:", find_adverse_section_positions(passage["passage_text"]))
     generic_mapping, _, _, _ = load_normalization_data()
 
     candidates = extract_adverse_reactions(
@@ -2039,4 +2041,5 @@ if __name__ == "__main__":
     audit_all_fda_adverse_sections()
     test_nervous_system_overlap()
     test_adverse_reaction_section_mapping()
+    test_v11_real_fda_passage()
     main()

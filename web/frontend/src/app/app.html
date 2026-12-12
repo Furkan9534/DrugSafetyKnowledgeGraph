@@ -1,198 +1,364 @@
 
 <div class="app-shell">
-  <header class="topbar">
-    <div class="brand">
-      <div class="brand-icon">DS</div>
-      <div>
-        <h1>Drug Safety Knowledge Graph</h1>
-        <p>FDA Drug Information Analysis · Task 2</p>
-      </div>
-    </div>
 
-    <div class="version">
-      <span class="status-dot"></span>
-      V11 · API Connected
+  <header class="topbar">
+    <div>
+      <span class="eyebrow">DRUG SAFETY KNOWLEDGE GRAPH</span>
+      <h1>Drug Safety Explorer</h1>
+      <p>Explore drug relationships, indications, adverse reactions and interactions.</p>
     </div>
+    <button class="refresh-button" (click)="loadData()">Refresh data</button>
   </header>
 
-  <main class="container">
-    <section class="page-heading">
+  @if (loading()) {
+    <div class="notice">Loading project data...</div>
+  }
+
+  @if (error()) {
+    <div class="error-message">{{ error() }}</div>
+  }
+
+  <section class="stats-grid">
+    <article class="stat-card">
+      <span>Total candidates</span>
+      <strong>{{ totalCandidates() }}</strong>
+    </article>
+    <article class="stat-card">
+      <span>Treatment candidates</span>
+      <strong>{{ treatsCount() }}</strong>
+    </article>
+    <article class="stat-card">
+      <span>Adverse reaction candidates</span>
+      <strong>{{ causesCount() }}</strong>
+    </article>
+    <article class="stat-card">
+      <span>Interaction candidates</span>
+      <strong>{{ interactionsCount() }}</strong>
+    </article>
+    <article class="stat-card">
+      <span>Pending review</span>
+      <strong>{{ pendingCount() }}</strong>
+    </article>
+    <article class="stat-card">
+      <span>Manual review</span>
+      <strong>{{ manualReviewCount() }}</strong>
+    </article>
+  </section>
+
+  <section class="panel">
+    <div class="section-heading">
       <div>
-        <p class="eyebrow">KNOWLEDGE GRAPH ANALYTICS</p>
-        <h2>Drug Safety Dashboard</h2>
-        <p class="subtitle">
-          Explore extracted drug relationships and FDA safety evidence.
-        </p>
+        <span class="eyebrow">RESEARCH MODULE</span>
+        <h2>Research Questions</h2>
+        <p>Run the five predefined research queries.</p>
       </div>
+    </div>
 
-      <button class="refresh-button" (click)="loadData()">
-        ↻ Refresh data
+    <div class="research-grid">
+      <button (click)="runResearchQuestion('Q1')" [disabled]="researchLoading()">
+        <span class="question-id">Q1</span>
+        <strong>Drug treatment relationships</strong>
+        <small>Which diseases are treated by Ibuprofen?</small>
       </button>
-    </section>
 
-    @if (loading()) {
-      <div class="message">Loading drug safety data...</div>
+      <button (click)="runResearchQuestion('Q2')" [disabled]="researchLoading()">
+        <span class="question-id">Q2</span>
+        <strong>Disease and drug discovery</strong>
+        <small>Which drugs are associated with rheumatoid arthritis?</small>
+      </button>
+
+      <button (click)="runResearchQuestion('Q3')" [disabled]="researchLoading()">
+        <span class="question-id">Q3</span>
+        <strong>Adverse reaction analysis</strong>
+        <small>What adverse reactions are reported for related drugs?</small>
+      </button>
+
+      <button (click)="runResearchQuestion('Q4')" [disabled]="researchLoading()">
+        <span class="question-id">Q4</span>
+        <strong>Drug interaction analysis</strong>
+        <small>Investigate Naproxen and Warfarin.</small>
+      </button>
+
+      <button (click)="runResearchQuestion('Q5')" [disabled]="researchLoading()">
+        <span class="question-id">Q5</span>
+        <strong>Common adverse reactions</strong>
+        <small>Compare Naproxen and Aspirin.</small>
+      </button>
+    </div>
+
+    <div class="research-parameters">
+      <label>
+        Disease name (Q3)
+        <input [ngModel]="researchDisease()" (ngModelChange)="researchDisease.set($event)" />
+      </label>
+
+      <label>
+        First drug (Q4 / Q5)
+        <input [ngModel]="researchDrugA()" (ngModelChange)="researchDrugA.set($event)" />
+      </label>
+
+      <label>
+        Second drug (Q4 / Q5)
+        <input [ngModel]="researchDrugB()" (ngModelChange)="researchDrugB.set($event)" />
+      </label>
+    </div>
+
+    @if (researchLoading()) {
+      <div class="notice">Running research query...</div>
     }
 
-    @if (error()) {
-      <div class="error-message">{{ error() }}</div>
+    @if (researchError()) {
+      <div class="error-message">{{ researchError() }}</div>
     }
 
-    @if (!loading() && !error()) {
-      <section class="stats-grid">
-        <article class="stat-card primary-card">
-          <span class="stat-label">Total Candidates</span>
-          <strong>{{ totalCandidates() }}</strong>
-          <span class="stat-description">Extracted relationships</span>
-        </article>
-
-        <article class="stat-card">
-          <span class="stat-label">Treats</span>
-          <strong>{{ treatsCount() }}</strong>
-          <span class="stat-description">Treatment relationships</span>
-        </article>
-
-        <article class="stat-card">
-          <span class="stat-label">Causes</span>
-          <strong>{{ causesCount() }}</strong>
-          <span class="stat-description">Reported adverse reactions</span>
-        </article>
-
-        <article class="stat-card">
-          <span class="stat-label">Interactions</span>
-          <strong>{{ interactionsCount() }}</strong>
-          <span class="stat-description">Drug interactions</span>
-        </article>
-      </section>
-
-      <section class="review-grid">
-        <article class="review-card">
-          <div class="review-indicator pending"></div>
+    @if (researchResult(); as result) {
+      <div class="result-panel">
+        <div class="result-heading">
           <div>
-            <span>Pending</span>
-            <strong>{{ pendingCount() }}</strong>
+            <span class="eyebrow">QUERY RESULT</span>
+            <h3>{{ result.research_question }}</h3>
           </div>
-        </article>
-
-        <article class="review-card">
-          <div class="review-indicator manual"></div>
-          <div>
-            <span>Manual Review</span>
-            <strong>{{ manualReviewCount() }}</strong>
-          </div>
-        </article>
-
-        <article class="review-card">
-          <div class="review-indicator mapped"></div>
-          <div>
-            <span>Normalization Mapped</span>
-            <strong>{{ normalizationMetadata().mapped ?? 0 }}</strong>
-          </div>
-        </article>
-
-        <article class="review-card">
-          <div class="review-indicator warning"></div>
-          <div>
-            <span>Review Required</span>
-            <strong>{{ normalizationMetadata().review_required ?? 0 }}</strong>
-          </div>
-        </article>
-      </section>
-
-      <section class="data-section">
-        <div class="section-heading">
-          <div>
-            <h2>Extracted Relationships</h2>
-            <p>Search and inspect FDA-derived candidate records.</p>
-          </div>
-          <span class="record-count">
-            {{ filteredCandidates().length }} records
-          </span>
+          <button class="secondary-button" (click)="researchResult.set(null)">Clear</button>
         </div>
 
-        <div class="filters">
-          <input
-            type="text"
-            placeholder="Search drug, reaction or evidence..."
-            [ngModel]="searchTerm()"
-            (ngModelChange)="searchTerm.set($event)"
-          />
+        <div class="result-stats">
+          @if (result.total_treatment_relationships !== undefined) {
+            <div><strong>{{ result.total_treatment_relationships }}</strong><span>Treatment relationships</span></div>
+          }
+          @if (result.total_adverse_effect_candidates !== undefined) {
+            <div><strong>{{ result.total_adverse_effect_candidates }}</strong><span>Adverse effect candidates</span></div>
+          }
+          @if (result.total_results !== undefined) {
+            <div><strong>{{ result.total_results }}</strong><span>Total results</span></div>
+          }
+          @if (result.unique_interaction_evidence_count !== undefined) {
+            <div><strong>{{ result.unique_interaction_evidence_count }}</strong><span>Interaction evidence</span></div>
+          }
+          @if (result.total_common_side_effects !== undefined) {
+            <div><strong>{{ result.total_common_side_effects }}</strong><span>Common effects</span></div>
+          }
+        </div>
 
-          <select
-            [ngModel]="selectedRelation()"
-            (ngModelChange)="selectedRelation.set($event)"
-          >
-            <option value="ALL">All relationships</option>
-            <option value="TREATS">TREATS</option>
+        @if (result.adverse_effect_candidates?.length || result.results?.length || result.common_side_effects?.length || result.relationships?.length || result.treatment_relationships?.length) {
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Drug / Subject</th>
+                  <th>Relationship</th>
+                  <th>Target / Effect</th>
+                  <th>Review status</th>
+                  <th>Candidate ID</th>
+                </tr>
+              </thead>
+              <tbody>
+                @for (item of (result.adverse_effect_candidates || result.results || result.relationships || result.treatment_relationships || result.common_side_effects); track $index) {
+                  <tr>
+                    <td>{{ item.drug || item.subject || item.side_effect || '—' }}</td>
+                    <td>{{ item.relation || (item.side_effect ? 'COMMON_EFFECT' : '—') }}</td>
+                    <td>{{ item.object || item.disease || item.side_effect || '—' }}</td>
+                    <td>{{ item.review_status || '—' }}</td>
+                    <td>{{ item.candidate_id || '—' }}</td>
+                  </tr>
+                }
+              </tbody>
+            </table>
+          </div>
+        }
+
+        <details>
+          <summary>View complete JSON response</summary>
+          <pre>{{ result | json }}</pre>
+        </details>
+      </div>
+    }
+  </section>
+
+  <section class="panel">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">KNOWLEDGE GRAPH</span>
+        <h2>Advanced Query Explorer</h2>
+        <p>Search the graph and extracted evidence.</p>
+      </div>
+    </div>
+
+    <div class="query-form">
+      <label>
+        Query type
+        <select [ngModel]="queryMode()" (ngModelChange)="queryMode.set($event)">
+          <option value="drug">Drug relationships</option>
+          <option value="disease">Drugs for disease</option>
+          <option value="manufacturer">Manufacturer</option>
+          <option value="interactions">Drug interactions</option>
+          <option value="top">Top relationships</option>
+          <option value="review">Review queue</option>
+          <option value="evidence">Evidence lookup</option>
+          <option value="shared-diseases">Shared diseases</option>
+        </select>
+      </label>
+
+      @if (['drug', 'disease', 'manufacturer', 'interactions', 'shared-diseases'].includes(queryMode())) {
+        <label>
+          {{ queryMode() === 'drug' ? 'Drug name' : queryMode() === 'disease' ? 'Disease name' : queryMode() === 'manufacturer' ? 'Manufacturer name' : 'First drug' }}
+          <input [ngModel]="queryInput()" (ngModelChange)="queryInput.set($event)" placeholder="Enter a search term" />
+        </label>
+      }
+
+      @if (queryMode() === 'interactions' || queryMode() === 'shared-diseases') {
+        <label>
+          Second drug
+          <input [ngModel]="queryInput2()" (ngModelChange)="queryInput2.set($event)" placeholder="Enter second drug" />
+        </label>
+      }
+
+      @if (queryMode() === 'top') {
+        <label>
+          Relation
+          <select [ngModel]="queryRelation()" (ngModelChange)="queryRelation.set($event)">
             <option value="CAUSES">CAUSES</option>
+            <option value="TREATS">TREATS</option>
             <option value="INTERACTS_WITH">INTERACTS_WITH</option>
           </select>
+        </label>
+      }
 
-          <select
-            [ngModel]="selectedStatus()"
-            (ngModelChange)="selectedStatus.set($event)"
-          >
-            <option value="ALL">All review statuses</option>
+      @if (queryMode() === 'review') {
+        <label>
+          Review status
+          <select [ngModel]="queryReviewStatus()" (ngModelChange)="queryReviewStatus.set($event)">
             <option value="PENDING">PENDING</option>
             <option value="MANUAL_REVIEW">MANUAL_REVIEW</option>
           </select>
-        </div>
+        </label>
+      }
 
-        <div class="table-wrapper">
-          <table>
-            <thead>
-              <tr>
-                <th>Drug / Subject</th>
-                <th>Relationship</th>
-                <th>Target / Object</th>
-                <th>Review Status</th>
-                <th>Evidence Context</th>
-              </tr>
-            </thead>
+      @if (queryMode() === 'evidence') {
+        <label>
+          Candidate ID
+          <input [ngModel]="candidateId()" (ngModelChange)="candidateId.set($event)" placeholder="RB11-000040" />
+        </label>
+      }
 
-            <tbody>
-              @for (item of filteredCandidates(); track $index) {
-                <tr>
-                  <td class="drug-name">{{ item.subject || 'N/A' }}</td>
-                  <td>
-                    <span class="relation-tag"
-                      [class.causes]="item.relation === 'CAUSES'"
-                      [class.treats]="item.relation === 'TREATS'"
-                      [class.interacts]="item.relation === 'INTERACTS_WITH'">
-                      {{ item.relation }}
-                    </span>
-                  </td>
-                  <td>{{ item.object || 'N/A' }}</td>
-                  <td>
-                    <span class="review-tag"
-                      [class.pending]="item.review_status === 'PENDING'"
-                      [class.manual]="item.review_status === 'MANUAL_REVIEW'">
-                      {{ item.review_status || 'N/A' }}
-                    </span>
-                  </td>
-                  <td>{{ item.evidence_context_status || 'N/A' }}</td>
-                </tr>
-              } @empty {
-                <tr>
-                  <td colspan="5" class="empty-state">
-                    No matching records found.
-                  </td>
-                </tr>
-              }
-            </tbody>
-          </table>
-        </div>
-      </section>
+      @if (['top', 'review'].includes(queryMode())) {
+        <label>
+          Result limit
+          <input type="number" [ngModel]="queryLimit()" (ngModelChange)="queryLimit.set(+$event)" />
+        </label>
+      }
 
-      <footer>
-        <p>
-          Drug Safety Knowledge Graph · Task 2 · Rule-Based Extraction V11
-        </p>
-        <p>
-          Reported adverse reactions do not independently establish causality.
-        </p>
-      </footer>
+      <button class="primary-button" (click)="runQuery()" [disabled]="queryLoading()">
+        {{ queryLoading() ? 'Searching...' : 'Run query' }}
+      </button>
+
+      <button class="secondary-button" (click)="resetQuery()">Reset</button>
+    </div>
+
+    @if (queryError()) {
+      <div class="error-message">{{ queryError() }}</div>
     }
-  </main>
-</div>
 
+    @if (queryResult(); as result) {
+      <div class="result-panel">
+        <h3>Query response</h3>
+        <pre>{{ result | json }}</pre>
+      </div>
+    }
+  </section>
+
+  <section class="panel">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">TASK 2</span>
+        <h2>Candidate Records</h2>
+        <p>Extracted records from FDA labeling. Review status must be considered.</p>
+      </div>
+    </div>
+
+    <div class="filters">
+      <input
+        placeholder="Search drugs, effects or evidence..."
+        [ngModel]="searchTerm()"
+        (ngModelChange)="searchTerm.set($event)"
+      />
+
+      <select [ngModel]="selectedRelation()" (ngModelChange)="selectedRelation.set($event)">
+        <option value="ALL">All relationships</option>
+        <option value="TREATS">TREATS</option>
+        <option value="CAUSES">CAUSES</option>
+        <option value="INTERACTS_WITH">INTERACTS_WITH</option>
+      </select>
+
+      <select [ngModel]="selectedStatus()" (ngModelChange)="selectedStatus.set($event)">
+        <option value="ALL">All statuses</option>
+        <option value="PENDING">PENDING</option>
+        <option value="MANUAL_REVIEW">MANUAL_REVIEW</option>
+      </select>
+    </div>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Candidate ID</th>
+            <th>Subject</th>
+            <th>Relation</th>
+            <th>Object</th>
+            <th>Status</th>
+            <th>Evidence</th>
+          </tr>
+        </thead>
+
+<tbody>
+  @for (item of (result.adverse_effect_candidates || result.results || result.relationships || result.treatment_relationships || result.common_side_effects); track $index) {
+    <tr>
+      <td>
+        {{
+          item.source?.name ||
+          item.source ||
+          item.drug ||
+          item.subject ||
+          item.side_effect ||
+          '—'
+        }}
+      </td>
+
+      <td>
+        {{
+          item.relation ||
+          (item.side_effect ? 'COMMON_EFFECT' : '—')
+        }}
+      </td>
+
+      <td>
+        {{
+          item.target?.name ||
+          item.target ||
+          item.object ||
+          item.disease ||
+          item.side_effect ||
+          '—'
+        }}
+      </td>
+
+      <td>{{ item.review_status || item.status || '—' }}</td>
+
+      <td>{{ item.candidate_id || '—' }}</td>
+    </tr>
+  }
+</tbody>
+
+      </table>
+    </div>
+
+    @if (filteredCandidates().length === 0 && !loading()) {
+      <p class="empty-state">No matching records found.</p>
+    }
+  </section>
+
+  <footer>
+    Drug Safety Knowledge Graph · Task 1: Structured graph · Task 2: Extracted candidates
+    <p>Extracted candidates are not automatically verified clinical facts. Adverse reaction records do not establish causality.</p>
+  </footer>
+
+</div>

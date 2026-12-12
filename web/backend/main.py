@@ -274,3 +274,4 @@ def research_question_4(
     drug_b: str
 ):
     return query_engine.interactions_between(drug_a, drug_b)
+

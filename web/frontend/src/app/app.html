@@ -151,17 +151,19 @@
                   <th>Candidate ID</th>
                 </tr>
               </thead>
-              <tbody>
-                @for (item of (result.adverse_effect_candidates || result.results || result.relationships || result.treatment_relationships || result.common_side_effects); track $index) {
-                  <tr>
-                    <td>{{ item.drug || item.subject || item.side_effect || '—' }}</td>
-                    <td>{{ item.relation || (item.side_effect ? 'COMMON_EFFECT' : '—') }}</td>
-                    <td>{{ item.object || item.disease || item.side_effect || '—' }}</td>
-                    <td>{{ item.review_status || '—' }}</td>
-                    <td>{{ item.candidate_id || '—' }}</td>
-                  </tr>
-                }
-              </tbody>
+
+<tbody>
+  @for (item of (result.adverse_effect_candidates || result.results || result.relationships || result.treatment_relationships || result.common_side_effects); track $index) {
+    <tr>
+      <td>{{ item.source?.name || item.source || item.drug || item.subject || item.side_effect || '—' }}</td>
+      <td>{{ item.relation || (item.side_effect ? 'COMMON_EFFECT' : '—') }}</td>
+      <td>{{ item.target?.name || item.target || item.object || item.disease || item.side_effect || '—' }}</td>
+      <td>{{ item.review_status || item.status || '—' }}</td>
+      <td>{{ item.candidate_id || '—' }}</td>
+    </tr>
+  }
+</tbody>
+
             </table>
           </div>
         }
@@ -309,44 +311,22 @@
           </tr>
         </thead>
 
+
+
 <tbody>
-  @for (item of (result.adverse_effect_candidates || result.results || result.relationships || result.treatment_relationships || result.common_side_effects); track $index) {
+  @for (item of filteredCandidates(); track item.candidate_id) {
     <tr>
-      <td>
-        {{
-          item.source?.name ||
-          item.source ||
-          item.drug ||
-          item.subject ||
-          item.side_effect ||
-          '—'
-        }}
-      </td>
-
-      <td>
-        {{
-          item.relation ||
-          (item.side_effect ? 'COMMON_EFFECT' : '—')
-        }}
-      </td>
-
-      <td>
-        {{
-          item.target?.name ||
-          item.target ||
-          item.object ||
-          item.disease ||
-          item.side_effect ||
-          '—'
-        }}
-      </td>
-
-      <td>{{ item.review_status || item.status || '—' }}</td>
-
-      <td>{{ item.candidate_id || '—' }}</td>
+      <td>{{ item.candidate_id }}</td>
+      <td>{{ item.subject }}</td>
+      <td>{{ item.relation }}</td>
+      <td>{{ item.object }}</td>
+      <td><span class="status">{{ item.review_status }}</span></td>
+      <td class="evidence-cell">{{ item.evidence }}</td>
     </tr>
   }
 </tbody>
+
+
 
       </table>
     </div>

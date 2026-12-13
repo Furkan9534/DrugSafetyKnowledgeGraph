@@ -2,50 +2,63 @@
 
 ## 1. Project Overview
 
-This project develops a prototype Knowledge Graph for drug safety and indication discovery using structured metadata and textual information from the openFDA Drug Label API.
+This project develops a Drug Safety Knowledge Graph prototype for drug safety exploration and indication discovery using structured metadata and textual information from the [openFDA Drug Label API](https://open.fda.gov/apis/drug/label/).
 
-The initial scope focuses on selected Non-Steroidal Anti-Inflammatory Drugs (NSAIDs), including ibuprofen, naproxen, aspirin, and diclofenac.
+The project consists of two main tasks:
 
-The Knowledge Graph represents relationships between:
+- **Task 1 – Structured Knowledge Graph Construction:** Building a knowledge graph from structured openFDA metadata and manually annotated relationships.
+- **Task 2 – Text-Based Relationship Extraction:** Extracting therapeutic indications, adverse reactions, and drug interactions from drug label text using rule-based and Large Language Model (LLM)-based methods.
 
-- Drugs
-- Diseases and medical conditions
-- Side effects
-- Manufacturers
+The system combines graph-based data representation, evidence-based relationship extraction, and an interactive web interface.
 
-The project uses Python and NetworkX to construct, validate, query, and visualize the graph.
+The main relationship types are:
 
-**Important:** This is a research prototype. It is not intended for clinical decision-making or as a substitute for professional medical advice.
+| Relationship | Description |
+|---|---|
+| `MANUFACTURED_BY` | Associates a drug with its manufacturer. |
+| `TREATS` | Associates a drug with a therapeutic indication. |
+| `CAUSES` | Represents an adverse reaction reported in a drug label. |
+| `INTERACTS_WITH` | Represents a reported interaction between drugs or substances. |
 
-## 2. Data Source
+**Important:** This project is a research prototype. It is not intended for clinical decision-making, diagnosis, or as a substitute for professional medical advice.
 
-The data is obtained from the openFDA Drug Label API:
+---
 
-https://open.fda.gov/apis/drug/label/
+## 2. Data Sources
 
-### Structured metadata fields
+The primary data source is the openFDA Drug Label API.
+
+### 2.1 Structured Metadata
+
+The following metadata fields are used:
 
 - `openfda.brand_name`
 - `openfda.generic_name`
 - `openfda.manufacturer_name`
 - `openfda.product_type`
 
-### Textual fields
+### 2.2 Drug Label Text Sections
+
+Task 2 focuses on the following textual sections:
 
 - `indications_and_usage`
 - `adverse_reactions`
-- `warnings`
 - `drug_interactions`
 
-### Dataset
+The `warnings` section is also available in the original dataset and may support future extensions.
 
-- Original downloaded dataset: 400 records
-- Selected dataset used for graph construction: 300 records
-- Selection method: deterministic selection
-- Accepted records: 300
-- Skipped records: 0
-- Manual annotations: 24
-- Annotation source records: 3 FDA labels
+### 2.3 Task 1 Dataset
+
+The initial dataset was prepared from 400 downloaded drug label records.
+
+| Dataset information | Value |
+|---|---:|
+| Original downloaded records | 400 |
+| Selected records | 300 |
+| Accepted records | 300 |
+| Skipped records | 0 |
+| Manual annotations | 24 |
+| Annotation source records | 3 FDA labels |
 
 The selected dataset is stored in:
 
@@ -55,61 +68,108 @@ The record processing report is stored in:
 
 `data/processed/record_processing_report.json`
 
-## 3. Knowledge Graph Schema
+### 2.4 Task 2 Dataset
 
-The graph is implemented as a directed multigraph using NetworkX `MultiDiGraph`.
+Task 2 uses drug label passages extracted from the selected textual sections.
 
-### 3.1 Node Types
+The processed passage dataset contains 6,530 passages.
+
+A separate evaluation sample of 50 passages was prepared:
+
+| Section | Number of passages |
+|---|---:|
+| Indications and Usage | 17 |
+| Adverse Reactions | 17 |
+| Drug Interactions | 16 |
+| **Total** | **50** |
+
+---
+
+## 3. Project Architecture
+
+The project is organized into two main tasks and a shared query interface.
+
+### 3.1 Task 1 – Structured Knowledge Graph
+
+Task 1 transforms structured metadata and manually annotated relationships into graph entities and edges.
+
+The graph is implemented using NetworkX `MultiDiGraph`.
+
+The exported graph files are:
+
+- `output/drug_safety_knowledge_graph.graphml`
+- `output/drug_safety_knowledge_graph.json`
+
+### 3.2 Task 2 – Text-Based Relationship Extraction
+
+Task 2 extracts candidate relationships from drug label passages.
+
+Two extraction approaches are implemented:
+
+1. Rule-Based Extraction (v11)
+2. LLM-Based Extraction using Qwen 3.5 4B through Ollama
+
+The extraction process focuses on:
+
+- Therapeutic indications (`TREATS`)
+- Adverse reactions (`CAUSES`)
+- Drug interactions (`INTERACTS_WITH`)
+
+Each candidate is associated with its source passage and evidence information.
+
+### 3.3 Backend Integration
+
+The backend query engine loads the following main data sources:
+
+- `output/drug_safety_knowledge_graph.graphml`
+- `data/processed/task2_rule_based_candidates_v11.json`
+- `data/processed/task2_passages.json`
+
+Task 1 graph data and Task 2 candidate data are loaded separately and combined at the query-engine level.
+
+**Task 2 candidates are not physically inserted into the exported Task 1 GraphML file.** The backend provides a unified query interface over both sources.
+
+### 3.4 Web Interface
+
+The interactive web application consists of:
+
+- FastAPI backend
+- Angular frontend
+- Knowledge graph query engine
+- Evidence inspection functionality
+
+The interface provides five research queries (Q1–Q5).
+
+---
+
+## 4. Task 1 – Knowledge Graph Construction
+
+### 4.1 Node Types
 
 | Node | Description |
 |---|---|
-| Drug | Represents a drug or drug product |
-| Manufacturer | Represents the manufacturer |
-| Disease | Represents an indicated disease or medical condition |
-| SideEffect | Represents a reported adverse reaction |
+| Drug | Represents a drug or drug product. |
+| Manufacturer | Represents the manufacturer. |
+| Disease | Represents an indicated disease or medical condition. |
+| SideEffect | Represents a reported adverse reaction. |
 
-### 3.2 Relationship Types
+### 4.2 Relationship Types
 
 | Relationship | Description |
 |---|---|
-| MANUFACTURED_BY | Drug is associated with a manufacturer |
-| TREATS | Drug is indicated for a disease or condition |
-| CAUSES | Drug label reports an adverse reaction |
+| `MANUFACTURED_BY` | Drug is associated with a manufacturer. |
+| `TREATS` | Drug is indicated for a disease or condition. |
+| `CAUSES` | Drug label reports an adverse reaction. |
 
-The `CAUSES` relationship represents an adverse reaction reported in the product label. It does not establish definitive clinical causality.
+The `CAUSES` relationship represents an adverse reaction reported in product labeling. It does not establish definitive clinical causality.
 
-### 3.3 Node and Property Design Decisions
+### 4.3 Graph Design
 
-Entities are represented as separate nodes when they have independent meaning, can be shared by multiple records, or need to participate in graph queries.
+Entities are represented as separate nodes when they have independent meaning, can be shared by multiple records, or participate in graph queries.
 
-- **Drug:** A separate node because it is the central entity of the domain and participates in several relationships.
-- **Manufacturer:** A separate node because one manufacturer may be associated with multiple drug products.
-- **Disease:** A separate node because the same medical condition may be associated with multiple drugs.
-- **SideEffect:** A separate node because the same reported adverse reaction may be associated with different drugs.
-
-Descriptive information that does not require an independent relationship is stored as node properties.
-
-Examples include:
-
-- Drug brand name
-- Generic name
-- Product type
-- FDA source label identifier
-- Source evidence
-- Manufacturer name
-
-This design avoids creating unnecessary nodes for simple descriptive attributes while allowing reusable domain entities to be connected through graph relationships.
-
-### 3.4 Stable Identifiers
+Descriptive information is stored as node properties when it does not require an independent relationship.
 
 Stable identifiers are generated by normalizing entity names.
-
-Examples:
-
-- Drug: normalized generic name combined with normalized manufacturer name
-- Manufacturer: normalized manufacturer name
-- Disease: normalized disease or condition name
-- SideEffect: normalized adverse reaction name
 
 Example identifier formats:
 
@@ -118,195 +178,13 @@ Example identifier formats:
 - `disease:rheumatoid_arthritis`
 - `sideeffect:nausea`
 
-The actual manufacturer component in a Drug identifier is generated from the corresponding normalized manufacturer value.
+FDA label identifiers are retained as provenance information.
 
-FDA label identifiers are retained as provenance information to trace graph facts back to their original source records.
+### 4.4 Graph Statistics
 
-## 4. Project Structure
+The Task 1 graph contains:
 
-```text
-DrugSafetyKnowledgeGraph/
-│
-├── data/
-│   ├── raw/
-│   │   ├── download_metadata.json
-│   │   └── openfda_nsaid_labels.json
-│   │
-│   └── processed/
-│       ├── openfda_nsaid_labels_300.json
-│       ├── manual_annotations.csv
-│       ├── annotation_verification.csv
-│       ├── manual_review_sample.csv
-│       ├── manual_review_verification.csv
-│       ├── data_quality_report.csv
-│       ├── record_processing_report.json
-│       └── unresolved_annotations.json
-│
-├── output/
-│   ├── drug_safety_knowledge_graph.graphml
-│   ├── drug_safety_knowledge_graph.json
-│   ├── graph_validation_report.txt
-│   ├── query_results.json
-│   └── rheumatoid_arthritis_graph.png
-│
-├── src/
-│   ├── test_api.py
-│   ├── download_data.py
-│   ├── analyze_data.py
-│   ├── inspect_texts.py
-│   ├── inspect_selected_drugs.py
-│   ├── create_dataset_subset.py
-│   ├── inspect_subset.py
-│   ├── create_annotations.py
-│   ├── verify_annotations.py
-│   ├── create_manual_review_sheet.py
-│   ├── verify_manual_review.py
-│   ├── build_knowledge_graph.py
-│   ├── validate_graph.py
-│   ├── query_knowledge_graph.py
-│   ├── visualize_graph.py
-│   └── test_rebuild_consistency.py
-│
-├── requirements.txt
-└── README.md
-```
-
-## 5. Installation and Execution
-
-### 5.1 Requirements
-
-- Python 3.10 or later
-- PyCharm or another Python IDE
-- Internet connection for downloading openFDA data
-
-### 5.2 Install Dependencies
-
-Activate the project's virtual environment and run:
-
-```bash
-pip install -r requirements.txt
-```
-
-### 5.3 Execution Order
-
-Run the following scripts from the `src` directory in the specified order.
-
-**Data collection and inspection**
-
-1. `test_api.py` – Test the connection to the openFDA API.
-2. `download_data.py` – Download NSAID drug label records.
-3. `analyze_data.py` – Analyze data quality and missing values.
-4. `inspect_texts.py` – Inspect drug label text fields.
-5. `inspect_selected_drugs.py` – Inspect selected drug records.
-
-**Dataset and annotation preparation**
-
-6. `create_annotations.py` – Create manually annotated disease and adverse-reaction relationships.
-7. `verify_annotations.py` – Verify annotation evidence against the original FDA label text.
-8. `create_dataset_subset.py` – Create the deterministic 300-record dataset.
-9. `inspect_subset.py` – Inspect the selected dataset structure.
-10. `create_manual_review_sheet.py` – Generate the manual review sheet.
-11. `verify_manual_review.py` – Verify manual review decisions and reviewer notes.
-
-**Graph construction and evaluation**
-
-12. `build_knowledge_graph.py` – Build and export the Knowledge Graph.
-13. `validate_graph.py` – Validate graph structure and provenance.
-14. `query_knowledge_graph.py` – Execute graph queries.
-15. `visualize_graph.py` – Generate a graph visualization.
-16. `test_rebuild_consistency.py` – Test reproducibility after rebuilding.
-
-The scripts are designed to be executed in this order because later stages depend on files generated by earlier stages.
-
-## 6. Implementation
-
-The implementation consists of the following stages:
-
-1. Accessing the openFDA API.
-2. Downloading and inspecting drug label records.
-3. Selecting a deterministic dataset of 300 records.
-4. Preparing manually annotated disease and adverse-reaction relationships.
-5. Verifying annotations against the original FDA label text.
-6. Building the Knowledge Graph using NetworkX.
-7. Validating graph structure and provenance.
-8. Executing graph queries.
-9. Visualizing selected graph relationships.
-10. Testing reproducibility by rebuilding the graph.
-
-### 6.1 Source Record Processing
-
-The graph construction script processes the selected 300 FDA records.
-
-Each record is checked for:
-
-- A valid FDA label identifier.
-- A generic drug name.
-- A manufacturer name.
-
-Records that do not satisfy the required conditions are skipped and recorded with a reason.
-
-Current processing results:
-
-| Processing check | Count |
-|---|---:|
-| Total records | 300 |
-| Accepted records | 300 |
-| Missing FDA ID | 0 |
-| Missing required metadata | 0 |
-| Skipped records | 0 |
-
-The processing report is saved in `data/processed/record_processing_report.json`.
-
-### 6.2 Duplicate Handling and Reproducibility
-
-The graph is initialized as a new `MultiDiGraph` during each build.
-
-Repeated source facts are retained when they originate from different FDA label records, preserving their provenance.
-
-Exact duplicate relationships are checked during graph validation.
-
-The rebuild consistency test executes the graph construction script again and compares SHA-256 hashes of the exported GraphML and JSON files.
-
-Both output files were identical after rebuilding.
-
-This confirms that the current build process produces reproducible outputs for the same input data.
-
-## 7. Manual Annotation and Verification
-
-A total of 24 relationships were manually annotated from three FDA label records.
-
-### Annotation distribution
-
-| Relationship | Count |
-|---|---:|
-| TREATS | 9 |
-| CAUSES | 15 |
-| Total | 24 |
-
-All annotations were checked against their corresponding original FDA source text.
-
-### Verification results
-
-| Check | Result |
-|---|---:|
-| Confirmed annotations | 24 |
-| Unconfirmed annotations | 0 |
-| Missing reviewer notes | 0 |
-| Review completion | 100% |
-
-The verification process includes both programmatic evidence matching and manual review with reviewer notes.
-
-The annotation files are stored in `data/processed/`.
-
-The manually prepared annotation set serves as an evidence-backed starting point for the prototype. Automated extraction from textual fields is planned for Task 2.
-
-**Scope clarification:** Drug and manufacturer information is obtained from structured openFDA metadata. Disease and adverse-reaction relationships in the current prototype are derived from label text through manual annotation, rather than being automatically extracted from structured metadata. This distinction is important when interpreting the current query results.
-
-## 8. Knowledge Graph Statistics
-
-The current graph contains:
-
-### 8.1 Nodes
+**Nodes**
 
 | Node Type | Count |
 |---|---:|
@@ -316,7 +194,7 @@ The current graph contains:
 | SideEffect | 14 |
 | **Total** | **394** |
 
-### 8.2 Relationships
+**Relationships**
 
 | Relationship | Count |
 |---|---:|
@@ -325,56 +203,30 @@ The current graph contains:
 | CAUSES | 15 |
 | **Total** | **324** |
 
-## 9. Graph Queries
+### 4.5 Manual Annotation and Verification
 
-Three queries were implemented and executed successfully.
+A total of 24 relationships were manually annotated from three FDA label records.
 
-### Q1. Which conditions are associated with Ibuprofen?
+| Relationship | Count |
+|---|---:|
+| TREATS | 9 |
+| CAUSES | 15 |
+| **Total** | **24** |
 
-Results:
+The annotation verification results were:
 
-- Rheumatoid arthritis
-- Osteoarthritis
-- Primary dysmenorrhea
+| Check | Result |
+|---|---:|
+| Confirmed annotations | 24 |
+| Unconfirmed annotations | 0 |
+| Missing reviewer notes | 0 |
+| Review completion | 100% |
 
-### Q2. Which drugs are indicated for Rheumatoid Arthritis?
+These annotations were checked against their corresponding source label text.
 
-Results:
+### 4.6 Graph Validation
 
-- Ibuprofen
-- Naproxen
-
-### Q3. What reported side effects are associated with drugs indicated for Rheumatoid Arthritis?
-
-**Ibuprofen**
-
-- Nausea
-- Epigastric pain
-- Heartburn
-- Diarrhea
-
-**Naproxen**
-
-- Dyspepsia
-- Abdominal pain
-- Nausea
-- Headache
-- Rash
-- Edema
-
-The third query follows multiple graph relationships:
-
-`Disease ← TREATS ← Drug → CAUSES → SideEffect`
-
-These results are based on the manually annotated relationships in the current prototype.
-
-Query results are saved in:
-
-`output/query_results.json`
-
-## 10. Graph Validation
-
-The graph validation script checks:
+The graph validation process checks:
 
 - Node type validity.
 - Stable identifier presence.
@@ -385,7 +237,7 @@ The graph validation script checks:
 - Isolated nodes.
 - Graph statistics.
 
-### Validation results
+The reported validation results are:
 
 | Check | Result |
 |---|---:|
@@ -396,59 +248,408 @@ The graph validation script checks:
 | Errors | 0 |
 | Warnings | 0 |
 
-**Final status: VALIDATION PASSED**
+**Validation status: PASSED**
 
-Repeated logical facts across different FDA source records are retained to preserve provenance.
-
-The validation report is saved as:
+The validation report is saved in:
 
 `output/graph_validation_report.txt`
 
-## 11. Visualization
+### 4.7 Reproducibility
 
-The graph is visualized using NetworkX and Matplotlib.
+The graph construction process initializes a new `MultiDiGraph` for each build.
 
-The current visualization focuses on Rheumatoid Arthritis and its connected drugs and reported side effects.
+The rebuild consistency test compares SHA-256 hashes of the exported GraphML and JSON files.
 
-Output:
+Both output files were identical after rebuilding with the same input data.
 
-`output/rheumatoid_arthritis_graph.png`
+---
 
-## 12. Limitations
+## 5. Task 2 – Relationship Extraction
 
-- The current graph contains a limited, selected subset of openFDA records.
-- Disease and side-effect relationships are based on a small manually annotated sample from three FDA labels.
-- Text-derived relationships are not yet extracted automatically.
-- The current graph does not yet include automatically extracted drug interactions.
-- Reported adverse reactions should not be interpreted as definitive causal conclusions.
-- The graph is a research prototype and does not provide clinical recommendations.
+### 5.1 Extraction Categories
 
-## 13. Future Work – Task 2
+| Relationship | Description |
+|---|---|
+| `TREATS` | A drug is associated with a therapeutic indication. |
+| `CAUSES` | A drug is associated with a reported adverse reaction. |
+| `INTERACTS_WITH` | A drug is associated with an interaction involving another drug or substance. |
 
-The next stage will focus on automated information extraction from drug label text.
+### 5.2 Rule-Based Extraction
 
-Planned activities include:
+The rule-based method uses predefined linguistic patterns and extraction rules to identify candidate relationships in drug label passages.
 
-- Text preprocessing and sentence segmentation.
-- Rule-based baseline extraction.
-- Improved extraction using controlled vocabularies and contextual patterns.
-- Disease and side-effect entity normalization.
-- Drug interaction extraction.
-- Evidence-based relationship validation.
-- Manual evaluation using precision, recall, and F1-score.
-- Integration of extracted relationships into the existing Knowledge Graph.
-- Expansion and evaluation of the graph queries.
+The latest candidate dataset used by the query backend is:
 
-The expanded graph will support additional drug safety and indication discovery queries.
+`data/processed/task2_rule_based_candidates_v11.json`
 
-## 14. Technologies
+The candidates retain relationship types, targets, evidence information, and review statuses.
 
-- Python
-- NetworkX
-- Pandas
-- Requests
-- Matplotlib
-- openFDA API
-- JSON
-- CSV
-- GraphML
+### 5.3 LLM-Based Extraction
+
+The second approach uses Qwen 3.5 4B through Ollama.
+
+The model receives drug label passages and attempts to identify relevant entities and relationships.
+
+The extraction process stores both accepted candidates and raw model responses.
+
+The main output files are:
+
+- `data/processed/task2_llm_candidates_qwen35_4b.json`
+- `data/processed/task2_llm_raw_responses_qwen35_4b.json`
+
+### 5.4 Evidence Tracking and Review Status
+
+Extracted candidate relationships are associated with their original evidence passages.
+
+Evidence tracking supports:
+
+- Identification of the source passage.
+- Inspection of candidate relationship records.
+- Review of extraction results.
+- Traceability of extracted information.
+
+Candidate review statuses include `PENDING` and `MANUAL_REVIEW`.
+
+These statuses indicate that the extracted information requires further review and should not automatically be interpreted as verified medical facts.
+
+---
+
+## 6. Evaluation Methodology
+
+### 6.1 Evaluation Dataset
+
+A manually annotated, model-assisted evaluation dataset was prepared using 50 passages.
+
+The annotation file contains 138 annotation rows across 50 unique passages:
+
+| Passage status | Number of passages |
+|---|---:|
+| ANNOTATED | 31 |
+| NO_RELATION | 13 |
+| UNCERTAIN | 6 |
+| **Total** | **50** |
+
+Uncertain passages are excluded from Precision, Recall, and F1 calculations.
+
+The annotations are model-assisted/manual and require independent expert validation.
+
+### 6.2 Evaluation Metrics
+
+**Precision**
+
+Precision measures the proportion of predicted relationships that match the gold annotations.
+
+`Precision = TP / (TP + FP)`
+
+**Recall**
+
+Recall measures the proportion of gold relationships successfully identified.
+
+`Recall = TP / (TP + FN)`
+
+**F1-score**
+
+F1-score is the harmonic mean of Precision and Recall.
+
+`F1 = 2 × (Precision × Recall) / (Precision + Recall)`
+
+Where:
+
+- TP: True Positive
+- FP: False Positive
+- FN: False Negative
+
+### 6.3 Fair Comparison
+
+The LLM successfully processed 17 of the 50 evaluation passages.
+
+Therefore, both methods were evaluated on the same 17 successfully processed passages.
+
+Four uncertain passages were excluded, leaving 13 eligible passages.
+
+The common evaluation subset contained 13 gold positive triples.
+
+Failed LLM generations were not treated as empty predictions. Technical coverage was reported separately from extraction quality.
+
+---
+
+## 7. Experimental Results
+
+### 7.1 Rule-Based and LLM-Based Comparison
+
+| Metric | Rule-Based v11 | Qwen 3.5 4B |
+|---|---:|---:|
+| True Positives | 4 | 11 |
+| False Positives | 0 | 1 |
+| False Negatives | 9 | 2 |
+| Precision | 1.0000 | 0.9167 |
+| Recall | 0.3077 | 0.8462 |
+| **F1-score** | **0.4706** | **0.8800** |
+
+The rule-based method achieved perfect precision on the evaluated subset but identified only a limited proportion of the gold relationships.
+
+The LLM-based method achieved higher recall and a higher F1-score. It identified 11 of the 13 gold positive triples, with one false positive and two false negatives.
+
+These results indicate stronger extraction performance for the LLM on the successfully processed evaluation passages.
+
+### 7.2 LLM Technical Coverage
+
+| Metric | Value |
+|---|---:|
+| Total sample passages | 50 |
+| Successful passages | 17 |
+| Failed passages | 33 |
+| **Technical coverage** | **34%** |
+
+Although Qwen 3.5 4B achieved a higher F1-score, it successfully processed only 34% of the evaluation sample.
+
+Extraction quality on successfully processed passages should not be confused with the reliability of the complete processing pipeline.
+
+### 7.3 Interpretation
+
+The rule-based method is conservative and produced no false positives in the common evaluation subset. However, its recall was limited.
+
+The LLM-based method identified more gold relationships and achieved a higher F1-score. Nevertheless, its technical failure rate was high.
+
+Improvements in output reliability, JSON generation, and error handling are necessary before processing larger datasets.
+
+The evaluation results are exploratory and should not be interpreted as evidence of general performance on all drug labels.
+
+### 7.4 Evaluation Files
+
+The main evaluation artifacts are:
+
+- `data/processed/task2_evaluation_gold_annotations.csv`
+- `data/processed/task2_evaluation_passages_50.csv`
+- `data/processed/task2_comparison_evaluation_metrics.json`
+- `data/processed/task2_comparison_evaluation_details.csv`
+
+---
+
+## 8. Interactive Query System
+
+The web application provides five research queries for exploring drug relationships and supporting evidence.
+
+### Q1 – What conditions are treated by a specific drug?
+
+Example input: `Ibuprofen`
+
+Observed result:
+
+- 4 unique treatment relationships.
+- 51 treatment evidence records.
+
+### Q2 – Which drugs are associated with a specific disease?
+
+Example input: `Rheumatoid arthritis`
+
+Observed result:
+
+- 5 unique treatment relationships.
+- Results include Ibuprofen, Naproxen, Diclofenac, Diclofenac + Misoprostol, and Esomeprazole + Naproxen.
+
+The displayed evidence counts are associated with the extracted treatment relationships.
+
+### Q3 – What adverse effects are associated with drugs used for a specific disease?
+
+Example input: `Rheumatoid arthritis`
+
+Observed result:
+
+- 5 unique treatment relationships.
+- 78 treatment evidence records.
+- 93 unique adverse effects.
+- 1,828 adverse-effect evidence records.
+
+Examples include nausea, epigastric pain, heartburn, and diarrhea.
+
+### Q4 – What interaction relationships exist between two selected drugs?
+
+Example inputs:
+
+- First drug: `Naproxen`
+- Second drug: `Aspirin`
+
+Observed result:
+
+- 2 unique interaction relationships.
+- 159 interaction evidence records.
+
+The result includes the Naproxen–Aspirin relationship and an additional relationship involving Esomeprazole + Naproxen and Aspirin.
+
+### Q5 – What adverse effects are commonly reported for two interacting drugs?
+
+Example inputs:
+
+- First drug: `Naproxen`
+- Second drug: `Aspirin`
+
+Observed result:
+
+- 2 unique interaction relationships.
+- 10 common adverse-effect candidates.
+
+Examples include abdominal pain, diarrhea, dizziness, dyspepsia, edema, and headache.
+
+The interface provides evidence details for the common-effect records.
+
+**Important:** Common reported adverse effects do not establish that a drug interaction caused those effects. These results are exploratory candidates, not clinical conclusions.
+
+---
+
+## 9. Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Data processing and backend logic |
+| NetworkX | Knowledge graph construction and querying |
+| Pandas | Tabular data processing |
+| Requests | API communication |
+| Matplotlib | Graph visualization |
+| FastAPI | Backend API |
+| Angular | Interactive frontend |
+| Ollama | Local LLM execution |
+| Qwen 3.5 4B | LLM-based relationship extraction |
+| JSON | Data and candidate storage |
+| CSV | Annotation and evaluation datasets |
+| GraphML | Graph serialization |
+| openFDA API | Drug label data source |
+
+---
+
+## 10. Project Structure
+
+The following structure shows the main project components and important output files. Some intermediate scripts and supporting files are omitted for readability.
+
+```text
+DrugSafetyKnowledgeGraph/
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│       ├── openfda_nsaid_labels_300.json
+│       ├── manual_annotations.csv
+│       ├── task2_passages.json
+│       ├── task2_rule_based_candidates_v11.json
+│       ├── task2_llm_candidates_qwen35_4b.json
+│       ├── task2_llm_raw_responses_qwen35_4b.json
+│       ├── task2_evaluation_gold_annotations.csv
+│       ├── task2_evaluation_passages_50.csv
+│       ├── task2_comparison_evaluation_metrics.json
+│       └── task2_comparison_evaluation_details.csv
+│
+├── output/
+│   ├── drug_safety_knowledge_graph.graphml
+│   ├── drug_safety_knowledge_graph.json
+│   ├── graph_validation_report.txt
+│   ├── query_results.json
+│   └── rheumatoid_arthritis_graph.png
+│
+├── src/
+│   ├── build_knowledge_graph.py
+│   ├── validate_graph.py
+│   ├── query_knowledge_graph.py
+│   └── other data preparation and extraction scripts
+│
+├── web/
+│   ├── backend/
+│   │   ├── query_engine.py
+│   │   └── other backend application files
+│   │
+│   └── frontend/
+│       └── src/
+│           └── app/
+│               ├── app.ts
+│               ├── app.html
+│               └── app.css
+│
+├── report/
+│   ├── Drug_Safety_Knowledge_Graph_Report.docx
+│   ├── code/
+│   └── data/
+│
+├── requirements.txt
+└── README.md
+```
+
+---
+
+## 11. Limitations
+
+The project has several limitations:
+
+1. The evaluation sample contains only 50 passages and is not sufficient to establish general performance.
+2. The LLM successfully processed only 17 of the 50 evaluation passages.
+3. Gold annotations are model-assisted/manual and have not undergone independent expert validation.
+4. Entity resolution accuracy has not been evaluated separately.
+5. The rule-based and LLM-based methods may produce different levels of detail in their target expressions.
+6. Some candidate relationships remain PENDING or require MANUAL_REVIEW.
+7. Extracted relationships reflect information in drug labeling text and should not be interpreted as independently verified causal or clinical relationships.
+8. Task 2 candidate data is loaded separately from the Task 1 GraphML file.
+9. The prototype is not designed to provide medical recommendations or clinical decision support.
+
+---
+
+## 12. Conclusion
+
+This project developed a Drug Safety Knowledge Graph prototype using structured openFDA metadata and textual drug label information.
+
+Task 1 established a structured graph representation, while Task 2 explored the extraction of therapeutic indications, adverse reactions, and drug interactions using rule-based and LLM-based approaches.
+
+On the common eligible evaluation subset, Qwen 3.5 4B achieved an F1-score of 0.88, compared with 0.4706 for the rule-based method. The LLM-based approach demonstrated stronger recall, although its technical coverage was limited to 34% of the original evaluation sample.
+
+The interactive query system provides five research questions and allows users to inspect extracted relationships and their supporting evidence.
+
+Overall, the project demonstrates the potential of combining knowledge graphs, rule-based information extraction, and LLM-based extraction for drug safety information exploration.
+
+---
+
+## 13. Future Work
+
+Potential future improvements include:
+
+- Improving LLM output validation and error recovery.
+- Increasing technical coverage across the full passage dataset.
+- Conducting independent expert annotation and validation.
+- Improving entity normalization and resolution.
+- Expanding the evaluation dataset.
+- Adding confidence and provenance information to extracted relationships.
+- Exploring the integration of validated Task 2 relationships directly into a unified graph representation.
+- Improving the web interface and evidence exploration capabilities.
+
+---
+
+## 14. References
+
+1. U.S. Food and Drug Administration. **openFDA Drug Label API**. https://open.fda.gov/apis/drug/label/
+2. NetworkX Developers. **NetworkX Documentation**. https://networkx.org/documentation/stable/
+3. FastAPI. **FastAPI Documentation**. https://fastapi.tiangolo.com/
+4. Angular. **Angular Documentation**. https://angular.dev/
+5. Ollama. **Ollama Documentation**. https://docs.ollama.com/
+
+Additional references for the Qwen model, information extraction methods, and knowledge graph methodology should be added according to the final academic bibliography.
+
+---
+
+## 15. Research Prototype Disclaimer
+
+This application is intended solely for academic research and information exploration.
+
+The extracted relationships are based on drug label information and automated or manually prepared annotations. They may contain extraction errors, incomplete information, or unresolved entity references.
+
+The application must not be used to make medical decisions, diagnose conditions, recommend treatments, or replace advice from qualified healthcare professionals.
+
+
+## Run
+Backend : 
+.\.venv\Scripts\Activate.ps1
+cd web\backend
+uvicorn main:app --reload --host 127.0.0.1 --port 8000
+
+Frontend : 
+
+cd web\frontend
+npm start
+
+npx ng serve
+

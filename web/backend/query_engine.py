@@ -134,14 +134,89 @@ def candidate_result(candidate):
     return result
 
 
+
+def relationship_entity_key(value):
+    """Create a stable key for string or graph-node entities."""
+    if isinstance(value, dict):
+        return normalize(
+            value.get("name")
+            or value.get("generic_name")
+            or value.get("node_id")
+        )
+
+    return normalize(value)
+
+
+def aggregate_relationships(records, subject_field, object_field):
+    """
+    Group duplicate subject-relation-object records while preserving
+    every original evidence record and its review status.
+    """
+    groups = {}
+
+    for record in records:
+        subject = record.get(subject_field)
+        obj = record.get(object_field)
+
+        key = (
+            relationship_entity_key(subject),
+            normalize(record.get("relation")),
+            relationship_entity_key(obj)
+        )
+
+        if key not in groups:
+            groups[key] = {
+                "subject": subject,
+                "relation": record.get("relation"),
+                "object": obj,
+                "evidence_records": [],
+                "candidate_ids": [],
+                "source_label_ids": [],
+                "review_status_counts": {},
+                "source_types": []
+            }
+
+        group = groups[key]
+        group["evidence_records"].append(record)
+
+        candidate_id = record.get("candidate_id")
+        if candidate_id and candidate_id not in group["candidate_ids"]:
+            group["candidate_ids"].append(candidate_id)
+
+        source_label_id = record.get("source_label_id")
+        if source_label_id and source_label_id not in group["source_label_ids"]:
+            group["source_label_ids"].append(source_label_id)
+
+        status = (
+            record.get("review_status")
+            or record.get("status")
+            or "UNKNOWN"
+        )
+        counts = group["review_status_counts"]
+        counts[status] = counts.get(status, 0) + 1
+
+        source_type = record.get("source_type", "TASK2_CANDIDATE")
+        if source_type not in group["source_types"]:
+            group["source_types"].append(source_type)
+
+    results = []
+
+    for group in groups.values():
+        group["evidence_count"] = len(group["evidence_records"])
+        group["candidate_count"] = len(group["candidate_ids"])
+        results.append(group)
+
+    return results
+
+
 # ---------------------------------------------------------
 # 1. DRUG RELATIONSHIPS
 # -----------
 
 def drug_relationships(
-    drug_name,
-    include_candidates=True,
-    relation=None
+        drug_name,
+        include_candidates=True,
+        relation=None
 ):
     drug_nodes = find_drug_nodes(drug_name)
 
@@ -149,6 +224,8 @@ def drug_relationships(
         return {
             "query": drug_name,
             "found": False,
+            "total_relationships": 0,
+            "unique_relationships": 0,
             "relationships": []
         }
 
@@ -161,8 +238,8 @@ def drug_relationships(
             current_relation = edge_data.get("relation")
 
             if (
-                selected_relation
-                and normalize(current_relation) != selected_relation
+                    selected_relation
+                    and normalize(current_relation) != selected_relation
             ):
                 continue
 
@@ -183,8 +260,8 @@ def drug_relationships(
             current_relation = candidate.get("relation")
 
             if (
-                selected_relation
-                and normalize(current_relation) != selected_relation
+                    selected_relation
+                    and normalize(current_relation) != selected_relation
             ):
                 continue
 
@@ -214,13 +291,22 @@ def drug_relationships(
                 "passage_id": candidate.get("passage_id")
             })
 
+    total_evidence_records = len(relationships)
+
+    grouped = aggregate_relationships(
+        relationships,
+        subject_field="source",
+        object_field="target"
+    )
+
     return {
         "query": drug_name,
         "found": True,
         "filter_relation": relation,
         "matched_drugs": [node_data(n) for n in drug_nodes],
-        "total_relationships": len(relationships),
-        "relationships": relationships
+        "total_relationships": total_evidence_records,
+        "unique_relationships": len(grouped),
+        "relationships": grouped
     }
 
 
@@ -245,6 +331,7 @@ def drugs_for_disease(disease_name, include_candidates=True):
         results.append({
             "drug": node_data(source),
             "disease": node_data(target),
+            "relation": "TREATS",
             "source_type": "TASK1_GRAPH",
             "status": attrs.get("status"),
             "evidence": attrs.get("evidence"),
@@ -263,18 +350,31 @@ def drugs_for_disease(disease_name, include_candidates=True):
             results.append({
                 "drug": candidate.get("subject"),
                 "disease": candidate.get("object"),
+                "relation": "TREATS",
                 "source_type": "TASK2_CANDIDATE",
                 "status": candidate.get("review_status"),
-                "normalization_status": candidate.get("normalization_status"),
+                "normalization_status": candidate.get(
+                    "normalization_status"
+                ),
                 "evidence": candidate.get("evidence"),
                 "candidate_id": candidate.get("candidate_id"),
-                "source_label_id": candidate.get("source_label_id")
+                "source_label_id": candidate.get("source_label_id"),
+                "passage_id": candidate.get("passage_id")
             })
+
+    total_evidence_records = len(results)
+
+    grouped = aggregate_relationships(
+        results,
+        subject_field="drug",
+        object_field="disease"
+    )
 
     return {
         "disease": disease_name,
-        "total_results": len(results),
-        "results": results
+        "total_results": total_evidence_records,
+        "unique_relationships": len(grouped),
+        "results": grouped
     }
 
 
@@ -314,6 +414,7 @@ def drugs_by_manufacturer(manufacturer_name):
 # 4. INTERACTIONS BETWEEN TWO DRUGS
 # ---------------------------------------------------------
 
+
 def interactions_between(drug_a, drug_b):
     a = normalize(drug_a)
     b = normalize(drug_b)
@@ -332,11 +433,20 @@ def interactions_between(drug_a, drug_b):
         if direct_match or reverse_match:
             results.append(candidate_result(candidate))
 
+    total_evidence_records = len(results)
+
+    grouped = aggregate_relationships(
+        results,
+        subject_field="subject",
+        object_field="object"
+    )
+
     return {
         "drug_a": drug_a,
         "drug_b": drug_b,
-        "total_results": len(results),
-        "results": results
+        "total_results": total_evidence_records,
+        "unique_relationships": len(grouped),
+        "results": grouped
     }
 
 
@@ -498,11 +608,10 @@ def canonical_ingredients(candidate):
 def adverse_effects_for_disease(disease_name):
     search = normalize(disease_name)
 
-    # Find drugs associated with the requested disease.
     treatment_candidates = [
         candidate for candidate in CANDIDATES
         if candidate.get("relation") == "TREATS"
-        and search in normalize(candidate.get("object"))
+           and search in normalize(candidate.get("object"))
     ]
 
     drug_ingredients = set()
@@ -517,6 +626,7 @@ def adverse_effects_for_disease(disease_name):
         treatment_sources.append({
             "drug": candidate.get("subject"),
             "disease": candidate.get("object"),
+            "relation": "TREATS",
             "candidate_id": candidate.get("candidate_id"),
             "review_status": candidate.get("review_status"),
             "evidence": candidate.get("evidence"),
@@ -535,7 +645,6 @@ def adverse_effects_for_disease(disease_name):
         if drug_name:
             drug_ingredients.add(normalize(drug_name))
 
-    # Find adverse-effect candidates for those drugs.
     effects = []
 
     for candidate in CANDIDATES:
@@ -549,13 +658,29 @@ def adverse_effects_for_disease(disease_name):
 
         effects.append(candidate_result(candidate))
 
+    total_evidence_records = len(effects)
+
+    grouped_effects = aggregate_relationships(
+        effects,
+        subject_field="subject",
+        object_field="object"
+    )
+
+    grouped_treatments = aggregate_relationships(
+        treatment_sources,
+        subject_field="drug",
+        object_field="disease"
+    )
+
     return {
         "research_question": "Q3",
         "disease": disease_name,
-        "treatment_relationships": treatment_sources,
+        "treatment_relationships": grouped_treatments,
         "total_treatment_relationships": len(treatment_sources),
-        "total_adverse_effect_candidates": len(effects),
-        "adverse_effect_candidates": effects,
+        "unique_treatment_relationships": len(grouped_treatments),
+        "total_adverse_effect_candidates": total_evidence_records,
+        "unique_adverse_effect_relationships": len(grouped_effects),
+        "adverse_effect_candidates": grouped_effects,
         "interpretation": (
             "These are extracted adverse-effect candidates from FDA labeling. "
             "They do not independently establish causality."
@@ -588,8 +713,8 @@ def common_side_effects_for_interacting_drugs(drug_a, drug_b):
                 candidate_result(candidate)
             )
 
-    # Find unique interaction evidence between the two drugs.
-    interactions = {}
+    # Find interaction evidence between the two drugs.
+    interactions = []
 
     for candidate in CANDIDATES:
         if candidate.get("relation") != "INTERACTS_WITH":
@@ -605,9 +730,13 @@ def common_side_effects_for_interacting_drugs(drug_a, drug_b):
         reverse = b in subjects and a in targets
 
         if direct or reverse:
-            interactions[candidate.get("candidate_id")] = candidate_result(
-                candidate
-            )
+            interactions.append(candidate_result(candidate))
+
+    grouped_interactions = aggregate_relationships(
+        interactions,
+        subject_field="subject",
+        object_field="object"
+    )
 
     # Find common adverse-effect names.
     common_names = (
@@ -618,19 +747,25 @@ def common_side_effects_for_interacting_drugs(drug_a, drug_b):
     common_effects = []
 
     for effect in sorted(common_names):
+        drug_a_records = list(effects[a][effect].values())
+        drug_b_records = list(effects[b][effect].values())
+
         common_effects.append({
             "side_effect": effect,
-            "drug_a_evidence": list(effects[a][effect].values()),
-            "drug_b_evidence": list(effects[b][effect].values())
+            "drug_a_evidence": drug_a_records,
+            "drug_b_evidence": drug_b_records,
+            "drug_a_evidence_count": len(drug_a_records),
+            "drug_b_evidence_count": len(drug_b_records)
         })
 
     return {
         "research_question": "Q5",
         "drug_a": drug_a,
         "drug_b": drug_b,
-        "interaction_found": bool(interactions),
-        "unique_interaction_evidence_count": len(interactions),
-        "interaction_evidence": list(interactions.values()),
+        "interaction_found": bool(grouped_interactions),
+        "total_interaction_evidence": len(interactions),
+        "unique_interaction_relationships": len(grouped_interactions),
+        "interaction_evidence": grouped_interactions,
         "total_common_side_effects": len(common_effects),
         "common_side_effects": common_effects,
         "interpretation": (
@@ -639,4 +774,5 @@ def common_side_effects_for_interacting_drugs(drug_a, drug_b):
             "do not establish clinical causality or a confirmed interaction."
         )
     }
+
 

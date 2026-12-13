@@ -1,0 +1,89 @@
+{
+  "evaluation_type": "Rule-based extraction evaluation",
+  "gold_passages": 50,
+  "uncertain_passages_excluded": 6,
+  "eligible_passages": 44,
+  "passages_with_predictions": 11,
+  "passages_without_predictions": 33,
+  "gold_positive_triples": 119,
+  "predicted_unique_triples": 31,
+  "raw_prediction_count": 31,
+  "duplicate_prediction_count": 0,
+  "predictions_excluded_from_uncertain_passages": 0,
+  "strict_matching": {
+    "TREATS": {
+      "TP": 10,
+      "FP": 2,
+      "FN": 51,
+      "precision": 0.8333,
+      "recall": 0.1639,
+      "f1": 0.274
+    },
+    "CAUSES": {
+      "TP": 15,
+      "FP": 0,
+      "FN": 26,
+      "precision": 1.0,
+      "recall": 0.3659,
+      "f1": 0.5357
+    },
+    "INTERACTS_WITH": {
+      "TP": 3,
+      "FP": 1,
+      "FN": 14,
+      "precision": 0.75,
+      "recall": 0.1765,
+      "f1": 0.2857
+    },
+    "MICRO_AVERAGE": {
+      "TP": 28,
+      "FP": 3,
+      "FN": 91,
+      "precision": 0.9032,
+      "recall": 0.2353,
+      "f1": 0.3733
+    }
+  },
+  "normalized_matching": {
+    "TREATS": {
+      "TP": 12,
+      "FP": 0,
+      "FN": 49,
+      "precision": 1.0,
+      "recall": 0.1967,
+      "f1": 0.3288
+    },
+    "CAUSES": {
+      "TP": 15,
+      "FP": 0,
+      "FN": 26,
+      "precision": 1.0,
+      "recall": 0.3659,
+      "f1": 0.5357
+    },
+    "INTERACTS_WITH": {
+      "TP": 3,
+      "FP": 1,
+      "FN": 14,
+      "precision": 0.75,
+      "recall": 0.1765,
+      "f1": 0.2857
+    },
+    "MICRO_AVERAGE": {
+      "TP": 30,
+      "FP": 1,
+      "FN": 89,
+      "precision": 0.9677,
+      "recall": 0.2521,
+      "f1": 0.4
+    }
+  },
+  "limitations": [
+    "Evaluation is based on a manually annotated 50-passage sample.",
+    "Uncertain passages are excluded from metrics.",
+    "No relation is inferred from entity co-occurrence alone.",
+    "Normalized matching uses only explicitly documented aliases.",
+    "Entity resolution accuracy is not measured by this script.",
+    "The gold annotations require independent expert validation."
+  ]
+}

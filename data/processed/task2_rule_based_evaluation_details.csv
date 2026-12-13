@@ -1,0 +1,123 @@
+﻿evaluation_id,relation,target,in_gold,in_prediction,outcome
+EV-001,interacts_with,lithium,True,True,TP
+EV-001,interacts_with,methotrexate,False,True,FP
+EV-003,interacts_with,other nsaids,True,False,FN
+EV-003,interacts_with,salicylates,True,False,FN
+EV-006,causes,diplopia,True,False,FN
+EV-009,interacts_with,cholestyramine,True,False,FN
+EV-010,interacts_with,antacids magnesium oxide or aluminum hydroxide ,True,False,FN
+EV-010,interacts_with,sucralfate,True,False,FN
+EV-011,causes,abdominal pain,True,True,TP
+EV-011,causes,constipation,True,True,TP
+EV-011,causes,diarrhea,True,True,TP
+EV-011,causes,dizziness,True,True,TP
+EV-011,causes,drowsiness,True,False,FN
+EV-011,causes,dyspepsia,True,True,TP
+EV-011,causes,dyspnea,True,False,FN
+EV-011,causes,ecchymoses,True,False,FN
+EV-011,causes,edema,True,True,TP
+EV-011,causes,headache,True,True,TP
+EV-011,causes,hearing disturbances,True,False,FN
+EV-011,causes,heartburn,True,True,TP
+EV-011,causes,lightheadedness,True,False,FN
+EV-011,causes,nausea,True,True,TP
+EV-011,causes,palpitations,True,False,FN
+EV-011,causes,pruritus,True,False,FN
+EV-011,causes,purpura,True,False,FN
+EV-011,causes,skin eruptions,True,False,FN
+EV-011,causes,stomatitis,True,False,FN
+EV-011,causes,sweating,True,False,FN
+EV-011,causes,thirst,True,False,FN
+EV-011,causes,tinnitus,True,False,FN
+EV-011,causes,vertigo,True,False,FN
+EV-011,causes,visual disturbances,True,False,FN
+EV-012,interacts_with,antacids magnesium oxide or aluminum hydroxide ,True,False,FN
+EV-012,interacts_with,sucralfate,True,False,FN
+EV-016,treats,backache,True,False,FN
+EV-016,treats,headache,True,False,FN
+EV-016,treats,menstrual cramps,True,False,FN
+EV-016,treats,minor aches and pains,True,False,FN
+EV-016,treats,minor arthritis pain,True,False,FN
+EV-016,treats,muscular aches,True,False,FN
+EV-016,treats,toothache,True,False,FN
+EV-018,interacts_with,cyclosporine,True,False,FN
+EV-019,interacts_with,cyp2c9 inducers,True,False,FN
+EV-019,interacts_with,cyp2c9 inhibitors,True,False,FN
+EV-020,treats,mild to moderate pain,True,True,TP
+EV-020,treats,osteoarthritis,True,True,TP
+EV-020,treats,primary dysmenorrhea,True,True,TP
+EV-020,treats,rheumatoid arthritis,True,True,TP
+EV-021,causes,contact dermatitis,True,False,FN
+EV-021,causes,contact dermatitis with vesicles,True,False,FN
+EV-021,causes,dry skin,True,False,FN
+EV-021,causes,pruritus,True,False,FN
+EV-022,interacts_with,pemetrexed,True,False,FN
+EV-023,interacts_with,oral nsaids,True,False,FN
+EV-025,causes,gastrointestinal complaints,True,False,FN
+EV-026,treats,backache,True,False,FN
+EV-026,treats,common cold,True,False,FN
+EV-026,treats,fever,True,False,FN
+EV-026,treats,headache,True,False,FN
+EV-026,treats,menstrual cramps,True,False,FN
+EV-026,treats,minor aches and pains,True,False,FN
+EV-026,treats,minor arthritis pain,True,False,FN
+EV-026,treats,muscular aches,True,False,FN
+EV-026,treats,toothache,True,False,FN
+EV-027,causes,abdominal pain,True,True,TP
+EV-027,causes,constipation,True,True,TP
+EV-027,causes,diarrhea,True,True,TP
+EV-027,causes,dyspepsia,True,True,TP
+EV-027,causes,edema,True,True,TP
+EV-027,causes,flatulence,True,False,FN
+EV-027,causes,nausea,True,True,TP
+EV-028,treats,minor aches and pains,True,False,FN
+EV-030,causes,decreased female fertility,True,False,FN
+EV-031,treats,backache,True,False,FN
+EV-031,treats,common cold,True,False,FN
+EV-031,treats,fever,True,False,FN
+EV-031,treats,headache,True,False,FN
+EV-031,treats,menstrual cramps,True,False,FN
+EV-031,treats,minor aches and pains,True,False,FN
+EV-031,treats,minor pain of arthritis,True,False,FN
+EV-031,treats,muscular aches,True,False,FN
+EV-031,treats,toothache,True,False,FN
+EV-032,causes,gastrointestinal reactions,True,False,FN
+EV-034,treats,backache,True,False,FN
+EV-034,treats,colds,True,False,FN
+EV-034,treats,fever,True,True,TP
+EV-034,treats,headache,True,False,FN
+EV-034,treats,menstrual pain,True,False,FN
+EV-034,treats,minor aches and pains,True,False,FN
+EV-034,treats,minor arthritis pain,True,False,FN
+EV-034,treats,muscle pain,True,False,FN
+EV-034,treats,toothache,True,False,FN
+EV-036,treats,osteoarthritis,True,True,TP
+EV-036,treats,rheumatoid arthritis,True,True,TP
+EV-037,interacts_with,other nsaids,True,False,FN
+EV-037,interacts_with,salicylates,True,False,FN
+EV-038,interacts_with,methotrexate,True,True,TP
+EV-040,interacts_with,aspirin,True,True,TP
+EV-042,treats,acute gout,True,False,FN
+EV-042,treats,ankylosing spondylitis,True,False,FN
+EV-042,treats,bursitis,True,False,FN
+EV-042,treats,osteoarthritis,True,True,TP
+EV-042,treats,pain,True,False,FN
+EV-042,treats,polyarticular juvenile idiopathic arthritis,True,False,FN
+EV-042,treats,primary dysmenorrhea,True,True,TP
+EV-042,treats,rheumatoid arthritis,True,True,TP
+EV-042,treats,tendonitis,True,False,FN
+EV-044,treats,backache,True,False,FN
+EV-044,treats,common cold,True,False,FN
+EV-044,treats,fever,True,False,FN
+EV-044,treats,headache,True,False,FN
+EV-044,treats,menstrual cramps,True,False,FN
+EV-044,treats,minor aches and pains,True,False,FN
+EV-044,treats,minor pain of arthritis,True,False,FN
+EV-044,treats,muscular aches,True,False,FN
+EV-044,treats,toothache,True,False,FN
+EV-045,treats,osteoarthritis,False,True,FP
+EV-045,treats,osteoarthritis of the knee,True,False,FN
+EV-046,causes,delayed parturition,True,False,FN
+EV-046,causes,stillbirth,True,False,FN
+EV-049,treats,osteoarthritis,False,True,FP
+EV-049,treats,osteoarthritis of the knee,True,False,FN

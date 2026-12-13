@@ -1,0 +1,366 @@
+[
+  {
+    "candidate_id": "LLM-Q35-000001",
+    "product_id": "DP:DICLOFENAC SODIUM AND MISOPROSTOL",
+    "subject": "DICLOFENAC SODIUM AND MISOPROSTOL",
+    "subject_type": "DrugProduct",
+    "subject_original_generic_names": [
+      "DICLOFENAC SODIUM AND MISOPROSTOL"
+    ],
+    "subject_canonical_ingredients": [
+      "DICLOFENAC SODIUM AND MISOPROSTOL"
+    ],
+    "attributed_component": null,
+    "relation": "CAUSES",
+    "object": "diplopia",
+    "object_type": "SideEffect",
+    "matched_drug_alias": null,
+    "target_canonical_ingredients": null,
+    "target_normalization_status": "NOT_EVALUATED",
+    "interaction_scope": null,
+    "source_field": "adverse_reactions",
+    "source_label_id": "1213898d-dffc-ce28-e063-6394a90a1a28",
+    "passage_id": "passage:d5d1d48ee2027894",
+    "evidence": "diplopia.",
+    "rule_id": "LLM_QWEN3.5_4B",
+    "normalization_status": "NOT_EVALUATED",
+    "review_status": "PENDING",
+    "brand": "Diclofenac sodium and Misoprostol DR"
+  },
+  {
+    "candidate_id": "LLM-Q35-000002",
+    "product_id": "DP:NAPROXEN AND ESOMEPRAZOLE MAGNESIUM",
+    "subject": "NAPROXEN AND ESOMEPRAZOLE MAGNESIUM",
+    "subject_type": "DrugProduct",
+    "subject_original_generic_names": [
+      "NAPROXEN AND ESOMEPRAZOLE MAGNESIUM"
+    ],
+    "subject_canonical_ingredients": [
+      "NAPROXEN AND ESOMEPRAZOLE MAGNESIUM"
+    ],
+    "attributed_component": null,
+    "relation": "TREATS",
+    "object": "naproxen-associated gastric ulcers",
+    "object_type": "Condition",
+    "matched_drug_alias": null,
+    "target_canonical_ingredients": null,
+    "target_normalization_status": "NOT_EVALUATED",
+    "interaction_scope": null,
+    "source_field": "indications_and_usage",
+    "source_label_id": "2faf3061-f567-a5dc-e063-6294a90aff8b",
+    "passage_id": "passage:9db663d9a965a10c",
+    "evidence": "decrease the risk of developing naproxen-associated gastric ulcers",
+    "rule_id": "LLM_QWEN3.5_4B",
+    "normalization_status": "NOT_EVALUATED",
+    "review_status": "PENDING",
+    "brand": "Naproxen and esomeprazole magnesium"
+  },
+  {
+    "candidate_id": "LLM-Q35-000003",
+    "product_id": "DP:NAPROXEN SODIUM",
+    "subject": "NAPROXEN SODIUM",
+    "subject_type": "DrugProduct",
+    "subject_original_generic_names": [
+      "NAPROXEN SODIUM"
+    ],
+    "subject_canonical_ingredients": [
+      "NAPROXEN SODIUM"
+    ],
+    "attributed_component": null,
+    "relation": "INTERACTS_WITH",
+    "object": "Cholestyramine",
+    "object_type": "Drug",
+    "matched_drug_alias": null,
+    "target_canonical_ingredients": null,
+    "target_normalization_status": "NOT_EVALUATED",
+    "interaction_scope": null,
+    "source_field": "drug_interactions",
+    "source_label_id": "5d3e8669-4373-bc66-e063-6294a90aa520",
+    "passage_id": "passage:d9e7fd23fe2202d4",
+    "evidence": "Concomitant administration of cholestyramine can delay the absorption of naproxen.",
+    "rule_id": "LLM_QWEN3.5_4B",
+    "normalization_status": "NOT_EVALUATED",
+    "review_status": "PENDING",
+    "brand": "Naproxen"
+  },
+  {
+    "candidate_id": "LLM-Q35-000004",
+    "product_id": "DP:DICLOFENAC SODIUM",
+    "subject": "DICLOFENAC SODIUM",
+    "subject_type": "DrugProduct",
+    "subject_original_generic_names": [
+      "DICLOFENAC SODIUM"
+    ],
+    "subject_canonical_ingredients": [
+      "DICLOFENAC SODIUM"
+    ],
+    "attributed_component": null,
+    "relation": "INTERACTS_WITH",
+    "object": "cyclosporine",
+    "object_type": "Drug",
+    "matched_drug_alias": null,
+    "target_canonical_ingredients": null,
+    "target_normalization_status": "NOT_EVALUATED",
+    "interaction_scope": null,
+    "source_field": "drug_interactions",
+    "source_label_id": "4b4436eb-d0eb-4026-9aad-bcb260deec96",
+    "passage_id": "passage:2599464174ebe133",
+    "evidence": "concomitant use of diclofenac and cyclosporine",
+    "rule_id": "LLM_QWEN3.5_4B",
+    "normalization_status": "NOT_EVALUATED",
+    "review_status": "PENDING",
+    "brand": "Diclofenac Sodium Delayed Release"
+  },
+  {
+    "candidate_id": "LLM-Q35-000005",
+    "product_id": "DP:DICLOFENAC POTASSIUM",
+    "subject": "DICLOFENAC POTASSIUM",
+    "subject_type": "DrugProduct",
+    "subject_original_generic_names": [
+      "DICLOFENAC POTASSIUM"
+    ],
+    "subject_canonical_ingredients": [
+      "DICLOFENAC POTASSIUM"
+    ],
+    "attributed_component": null,
+    "relation": "TREATS",
+    "object": "primary dysmenorrhea",
+    "object_type": "Condition",
+    "matched_drug_alias": null,
+    "target_canonical_ingredients": null,
+    "target_normalization_status": "NOT_EVALUATED",
+    "interaction_scope": null,
+    "source_field": "indications_and_usage",
+    "source_label_id": "484c1058-0a5d-1582-e063-6394a90a2985",
+    "passage_id": "passage:c628f552c84e3b22",
+    "evidence": "primary dysmenorrhea",
+    "rule_id": "LLM_QWEN3.5_4B",
+    "normalization_status": "NOT_EVALUATED",
+    "review_status": "PENDING",
+    "brand": "Diclofenac Potassium"
+  },
+  {
+    "candidate_id": "LLM-Q35-000006",
+    "product_id": "DP:DICLOFENAC POTASSIUM",
+    "subject": "DICLOFENAC POTASSIUM",
+    "subject_type": "DrugProduct",
+    "subject_original_generic_names": [
+      "DICLOFENAC POTASSIUM"
+    ],
+    "subject_canonical_ingredients": [
+      "DICLOFENAC POTASSIUM"
+    ],
+    "attributed_component": null,
+    "relation": "TREATS",
+    "object": "mild to moderate pain",
+    "object_type": "Condition",
+    "matched_drug_alias": null,
+    "target_canonical_ingredients": null,
+    "target_normalization_status": "NOT_EVALUATED",
+    "interaction_scope": null,
+    "source_field": "indications_and_usage",
+    "source_label_id": "484c1058-0a5d-1582-e063-6394a90a2985",
+    "passage_id": "passage:c628f552c84e3b22",
+    "evidence": "mild to moderate pain",
+    "rule_id": "LLM_QWEN3.5_4B",
+    "normalization_status": "NOT_EVALUATED",
+    "review_status": "PENDING",
+    "brand": "Diclofenac Potassium"
+  },
+  {
+    "candidate_id": "LLM-Q35-000007",
+    "product_id": "DP:DICLOFENAC POTASSIUM",
+    "subject": "DICLOFENAC POTASSIUM",
+    "subject_type": "DrugProduct",
+    "subject_original_generic_names": [
+      "DICLOFENAC POTASSIUM"
+    ],
+    "subject_canonical_ingredients": [
+      "DICLOFENAC POTASSIUM"
+    ],
+    "attributed_component": null,
+    "relation": "TREATS",
+    "object": "osteoarthritis",
+    "object_type": "Condition",
+    "matched_drug_alias": null,
+    "target_canonical_ingredients": null,
+    "target_normalization_status": "NOT_EVALUATED",
+    "interaction_scope": null,
+    "source_field": "indications_and_usage",
+    "source_label_id": "484c1058-0a5d-1582-e063-6394a90a2985",
+    "passage_id": "passage:c628f552c84e3b22",
+    "evidence": "osteoarthritis",
+    "rule_id": "LLM_QWEN3.5_4B",
+    "normalization_status": "NOT_EVALUATED",
+    "review_status": "PENDING",
+    "brand": "Diclofenac Potassium"
+  },
+  {
+    "candidate_id": "LLM-Q35-000008",
+    "product_id": "DP:DICLOFENAC POTASSIUM",
+    "subject": "DICLOFENAC POTASSIUM",
+    "subject_type": "DrugProduct",
+    "subject_original_generic_names": [
+      "DICLOFENAC POTASSIUM"
+    ],
+    "subject_canonical_ingredients": [
+      "DICLOFENAC POTASSIUM"
+    ],
+    "attributed_component": null,
+    "relation": "TREATS",
+    "object": "rheumatoid arthritis",
+    "object_type": "Condition",
+    "matched_drug_alias": null,
+    "target_canonical_ingredients": null,
+    "target_normalization_status": "NOT_EVALUATED",
+    "interaction_scope": null,
+    "source_field": "indications_and_usage",
+    "source_label_id": "484c1058-0a5d-1582-e063-6394a90a2985",
+    "passage_id": "passage:c628f552c84e3b22",
+    "evidence": "rheumatoid arthritis",
+    "rule_id": "LLM_QWEN3.5_4B",
+    "normalization_status": "NOT_EVALUATED",
+    "review_status": "PENDING",
+    "brand": "Diclofenac Potassium"
+  },
+  {
+    "candidate_id": "LLM-Q35-000009",
+    "product_id": "DP:DICLOFENAC SODIUM",
+    "subject": "DICLOFENAC SODIUM",
+    "subject_type": "DrugProduct",
+    "subject_original_generic_names": [
+      "DICLOFENAC SODIUM"
+    ],
+    "subject_canonical_ingredients": [
+      "DICLOFENAC SODIUM"
+    ],
+    "attributed_component": null,
+    "relation": "CAUSES",
+    "object": "dry skin",
+    "object_type": "SideEffect",
+    "matched_drug_alias": null,
+    "target_canonical_ingredients": null,
+    "target_normalization_status": "NOT_EVALUATED",
+    "interaction_scope": null,
+    "source_field": "adverse_reactions",
+    "source_label_id": "2c4e847a-ba5c-1ee0-e063-6394a90aa9ba",
+    "passage_id": "passage:81094716b74da9d7",
+    "evidence": "dry skin (32%)",
+    "rule_id": "LLM_QWEN3.5_4B",
+    "normalization_status": "NOT_EVALUATED",
+    "review_status": "PENDING",
+    "brand": "Diclofenac Sodium"
+  },
+  {
+    "candidate_id": "LLM-Q35-000010",
+    "product_id": "DP:DICLOFENAC SODIUM",
+    "subject": "DICLOFENAC SODIUM",
+    "subject_type": "DrugProduct",
+    "subject_original_generic_names": [
+      "DICLOFENAC SODIUM"
+    ],
+    "subject_canonical_ingredients": [
+      "DICLOFENAC SODIUM"
+    ],
+    "attributed_component": null,
+    "relation": "CAUSES",
+    "object": "contact dermatitis characterized by skin erythema and induration",
+    "object_type": "SideEffect",
+    "matched_drug_alias": null,
+    "target_canonical_ingredients": null,
+    "target_normalization_status": "NOT_EVALUATED",
+    "interaction_scope": null,
+    "source_field": "adverse_reactions",
+    "source_label_id": "2c4e847a-ba5c-1ee0-e063-6394a90aa9ba",
+    "passage_id": "passage:81094716b74da9d7",
+    "evidence": "contact dermatitis characterized by skin erythema and induration (9%)",
+    "rule_id": "LLM_QWEN3.5_4B",
+    "normalization_status": "NOT_EVALUATED",
+    "review_status": "PENDING",
+    "brand": "Diclofenac Sodium"
+  },
+  {
+    "candidate_id": "LLM-Q35-000011",
+    "product_id": "DP:DICLOFENAC SODIUM",
+    "subject": "DICLOFENAC SODIUM",
+    "subject_type": "DrugProduct",
+    "subject_original_generic_names": [
+      "DICLOFENAC SODIUM"
+    ],
+    "subject_canonical_ingredients": [
+      "DICLOFENAC SODIUM"
+    ],
+    "attributed_component": null,
+    "relation": "CAUSES",
+    "object": "contact dermatitis with vesicles",
+    "object_type": "SideEffect",
+    "matched_drug_alias": null,
+    "target_canonical_ingredients": null,
+    "target_normalization_status": "NOT_EVALUATED",
+    "interaction_scope": null,
+    "source_field": "adverse_reactions",
+    "source_label_id": "2c4e847a-ba5c-1ee0-e063-6394a90aa9ba",
+    "passage_id": "passage:81094716b74da9d7",
+    "evidence": "contact dermatitis with vesicles (2%)",
+    "rule_id": "LLM_QWEN3.5_4B",
+    "normalization_status": "NOT_EVALUATED",
+    "review_status": "PENDING",
+    "brand": "Diclofenac Sodium"
+  },
+  {
+    "candidate_id": "LLM-Q35-000012",
+    "product_id": "DP:DICLOFENAC SODIUM",
+    "subject": "DICLOFENAC SODIUM",
+    "subject_type": "DrugProduct",
+    "subject_original_generic_names": [
+      "DICLOFENAC SODIUM"
+    ],
+    "subject_canonical_ingredients": [
+      "DICLOFENAC SODIUM"
+    ],
+    "attributed_component": null,
+    "relation": "CAUSES",
+    "object": "pruritus",
+    "object_type": "SideEffect",
+    "matched_drug_alias": null,
+    "target_canonical_ingredients": null,
+    "target_normalization_status": "NOT_EVALUATED",
+    "interaction_scope": null,
+    "source_field": "adverse_reactions",
+    "source_label_id": "2c4e847a-ba5c-1ee0-e063-6394a90aa9ba",
+    "passage_id": "passage:81094716b74da9d7",
+    "evidence": "pruritus (4%)",
+    "rule_id": "LLM_QWEN3.5_4B",
+    "normalization_status": "NOT_EVALUATED",
+    "review_status": "PENDING",
+    "brand": "Diclofenac Sodium"
+  },
+  {
+    "candidate_id": "LLM-Q35-000013",
+    "product_id": "DP:IBUPROFEN",
+    "subject": "IBUPROFEN",
+    "subject_type": "DrugProduct",
+    "subject_original_generic_names": [
+      "IBUPROFEN"
+    ],
+    "subject_canonical_ingredients": [
+      "IBUPROFEN"
+    ],
+    "attributed_component": null,
+    "relation": "CAUSES",
+    "object": "gastrointestinal complaints",
+    "object_type": "SideEffect",
+    "matched_drug_alias": null,
+    "target_canonical_ingredients": null,
+    "target_normalization_status": "NOT_EVALUATED",
+    "interaction_scope": null,
+    "source_field": "adverse_reactions",
+    "source_label_id": "5e595111-8477-4ec7-8d32-a0aeabc04e1a",
+    "passage_id": "passage:a5d59f9cae3e45b2",
+    "evidence": "gastrointestinal complaints",
+    "rule_id": "LLM_QWEN3.5_4B",
+    "normalization_status": "NOT_EVALUATED",
+    "review_status": "PENDING",
+    "brand": "Ibuprofen"
+  }
+]

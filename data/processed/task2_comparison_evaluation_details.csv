@@ -1,0 +1,15 @@
+﻿evaluation_id,relation,target,in_gold,in_rule_based,in_llm,rule_outcome,llm_outcome
+EV-006,causes,diplopia,True,False,True,FN,TP
+EV-009,interacts_with,cholestyramine,True,False,True,FN,TP
+EV-018,interacts_with,cyclosporine,True,False,True,FN,TP
+EV-020,treats,mild to moderate pain,True,True,True,TP,TP
+EV-020,treats,osteoarthritis,True,True,True,TP,TP
+EV-020,treats,primary dysmenorrhea,True,True,True,TP,TP
+EV-020,treats,rheumatoid arthritis,True,True,True,TP,TP
+EV-021,causes,contact dermatitis,True,False,False,FN,FN
+EV-021,causes,contact dermatitis characterized by skin erythema and induration,False,False,True,TN,FP
+EV-021,causes,contact dermatitis with vesicles,True,False,True,FN,TP
+EV-021,causes,dry skin,True,False,True,FN,TP
+EV-021,causes,pruritus,True,False,True,FN,TP
+EV-023,interacts_with,oral nsaids,True,False,False,FN,FN
+EV-025,causes,gastrointestinal complaints,True,False,True,FN,TP

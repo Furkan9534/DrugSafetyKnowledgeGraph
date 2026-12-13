@@ -23,22 +23,27 @@
       <span>Total candidates</span>
       <strong>{{ totalCandidates() }}</strong>
     </article>
+
     <article class="stat-card">
       <span>Treatment candidates</span>
       <strong>{{ treatsCount() }}</strong>
     </article>
+
     <article class="stat-card">
       <span>Adverse reaction candidates</span>
       <strong>{{ causesCount() }}</strong>
     </article>
+
     <article class="stat-card">
       <span>Interaction candidates</span>
       <strong>{{ interactionsCount() }}</strong>
     </article>
+
     <article class="stat-card">
       <span>Pending review</span>
       <strong>{{ pendingCount() }}</strong>
     </article>
+
     <article class="stat-card">
       <span>Manual review</span>
       <strong>{{ manualReviewCount() }}</strong>
@@ -91,17 +96,26 @@
     <div class="research-parameters">
       <label>
         Disease name (Q3)
-        <input [ngModel]="researchDisease()" (ngModelChange)="researchDisease.set($event)" />
+        <input
+          [ngModel]="researchDisease()"
+          (ngModelChange)="researchDisease.set($event)"
+        />
       </label>
 
       <label>
         First drug (Q4 / Q5)
-        <input [ngModel]="researchDrugA()" (ngModelChange)="researchDrugA.set($event)" />
+        <input
+          [ngModel]="researchDrugA()"
+          (ngModelChange)="researchDrugA.set($event)"
+        />
       </label>
 
       <label>
         Second drug (Q4 / Q5)
-        <input [ngModel]="researchDrugB()" (ngModelChange)="researchDrugB.set($event)" />
+        <input
+          [ngModel]="researchDrugB()"
+          (ngModelChange)="researchDrugB.set($event)"
+        />
       </label>
     </div>
 
@@ -121,35 +135,68 @@
             <span class="eyebrow">QUERY RESULT</span>
             <h3>{{ result.research_question }}</h3>
           </div>
-          <button class="secondary-button" (click)="researchResult.set(null)">Clear</button>
+
+          <button
+            class="secondary-button"
+            (click)="researchResult.set(null)"
+          >
+            Clear
+          </button>
         </div>
 
+        <!-- RESULT STATISTICS -->
+
         <div class="result-stats">
-          @if (result.total_treatment_relationships !== undefined) {
-            <div>
-              <strong>{{ result.total_treatment_relationships }}</strong>
-              <span>Treatment relationships</span>
-            </div>
-          }
 
-          @if (result.total_adverse_effect_candidates !== undefined) {
+          @if (result.unique_relationships !== undefined) {
             <div>
-              <strong>{{ result.total_adverse_effect_candidates }}</strong>
-              <span>Adverse effect candidates</span>
+              <strong>{{ result.unique_relationships }}</strong>
+              <span>Unique relationships</span>
             </div>
-          }
-
-          @if (result.total_results !== undefined) {
+          } @else if (result.total_results !== undefined) {
             <div>
               <strong>{{ result.total_results }}</strong>
               <span>Total results</span>
             </div>
           }
 
-          @if (result.unique_interaction_evidence_count !== undefined) {
+          @if (result.unique_treatment_relationships !== undefined) {
             <div>
-              <strong>{{ result.unique_interaction_evidence_count }}</strong>
-              <span>Interaction evidence</span>
+              <strong>{{ result.unique_treatment_relationships }}</strong>
+              <span>Unique treatment relationships</span>
+            </div>
+          }
+
+          @if (result.total_treatment_relationships !== undefined) {
+            <div>
+              <strong>{{ result.total_treatment_relationships }}</strong>
+              <span>Treatment evidence records</span>
+            </div>
+          }
+
+          @if (result.unique_adverse_effect_relationships !== undefined) {
+            <div>
+              <strong>{{ result.unique_adverse_effect_relationships }}</strong>
+              <span>Unique adverse effects</span>
+            </div>
+          }
+
+          @if (result.total_adverse_effect_candidates !== undefined) {
+            <div>
+              <strong>{{ result.total_adverse_effect_candidates }}</strong>
+              <span>Adverse effect evidence records</span>
+            </div>
+          }
+
+          @if (result.unique_interaction_relationships !== undefined) {
+            <div>
+              <strong>{{ result.unique_interaction_relationships }}</strong>
+              <span>Unique interactions</span>
+            </div>
+          } @else if (result.total_interaction_evidence !== undefined) {
+            <div>
+              <strong>{{ result.total_interaction_evidence }}</strong>
+              <span>Interaction evidence records</span>
             </div>
           }
 
@@ -159,13 +206,16 @@
               <span>Common effects</span>
             </div>
           }
+
         </div>
 
+        <!-- RELATIONSHIP RESULTS TABLE -->
+
         @if (
+          result.common_side_effects?.length ||
           result.interaction_evidence?.length ||
           result.adverse_effect_candidates?.length ||
           result.results?.length ||
-          result.common_side_effects?.length ||
           result.relationships?.length ||
           result.treatment_relationships?.length
         ) {
@@ -176,83 +226,235 @@
                   <th>Drug / Subject</th>
                   <th>Relationship</th>
                   <th>Target / Effect</th>
+                  <th>Evidence count</th>
                   <th>Review status</th>
-                  <th>Candidate ID</th>
+                  <th>Evidence details</th>
                 </tr>
               </thead>
+
               <tbody>
                 @for (
                   item of (
+                    result.common_side_effects ||
                     result.interaction_evidence ||
                     result.adverse_effect_candidates ||
                     result.results ||
                     result.relationships ||
                     result.treatment_relationships ||
-                    result.common_side_effects ||
                     []
                   );
                   track $index
                 ) {
                   <tr>
+
+                    <!-- SUBJECT -->
+
                     <td>
                       {{
                         item.side_effect
-                          ? (researchResult()?.drug_a + ' + ' + researchResult()?.drug_b)
+                          ? (result.drug_a + ' + ' + result.drug_b)
                           : (
+                              item.subject?.name ||
+                              item.subject ||
                               item.drug?.name ||
                               item.drug ||
                               item.source?.name ||
                               item.source ||
-                              item.subject ||
                               item.drug_name ||
                               '—'
                             )
                       }}
                     </td>
+
+                    <!-- RELATIONSHIP -->
+
                     <td>
                       {{
                         item.relation ||
                         (
-                          item.drug || item.disease || item.source
-                            ? 'TREATS'
-                            : item.side_effect
-                              ? 'COMMON_EFFECT'
-                              : '—'
-                        )
-                      }}
-                    </td>
-                    <td>
-                      {{
-                        item.disease?.name ||
-                        item.disease ||
-                        item.target?.name ||
-                        item.target ||
-                        item.object ||
-                        item.side_effect ||
-                        '—'
-                      }}
-                    </td>
-                    <td>
-                      <span class="status"
-                        [ngClass]="{
-                          'status-manual-review': (item.review_status || item['status'] || '').trim().toUpperCase() === 'MANUAL_REVIEW',
-                          'status-pending': (item.review_status || item['status'] || '').trim().toUpperCase() === 'PENDING',
-                          'status-annotated': (item.review_status || item['status'] || '').trim().toLowerCase() === 'manually_annotated'
-                        }">
-                        {{ item.review_status || item['status'] || '—' }}
-                      </span>
-                    </td>
-                    <td>
-                      {{
-                        item.candidate_id ||
-                        (
-                          item.source_type === 'TASK1_GRAPH' ||
-                          item['status'] === 'manually_annotated'
-                            ? 'TASK 1'
+                          item.side_effect
+                            ? 'COMMON_EFFECT'
                             : '—'
                         )
                       }}
                     </td>
+
+                    <!-- TARGET -->
+
+                    <td>
+                      {{
+                        item.side_effect ||
+                        item.object?.name ||
+                        item.object ||
+                        item.disease?.name ||
+                        item.disease ||
+                        item.target?.name ||
+                        item.target ||
+                        '—'
+                      }}
+                    </td>
+
+                    <!-- EVIDENCE COUNT -->
+
+                    <td>
+                      @if (item.evidence_count !== undefined) {
+                        {{ item.evidence_count }}
+                      } @else if (item.evidence_records?.length) {
+                        {{ item.evidence_records.length }}
+                      } @else if (
+                        item.drug_a_evidence ||
+                        item.drug_b_evidence
+                      ) {
+                        {{
+                          (item.drug_a_evidence?.length || 0) +
+                          (item.drug_b_evidence?.length || 0)
+                        }}
+                      } @else if (item.candidate_ids?.length) {
+                        {{ item.candidate_ids.length }}
+                      } @else {
+                        0
+                      }
+                    </td>
+
+                    <!-- REVIEW STATUS -->
+
+                    <td>
+                      @if (item.review_status_counts) {
+                        <div class="status-list">
+                          @for (
+                            status of (item.review_status_counts | keyvalue);
+                            track status.key
+                          ) {
+                            <span class="status">
+                              {{ status.key }}: {{ status.value }}
+                            </span>
+                          }
+                        </div>
+                      } @else {
+                        <span class="status">
+                          {{
+                            item.review_status ||
+                            item['status'] ||
+                            '—'
+                          }}
+                        </span>
+                      }
+                    </td>
+
+                    <!-- EVIDENCE DETAILS -->
+
+                    <td>
+                      @if (
+                        item.evidence_records?.length ||
+                        item.drug_a_evidence?.length ||
+                        item.drug_b_evidence?.length ||
+                        item.candidate_ids?.length
+                      ) {
+                        <details>
+                          <summary>
+                            View evidence
+                       {{
+  (item.drug_a_evidence?.length || 0) +
+  (item.drug_b_evidence?.length || 0) ||
+  item.evidence_count ||
+  item.candidate_count ||
+  item.candidate_ids?.length ||
+  item.evidence_records?.length ||
+  0
+}}
+                          </summary>
+
+                          @if (item.candidate_ids?.length) {
+                            <p><strong>Candidate IDs:</strong></p>
+
+                            <ul>
+                              @for (id of item.candidate_ids; track id) {
+                                <li>{{ id }}</li>
+                              }
+                            </ul>
+                          }
+
+                          @if (item.evidence_records?.length) {
+                            @for (
+                              evidence of item.evidence_records;
+                              track $index
+                            ) {
+                              <div class="evidence-detail">
+                                <strong>
+                                  {{ evidence.candidate_id || 'Evidence record' }}
+                                </strong>
+
+                                <span>
+                                  {{
+                                    evidence.review_status ||
+                                    evidence.status ||
+                                    'UNKNOWN'
+                                  }}
+                                </span>
+
+                                <p>
+                                  {{
+                                    evidence.evidence ||
+                                    'No evidence text available.'
+                                  }}
+                                </p>
+                              </div>
+                            }
+                          }
+
+                          @if (item.drug_a_evidence?.length) {
+                            <p>
+                              <strong>{{ result.drug_a }} evidence</strong>
+                            </p>
+
+                            @for (
+                              evidence of item.drug_a_evidence;
+                              track $index
+                            ) {
+                              <div class="evidence-detail">
+                                <strong>
+                                  {{ evidence.candidate_id || 'Evidence record' }}
+                                </strong>
+
+                                <p>
+                                  {{
+                                    evidence.evidence ||
+                                    'No evidence text available.'
+                                  }}
+                                </p>
+                              </div>
+                            }
+                          }
+
+                          @if (item.drug_b_evidence?.length) {
+                            <p>
+                              <strong>{{ result.drug_b }} evidence</strong>
+                            </p>
+
+                            @for (
+                              evidence of item.drug_b_evidence;
+                              track $index
+                            ) {
+                              <div class="evidence-detail">
+                                <strong>
+                                  {{ evidence.candidate_id || 'Evidence record' }}
+                                </strong>
+
+                                <p>
+                                  {{
+                                    evidence.evidence ||
+                                    'No evidence text available.'
+                                  }}
+                                </p>
+                              </div>
+                            }
+                          }
+                        </details>
+                      } @else {
+                        <span>—</span>
+                      }
+                    </td>
+
                   </tr>
                 }
               </tbody>
@@ -264,6 +466,7 @@
           <summary>View complete JSON response</summary>
           <pre>{{ result | json }}</pre>
         </details>
+
       </div>
     }
   </section>
@@ -280,9 +483,13 @@
     </div>
 
     <div class="query-form">
+
       <label>
         Query type
-        <select [ngModel]="queryMode()" (ngModelChange)="queryMode.set($event)">
+        <select
+          [ngModel]="queryMode()"
+          (ngModelChange)="queryMode.set($event)"
+        >
           <option value="drug">Drug relationships</option>
           <option value="disease">Drugs for disease</option>
           <option value="manufacturer">Manufacturer</option>
@@ -294,7 +501,15 @@
         </select>
       </label>
 
-      @if (['drug', 'disease', 'manufacturer', 'interactions', 'shared-diseases'].includes(queryMode())) {
+      @if (
+        [
+          'drug',
+          'disease',
+          'manufacturer',
+          'interactions',
+          'shared-diseases'
+        ].includes(queryMode())
+      ) {
         <label>
           {{
             queryMode() === 'drug'
@@ -305,21 +520,36 @@
                   ? 'Manufacturer name'
                   : 'First drug'
           }}
-          <input [ngModel]="queryInput()" (ngModelChange)="queryInput.set($event)" placeholder="Enter a search term" />
+
+          <input
+            [ngModel]="queryInput()"
+            (ngModelChange)="queryInput.set($event)"
+            placeholder="Enter a search term"
+          />
         </label>
       }
 
-      @if (queryMode() === 'interactions' || queryMode() === 'shared-diseases') {
+      @if (
+        queryMode() === 'interactions' ||
+        queryMode() === 'shared-diseases'
+      ) {
         <label>
           Second drug
-          <input [ngModel]="queryInput2()" (ngModelChange)="queryInput2.set($event)" placeholder="Enter second drug" />
+          <input
+            [ngModel]="queryInput2()"
+            (ngModelChange)="queryInput2.set($event)"
+            placeholder="Enter second drug"
+          />
         </label>
       }
 
       @if (queryMode() === 'top') {
         <label>
           Relation
-          <select [ngModel]="queryRelation()" (ngModelChange)="queryRelation.set($event)">
+          <select
+            [ngModel]="queryRelation()"
+            (ngModelChange)="queryRelation.set($event)"
+          >
             <option value="CAUSES">CAUSES</option>
             <option value="TREATS">TREATS</option>
             <option value="INTERACTS_WITH">INTERACTS_WITH</option>
@@ -330,7 +560,10 @@
       @if (queryMode() === 'review') {
         <label>
           Review status
-          <select [ngModel]="queryReviewStatus()" (ngModelChange)="queryReviewStatus.set($event)">
+          <select
+            [ngModel]="queryReviewStatus()"
+            (ngModelChange)="queryReviewStatus.set($event)"
+          >
             <option value="PENDING">PENDING</option>
             <option value="MANUAL_REVIEW">MANUAL_REVIEW</option>
           </select>
@@ -340,22 +573,37 @@
       @if (queryMode() === 'evidence') {
         <label>
           Candidate ID
-          <input [ngModel]="candidateId()" (ngModelChange)="candidateId.set($event)" placeholder="RB11-000040" />
+          <input
+            [ngModel]="candidateId()"
+            (ngModelChange)="candidateId.set($event)"
+            placeholder="RB11-000040"
+          />
         </label>
       }
 
       @if (['top', 'review'].includes(queryMode())) {
         <label>
           Result limit
-          <input type="number" [ngModel]="queryLimit()" (ngModelChange)="queryLimit.set(+$event)" />
+          <input
+            type="number"
+            [ngModel]="queryLimit()"
+            (ngModelChange)="queryLimit.set(+$event)"
+          />
         </label>
       }
 
-      <button class="primary-button" (click)="runQuery()" [disabled]="queryLoading()">
+      <button
+        class="primary-button"
+        (click)="runQuery()"
+        [disabled]="queryLoading()"
+      >
         {{ queryLoading() ? 'Searching...' : 'Run query' }}
       </button>
 
-      <button class="secondary-button" (click)="resetQuery()">Reset</button>
+      <button class="secondary-button" (click)="resetQuery()">
+        Reset
+      </button>
+
     </div>
 
     @if (queryError()) {
@@ -368,6 +616,7 @@
         <pre>{{ result | json }}</pre>
       </div>
     }
+
   </section>
 
   <!-- KNOWLEDGE GRAPH VISUALIZATION -->
@@ -377,11 +626,14 @@
       <div>
         <span class="eyebrow">INTERACTIVE VISUALIZATION</span>
         <h2>Knowledge Graph Visualization</h2>
-        <p>Explore drugs, diseases, adverse effects and their extracted relationships.</p>
+        <p>
+          Explore drugs, diseases, adverse effects and their extracted relationships.
+        </p>
       </div>
     </div>
 
     <div class="graph-toolbar">
+
       <label>
         Search node
         <input
@@ -408,6 +660,7 @@
       <button class="secondary-button" (click)="zoomOut()">−</button>
       <button class="secondary-button" (click)="fitGraph()">Fit graph</button>
       <button class="secondary-button" (click)="resetGraph()">Reset</button>
+
     </div>
 
     <div class="graph-legend">
@@ -424,6 +677,7 @@
         <strong>{{ graphNodeCount() }}</strong>
         <span>Visible nodes</span>
       </div>
+
       <div>
         <strong>{{ graphEdgeCount() }}</strong>
         <span>Visible edges</span>
@@ -443,9 +697,16 @@
           <h3>{{ node.label }}</h3>
           <p>Type: {{ node.type }}</p>
         </div>
-        <button class="secondary-button" (click)="selectedGraphNode.set(null)">Close</button>
+
+        <button
+          class="secondary-button"
+          (click)="selectedGraphNode.set(null)"
+        >
+          Close
+        </button>
       </div>
     }
+
   </section>
 
   <!-- CANDIDATE RECORDS -->
@@ -455,25 +716,39 @@
       <div>
         <span class="eyebrow">TASK 2</span>
         <h2>Candidate Records</h2>
-        <p>Extracted records from FDA labeling. Review status must be considered.</p>
+        <p>
+          Extracted records from FDA labeling. Review status must be considered.
+        </p>
       </div>
     </div>
 
     <div class="filters">
-      <input placeholder="Search drugs, effects or evidence..." [ngModel]="searchTerm()" (ngModelChange)="searchTerm.set($event)" />
 
-      <select [ngModel]="selectedRelation()" (ngModelChange)="selectedRelation.set($event)">
+      <input
+        placeholder="Search drugs, effects or evidence..."
+        [ngModel]="searchTerm()"
+        (ngModelChange)="searchTerm.set($event)"
+      />
+
+      <select
+        [ngModel]="selectedRelation()"
+        (ngModelChange)="selectedRelation.set($event)"
+      >
         <option value="ALL">All relationships</option>
         <option value="TREATS">TREATS</option>
         <option value="CAUSES">CAUSES</option>
         <option value="INTERACTS_WITH">INTERACTS_WITH</option>
       </select>
 
-      <select [ngModel]="selectedStatus()" (ngModelChange)="selectedStatus.set($event)">
+      <select
+        [ngModel]="selectedStatus()"
+        (ngModelChange)="selectedStatus.set($event)"
+      >
         <option value="ALL">All statuses</option>
         <option value="PENDING">PENDING</option>
         <option value="MANUAL_REVIEW">MANUAL_REVIEW</option>
       </select>
+
     </div>
 
     <div class="table-wrapper">
@@ -496,16 +771,28 @@
               <td>{{ item.subject }}</td>
               <td>{{ item.relation }}</td>
               <td>{{ item.object }}</td>
+
               <td>
-                <span class="status"
+                <span
+                  class="status"
                   [ngClass]="{
-                    'status-manual-review': (item.review_status || item['status'] || '').trim().toUpperCase() === 'MANUAL_REVIEW',
-                    'status-pending': (item.review_status || item['status'] || '').trim().toUpperCase() === 'PENDING',
-                    'status-annotated': (item.review_status || item['status'] || '').trim().toLowerCase() === 'manually_annotated'
-                  }">
+                    'status-manual-review':
+                      (item.review_status || item['status'] || '')
+                        .trim().toUpperCase() === 'MANUAL_REVIEW',
+
+                    'status-pending':
+                      (item.review_status || item['status'] || '')
+                        .trim().toUpperCase() === 'PENDING',
+
+                    'status-annotated':
+                      (item.review_status || item['status'] || '')
+                        .trim().toLowerCase() === 'manually_annotated'
+                  }"
+                >
                   {{ item.review_status || item['status'] || '—' }}
                 </span>
               </td>
+
               <td class="evidence-cell">{{ item.evidence }}</td>
             </tr>
           }
@@ -516,11 +803,16 @@
     @if (filteredCandidates().length === 0 && !loading()) {
       <p class="empty-state">No matching records found.</p>
     }
+
   </section>
 
   <footer>
     Drug Safety Knowledge Graph · Task 1: Structured graph · Task 2: Extracted candidates
-    <p>Extracted candidates are not automatically verified clinical facts. Adverse reaction records do not establish causality.</p>
+
+    <p>
+      Extracted candidates are not automatically verified clinical facts.
+      Adverse reaction records do not establish causality.
+    </p>
   </footer>
 
 </div>

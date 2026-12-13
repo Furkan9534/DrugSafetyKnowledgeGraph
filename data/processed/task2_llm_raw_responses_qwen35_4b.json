@@ -1,0 +1,522 @@
+[
+  {
+    "evaluation_id": "EV-001",
+    "passage_id": "passage:e122ea0be52b7d9c",
+    "source_label_id": "5e73d333-83b4-5b54-e063-6294a90a6ef5",
+    "source_field": "drug_interactions",
+    "error": "No valid JSON object found in model response."
+  },
+  {
+    "evaluation_id": "EV-002",
+    "passage_id": "passage:01fefa8a1eeb331b",
+    "source_label_id": "141b6717-62ab-4bfb-e063-6394a90a884d",
+    "source_field": "indications_and_usage",
+    "raw_response": "{\n  \"relationships\": []\n}",
+    "parsed_response": {
+      "relationships": []
+    },
+    "total_duration": 25788170100,
+    "eval_count": 959
+  },
+  {
+    "evaluation_id": "EV-003",
+    "passage_id": "passage:3770928c0e975303",
+    "source_label_id": "600267b8-4ab1-eb7e-e063-6394a90a51b2",
+    "source_field": "drug_interactions",
+    "error": "No valid JSON object found in model response."
+  },
+  {
+    "evaluation_id": "EV-004",
+    "passage_id": "passage:d11fae3545c00195",
+    "source_label_id": "1a5c4d2d-a819-4749-b4d4-7f2c099175a4",
+    "source_field": "adverse_reactions",
+    "raw_response": "{\n  \"relationships\": []\n}",
+    "parsed_response": {
+      "relationships": []
+    },
+    "total_duration": 41993226200,
+    "eval_count": 1532
+  },
+  {
+    "evaluation_id": "EV-005",
+    "passage_id": "passage:c782e57593e9c6ce",
+    "source_label_id": "295d1f3d-6cc2-4c95-e063-6394a90aeea6",
+    "source_field": "indications_and_usage",
+    "raw_response": "{\n  \"relationships\": []\n}",
+    "parsed_response": {
+      "relationships": []
+    },
+    "total_duration": 25028198000,
+    "eval_count": 932
+  },
+  {
+    "evaluation_id": "EV-006",
+    "passage_id": "passage:d5d1d48ee2027894",
+    "source_label_id": "1213898d-dffc-ce28-e063-6394a90a1a28",
+    "source_field": "adverse_reactions",
+    "raw_response": "{\n  \"relationships\": [\n    {\n      \"relation\": \"CAUSES\",\n      \"target\": \"diplopia\",\n      \"target_type\": \"SideEffect\",\n      \"evidence\": \"diplopia.\"\n    }\n  ]\n}",
+    "parsed_response": {
+      "relationships": [
+        {
+          "relation": "CAUSES",
+          "target": "diplopia",
+          "target_type": "SideEffect",
+          "evidence": "diplopia."
+        }
+      ]
+    },
+    "total_duration": 67805982100,
+    "eval_count": 2567
+  },
+  {
+    "evaluation_id": "EV-007",
+    "passage_id": "passage:9db663d9a965a10c",
+    "source_label_id": "2faf3061-f567-a5dc-e063-6294a90aff8b",
+    "source_field": "indications_and_usage",
+    "raw_response": "{\n  \"relationships\": [\n    {\n      \"relation\": \"TREATS\",\n      \"target\": \"naproxen-associated gastric ulcers\",\n      \"target_type\": \"Condition\",\n      \"evidence\": \"decrease the risk of developing naproxen-associated gastric ulcers\"\n    }\n  ]\n}",
+    "parsed_response": {
+      "relationships": [
+        {
+          "relation": "TREATS",
+          "target": "naproxen-associated gastric ulcers",
+          "target_type": "Condition",
+          "evidence": "decrease the risk of developing naproxen-associated gastric ulcers"
+        }
+      ]
+    },
+    "total_duration": 93395189300,
+    "eval_count": 3565
+  },
+  {
+    "evaluation_id": "EV-008",
+    "passage_id": "passage:a5c198ebba094dcd",
+    "source_label_id": "7dee7971-4694-409c-b8fa-847074a41234",
+    "source_field": "drug_interactions",
+    "raw_response": "{\n  \"relationships\": []\n}",
+    "parsed_response": {
+      "relationships": []
+    },
+    "total_duration": 41825309000,
+    "eval_count": 1538
+  },
+  {
+    "evaluation_id": "EV-009",
+    "passage_id": "passage:d9e7fd23fe2202d4",
+    "source_label_id": "5d3e8669-4373-bc66-e063-6294a90aa520",
+    "source_field": "drug_interactions",
+    "raw_response": "{\n  \"relationships\": [\n    {\n      \"relation\": \"INTERACTS_WITH\",\n      \"target\": \"Cholestyramine\",\n      \"target_type\": \"Drug\",\n      \"evidence\": \"Concomitant administration of cholestyramine can delay the absorption of naproxen.\"\n    }\n  ]\n}",
+    "parsed_response": {
+      "relationships": [
+        {
+          "relation": "INTERACTS_WITH",
+          "target": "Cholestyramine",
+          "target_type": "Drug",
+          "evidence": "Concomitant administration of cholestyramine can delay the absorption of naproxen."
+        }
+      ]
+    },
+    "total_duration": 42635951300,
+    "eval_count": 1586
+  },
+  {
+    "evaluation_id": "EV-010",
+    "passage_id": "passage:d82d11cb6f8f754d",
+    "source_label_id": "4f6fc436-1a5a-3dc2-e063-6394a90ace82",
+    "source_field": "drug_interactions",
+    "error": "No valid JSON object found in model response."
+  },
+  {
+    "evaluation_id": "EV-011",
+    "passage_id": "passage:34033127aa2ae603",
+    "source_label_id": "8c45ef1f-f708-485b-bc20-60aa87ce6289",
+    "source_field": "adverse_reactions",
+    "error": "No valid JSON object found in model response."
+  },
+  {
+    "evaluation_id": "EV-012",
+    "passage_id": "passage:b1de279c8c804ad6",
+    "source_label_id": "5f68d8b2-efd2-a50a-e063-6394a90a5579",
+    "source_field": "drug_interactions",
+    "error": "No valid JSON object found in model response."
+  },
+  {
+    "evaluation_id": "EV-013",
+    "passage_id": "passage:6f56147b97f172df",
+    "source_label_id": "3f8c444c-5789-4b85-a7c6-a215dbcc42ec",
+    "source_field": "indications_and_usage",
+    "raw_response": "{\n  \"relationships\": []\n}",
+    "parsed_response": {
+      "relationships": []
+    },
+    "total_duration": 23009853600,
+    "eval_count": 871
+  },
+  {
+    "evaluation_id": "EV-014",
+    "passage_id": "passage:6afc8f1de3d182bb",
+    "source_label_id": "6083c25c-8acf-4705-871e-28aafe45944d",
+    "source_field": "adverse_reactions",
+    "raw_response": "{\n  \"relationships\": []\n}",
+    "parsed_response": {
+      "relationships": []
+    },
+    "total_duration": 30704742100,
+    "eval_count": 1117
+  },
+  {
+    "evaluation_id": "EV-015",
+    "passage_id": "passage:6ffcb34803b25a95",
+    "source_label_id": "25e161db-5f02-4458-bec7-b5a99f425a19",
+    "source_field": "drug_interactions",
+    "raw_response": "{\n  \"relationships\": []\n}",
+    "parsed_response": {
+      "relationships": []
+    },
+    "total_duration": 26971789200,
+    "eval_count": 964
+  },
+  {
+    "evaluation_id": "EV-016",
+    "passage_id": "passage:135b96cb7eb438c4",
+    "source_label_id": "464fe21f-7b71-6aef-e063-6294a90a03f8",
+    "source_field": "indications_and_usage",
+    "error": "No valid JSON object found in model response."
+  },
+  {
+    "evaluation_id": "EV-017",
+    "passage_id": "passage:c18f2881f251e5a8",
+    "source_label_id": "0b5c32bc-2bff-491d-910b-7921c3395ef8",
+    "source_field": "adverse_reactions",
+    "raw_response": "{\n  \"relationships\": []\n}",
+    "parsed_response": {
+      "relationships": []
+    },
+    "total_duration": 25745579600,
+    "eval_count": 1733
+  },
+  {
+    "evaluation_id": "EV-018",
+    "passage_id": "passage:2599464174ebe133",
+    "source_label_id": "4b4436eb-d0eb-4026-9aad-bcb260deec96",
+    "source_field": "drug_interactions",
+    "raw_response": "{\n  \"relationships\": [\n    {\n      \"relation\": \"INTERACTS_WITH\",\n      \"target\": \"cyclosporine\",\n      \"target_type\": \"Drug\",\n      \"evidence\": \"concomitant use of diclofenac and cyclosporine\"\n    }\n  ]\n}",
+    "parsed_response": {
+      "relationships": [
+        {
+          "relation": "INTERACTS_WITH",
+          "target": "cyclosporine",
+          "target_type": "Drug",
+          "evidence": "concomitant use of diclofenac and cyclosporine"
+        }
+      ]
+    },
+    "total_duration": 54301889300,
+    "eval_count": 3675
+  },
+  {
+    "evaluation_id": "EV-019",
+    "passage_id": "passage:e79de7f4b2fe1cf0",
+    "source_label_id": "5f8fcbe1-a5a3-3d84-e063-6394a90aeb7c",
+    "source_field": "drug_interactions",
+    "error": "No valid JSON object found in model response."
+  },
+  {
+    "evaluation_id": "EV-020",
+    "passage_id": "passage:c628f552c84e3b22",
+    "source_label_id": "484c1058-0a5d-1582-e063-6394a90a2985",
+    "source_field": "indications_and_usage",
+    "raw_response": "{\n  \"relationships\": [\n    {\n      \"relation\": \"TREATS\",\n      \"target\": \"primary dysmenorrhea\",\n      \"target_type\": \"Condition\",\n      \"evidence\": \"primary dysmenorrhea\"\n    },\n    {\n      \"relation\": \"TREATS\",\n      \"target\": \"mild to moderate pain\",\n      \"target_type\": \"Symptom\",\n      \"evidence\": \"mild to moderate pain\"\n    },\n    {\n      \"relation\": \"TREATS\",\n      \"target\": \"osteoarthritis\",\n      \"target_type\": \"Condition\",\n      \"evidence\": \"osteoarthritis\"\n    },\n    {\n      \"relation\": \"TREATS\",\n      \"target\": \"rheumatoid arthritis\",\n      \"target_type\": \"Condition\",\n      \"evidence\": \"rheumatoid arthritis\"\n    }\n  ]\n}",
+    "parsed_response": {
+      "relationships": [
+        {
+          "relation": "TREATS",
+          "target": "primary dysmenorrhea",
+          "target_type": "Condition",
+          "evidence": "primary dysmenorrhea"
+        },
+        {
+          "relation": "TREATS",
+          "target": "mild to moderate pain",
+          "target_type": "Symptom",
+          "evidence": "mild to moderate pain"
+        },
+        {
+          "relation": "TREATS",
+          "target": "osteoarthritis",
+          "target_type": "Condition",
+          "evidence": "osteoarthritis"
+        },
+        {
+          "relation": "TREATS",
+          "target": "rheumatoid arthritis",
+          "target_type": "Condition",
+          "evidence": "rheumatoid arthritis"
+        }
+      ]
+    },
+    "total_duration": 41287469900,
+    "eval_count": 2797
+  },
+  {
+    "evaluation_id": "EV-021",
+    "passage_id": "passage:81094716b74da9d7",
+    "source_label_id": "2c4e847a-ba5c-1ee0-e063-6394a90aa9ba",
+    "source_field": "adverse_reactions",
+    "raw_response": "{\n  \"relationships\": [\n    {\n      \"relation\": \"CAUSES\",\n      \"target\": \"dry skin\",\n      \"target_type\": \"SideEffect\",\n      \"evidence\": \"dry skin (32%)\"\n    },\n    {\n      \"relation\": \"CAUSES\",\n      \"target\": \"contact dermatitis characterized by skin erythema and induration\",\n      \"target_type\": \"SideEffect\",\n      \"evidence\": \"contact dermatitis characterized by skin erythema and induration (9%)\"\n    },\n    {\n      \"relation\": \"CAUSES\",\n      \"target\": \"contact dermatitis with vesicles\",\n      \"target_type\": \"SideEffect\",\n      \"evidence\": \"contact dermatitis with vesicles (2%)\"\n    },\n    {\n      \"relation\": \"CAUSES\",\n      \"target\": \"pruritus\",\n      \"target_type\": \"SideEffect\",\n      \"evidence\": \"pruritus (4%)\"\n    }\n  ]\n}",
+    "parsed_response": {
+      "relationships": [
+        {
+          "relation": "CAUSES",
+          "target": "dry skin",
+          "target_type": "SideEffect",
+          "evidence": "dry skin (32%)"
+        },
+        {
+          "relation": "CAUSES",
+          "target": "contact dermatitis characterized by skin erythema and induration",
+          "target_type": "SideEffect",
+          "evidence": "contact dermatitis characterized by skin erythema and induration (9%)"
+        },
+        {
+          "relation": "CAUSES",
+          "target": "contact dermatitis with vesicles",
+          "target_type": "SideEffect",
+          "evidence": "contact dermatitis with vesicles (2%)"
+        },
+        {
+          "relation": "CAUSES",
+          "target": "pruritus",
+          "target_type": "SideEffect",
+          "evidence": "pruritus (4%)"
+        }
+      ]
+    },
+    "total_duration": 52378339100,
+    "eval_count": 3565
+  },
+  {
+    "evaluation_id": "EV-022",
+    "passage_id": "passage:cb7f89c9e6b49201",
+    "source_label_id": "1d4d39a7-d22b-aa13-e063-6294a90a05f9",
+    "source_field": "drug_interactions",
+    "error": "No valid JSON object found in model response."
+  },
+  {
+    "evaluation_id": "EV-023",
+    "passage_id": "passage:4ecae14e89675dcc",
+    "source_label_id": "1be23d70-4261-ea22-e063-6294a90a4a42",
+    "source_field": "drug_interactions",
+    "raw_response": "{\n  \"relationships\": []\n}",
+    "parsed_response": {
+      "relationships": []
+    },
+    "total_duration": 52934158800,
+    "eval_count": 3611
+  },
+  {
+    "evaluation_id": "EV-024",
+    "passage_id": "passage:94f1681086771127",
+    "source_label_id": "210f9c9f-9070-4c20-a0f8-22a3d8c72008",
+    "source_field": "adverse_reactions",
+    "error": "No valid JSON object found in model response."
+  },
+  {
+    "evaluation_id": "EV-025",
+    "passage_id": "passage:a5d59f9cae3e45b2",
+    "source_label_id": "5e595111-8477-4ec7-8d32-a0aeabc04e1a",
+    "source_field": "adverse_reactions",
+    "raw_response": "{\n  \"relationships\": [\n    {\n      \"relation\": \"CAUSES\",\n      \"target\": \"gastrointestinal complaints\",\n      \"target_type\": \"SideEffect\",\n      \"evidence\": \"gastrointestinal complaints\"\n    }\n  ]\n}",
+    "parsed_response": {
+      "relationships": [
+        {
+          "relation": "CAUSES",
+          "target": "gastrointestinal complaints",
+          "target_type": "SideEffect",
+          "evidence": "gastrointestinal complaints"
+        }
+      ]
+    },
+    "total_duration": 48221669100,
+    "eval_count": 3278
+  },
+  {
+    "evaluation_id": "EV-026",
+    "passage_id": "passage:cb9108b83b16d54e",
+    "source_label_id": "5ac02446-13da-43d5-9647-fe469294acec",
+    "source_field": "indications_and_usage",
+    "error": "No valid JSON object found in model response."
+  },
+  {
+    "evaluation_id": "EV-027",
+    "passage_id": "passage:74a8a22ba7c048db",
+    "source_label_id": "463c9420-e1f4-d71d-e063-6294a90a630c",
+    "source_field": "adverse_reactions",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-028",
+    "passage_id": "passage:2c0dc05d066351ca",
+    "source_label_id": "5d293d19-d016-c7d7-e063-6394a90a651e",
+    "source_field": "indications_and_usage",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-029",
+    "passage_id": "passage:cc8cb1b6b47ca414",
+    "source_label_id": "48ae8c14-7705-41db-8988-e83cec10cd0c",
+    "source_field": "drug_interactions",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-030",
+    "passage_id": "passage:7cb5ec4bb0810f4f",
+    "source_label_id": "4dc17730-088f-451b-e063-6294a90a032c",
+    "source_field": "adverse_reactions",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-031",
+    "passage_id": "passage:96d4dca38cc52082",
+    "source_label_id": "1276a4ee-0c91-432f-a551-26b731254e48",
+    "source_field": "indications_and_usage",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-032",
+    "passage_id": "passage:90d43d4651abae01",
+    "source_label_id": "205aec1c-4e2f-8e0f-e063-6294a90a4ff0",
+    "source_field": "adverse_reactions",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-033",
+    "passage_id": "passage:c1077cbbf6e30188",
+    "source_label_id": "59c90ed3-0908-4977-bb00-7f102e6d7aff",
+    "source_field": "adverse_reactions",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-034",
+    "passage_id": "passage:a9e8f302c397be46",
+    "source_label_id": "1182643f-8756-dee2-e063-6294a90a3e23",
+    "source_field": "indications_and_usage",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-035",
+    "passage_id": "passage:1022061b758c884b",
+    "source_label_id": "2d3fc030-5d55-2acd-e063-6294a90a11ab",
+    "source_field": "indications_and_usage",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-036",
+    "passage_id": "passage:4d26edd662849f00",
+    "source_label_id": "56fb8ceb-3a90-44df-881b-9d93606bbac6",
+    "source_field": "indications_and_usage",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-037",
+    "passage_id": "passage:9123d56cce5ec7b1",
+    "source_label_id": "4d3a452b-bb60-24a6-e063-6294a90a6d21",
+    "source_field": "drug_interactions",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-038",
+    "passage_id": "passage:85f3e0ce7de060ca",
+    "source_label_id": "5c522cd1-1631-4254-ae44-cef65573b29f",
+    "source_field": "drug_interactions",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-039",
+    "passage_id": "passage:3e980f3d222350b8",
+    "source_label_id": "556344ea-371c-26d3-e063-6294a90abf5e",
+    "source_field": "adverse_reactions",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-040",
+    "passage_id": "passage:d4a555fae148fa80",
+    "source_label_id": "007424b3-ecef-4ff0-8f86-90b1c2723290",
+    "source_field": "drug_interactions",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-041",
+    "passage_id": "passage:c1b7c5ad9b0126a5",
+    "source_label_id": "15c2cd6d-b7c3-d927-e063-6394a90aa63e",
+    "source_field": "adverse_reactions",
+    "raw_response": "{\n  \"relationships\": []\n}",
+    "parsed_response": {
+      "relationships": []
+    },
+    "total_duration": 215642439700,
+    "eval_count": 670
+  },
+  {
+    "evaluation_id": "EV-042",
+    "passage_id": "passage:cc6d91351c15e9d8",
+    "source_label_id": "7f075beb-f2b7-40e2-a4f4-a220bf1a2ac7",
+    "source_field": "indications_and_usage",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-043",
+    "passage_id": "passage:743698a6969f21fb",
+    "source_label_id": "5ee6a397-bb36-675f-e063-6294a90a77c7",
+    "source_field": "adverse_reactions",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-044",
+    "passage_id": "passage:e1b0e7cb51dc7ab1",
+    "source_label_id": "3593ed8b-e442-830c-e063-6294a90a7afb",
+    "source_field": "indications_and_usage",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-045",
+    "passage_id": "passage:320696b4b4bd23ae",
+    "source_label_id": "484c1f52-6419-1ce3-e063-6394a90aa297",
+    "source_field": "indications_and_usage",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-046",
+    "passage_id": "passage:88deaa33be564029",
+    "source_label_id": "414ad879-22e2-e9fc-e063-6394a90aa77f",
+    "source_field": "drug_interactions",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-047",
+    "passage_id": "passage:891ad7e3ac72f3d4",
+    "source_label_id": "20ef1493-6f0e-b4fc-e063-6394a90a888b",
+    "source_field": "indications_and_usage",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-048",
+    "passage_id": "passage:8b78d4c3d211e8a7",
+    "source_label_id": "1495ed53-048a-a465-e063-6394a90af68d",
+    "source_field": "adverse_reactions",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-049",
+    "passage_id": "passage:d713e330eb406398",
+    "source_label_id": "2a998d83-7baf-3f5e-e063-6294a90acd3d",
+    "source_field": "indications_and_usage",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  },
+  {
+    "evaluation_id": "EV-050",
+    "passage_id": "passage:bcf689acc8f54b4d",
+    "source_label_id": "9f0592a4-9652-4315-8f56-0774af4c5fb5",
+    "source_field": "adverse_reactions",
+    "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=300)"
+  }
+]

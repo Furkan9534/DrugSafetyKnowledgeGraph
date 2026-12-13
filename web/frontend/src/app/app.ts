@@ -11,8 +11,8 @@ import {
 } from '@angular/core';
 
 import { FormsModule } from '@angular/forms';
-import { JsonPipe, NgClass } from '@angular/common';
-
+import {CommonModule, JsonPipe, NgClass} from '@angular/common';
+import { KeyValuePipe } from '@angular/common';
 import cytoscape, {
   Core,
   ElementDefinition
@@ -51,7 +51,7 @@ type GraphRelation =
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [FormsModule, JsonPipe, NgClass],
+  imports: [FormsModule, JsonPipe, NgClass,CommonModule,KeyValuePipe],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

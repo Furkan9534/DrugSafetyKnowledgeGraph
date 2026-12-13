@@ -1,0 +1,67 @@
+{
+  "evaluation_type": "Fair comparison on common successful passages",
+  "total_sample_passages": 50,
+  "llm_successful_passages": 17,
+  "llm_failed_passages": 33,
+  "llm_technical_coverage": 0.34,
+  "common_passages": 17,
+  "uncertain_passages_in_common_subset": 4,
+  "eligible_common_passages": 13,
+  "gold_positive_triples": 13,
+  "rule_based": {
+    "method": "Rule-Based v11",
+    "raw_prediction_count": 4,
+    "unique_predicted_triples": 4,
+    "duplicate_predictions": 0,
+    "strict_matching": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 9,
+      "precision": 1.0,
+      "recall": 0.3077,
+      "f1": 0.4706
+    },
+    "normalized_matching": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 9,
+      "precision": 1.0,
+      "recall": 0.3077,
+      "f1": 0.4706
+    },
+    "passages_with_predictions": 1
+  },
+  "llm": {
+    "method": "Qwen 3.5 4B",
+    "raw_prediction_count": 12,
+    "unique_predicted_triples": 12,
+    "duplicate_predictions": 0,
+    "strict_matching": {
+      "TP": 11,
+      "FP": 1,
+      "FN": 2,
+      "precision": 0.9167,
+      "recall": 0.8462,
+      "f1": 0.88
+    },
+    "normalized_matching": {
+      "TP": 11,
+      "FP": 1,
+      "FN": 2,
+      "precision": 0.9167,
+      "recall": 0.8462,
+      "f1": 0.88
+    },
+    "passages_with_predictions": 6
+  },
+  "limitations": [
+    "Both methods are evaluated on the same LLM-successful passages.",
+    "Failed LLM generations are not treated as empty predictions.",
+    "Uncertain gold passages are excluded from precision, recall and F1.",
+    "Normalized matching uses explicitly documented target aliases.",
+    "LLM technical coverage is reported separately from extraction quality.",
+    "Gold annotations are model-assisted/manual and require independent expert validation.",
+    "Entity resolution accuracy is not evaluated separately.",
+    "The 50-passage sample is not sufficient to establish general performance."
+  ]
+}

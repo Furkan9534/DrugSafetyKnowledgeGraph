@@ -45,6 +45,8 @@
     </article>
   </section>
 
+  <!-- RESEARCH QUESTIONS -->
+
   <section class="panel">
     <div class="section-heading">
       <div>
@@ -89,26 +91,17 @@
     <div class="research-parameters">
       <label>
         Disease name (Q3)
-        <input
-          [ngModel]="researchDisease()"
-          (ngModelChange)="researchDisease.set($event)"
-        />
+        <input [ngModel]="researchDisease()" (ngModelChange)="researchDisease.set($event)" />
       </label>
 
       <label>
         First drug (Q4 / Q5)
-        <input
-          [ngModel]="researchDrugA()"
-          (ngModelChange)="researchDrugA.set($event)"
-        />
+        <input [ngModel]="researchDrugA()" (ngModelChange)="researchDrugA.set($event)" />
       </label>
 
       <label>
         Second drug (Q4 / Q5)
-        <input
-          [ngModel]="researchDrugB()"
-          (ngModelChange)="researchDrugB.set($event)"
-        />
+        <input [ngModel]="researchDrugB()" (ngModelChange)="researchDrugB.set($event)" />
       </label>
     </div>
 
@@ -128,16 +121,10 @@
             <span class="eyebrow">QUERY RESULT</span>
             <h3>{{ result.research_question }}</h3>
           </div>
-          <button
-            class="secondary-button"
-            (click)="researchResult.set(null)"
-          >
-            Clear
-          </button>
+          <button class="secondary-button" (click)="researchResult.set(null)">Clear</button>
         </div>
 
         <div class="result-stats">
-
           @if (result.total_treatment_relationships !== undefined) {
             <div>
               <strong>{{ result.total_treatment_relationships }}</strong>
@@ -172,18 +159,16 @@
               <span>Common effects</span>
             </div>
           }
-
         </div>
 
-      @if (
-  result.interaction_evidence?.length ||
-  result.adverse_effect_candidates?.length ||
-  result.results?.length ||
-  result.common_side_effects?.length ||
-  result.relationships?.length ||
-  result.treatment_relationships?.length
-) {
-
+        @if (
+          result.interaction_evidence?.length ||
+          result.adverse_effect_candidates?.length ||
+          result.results?.length ||
+          result.common_side_effects?.length ||
+          result.relationships?.length ||
+          result.treatment_relationships?.length
+        ) {
           <div class="table-wrapper">
             <table>
               <thead>
@@ -195,22 +180,19 @@
                   <th>Candidate ID</th>
                 </tr>
               </thead>
-
               <tbody>
-                 @for (
-  item of (
-    result.interaction_evidence ||
-    result.adverse_effect_candidates ||
-    result.results ||
-    result.relationships ||
-    result.treatment_relationships ||
-    result.common_side_effects ||
-    []
-  );
-  track $index
-) {
-
-
+                @for (
+                  item of (
+                    result.interaction_evidence ||
+                    result.adverse_effect_candidates ||
+                    result.results ||
+                    result.relationships ||
+                    result.treatment_relationships ||
+                    result.common_side_effects ||
+                    []
+                  );
+                  track $index
+                ) {
                   <tr>
                     <td>
                       {{
@@ -227,7 +209,6 @@
                             )
                       }}
                     </td>
-
                     <td>
                       {{
                         item.relation ||
@@ -240,7 +221,6 @@
                         )
                       }}
                     </td>
-
                     <td>
                       {{
                         item.disease?.name ||
@@ -252,48 +232,43 @@
                         '—'
                       }}
                     </td>
-
-
-<td>
-  <span
-    class="status"
-    [class.status-manual-review]="(item.review_status || item.status || '').toUpperCase() === 'MANUAL_REVIEW'"
-    [class.status-pending]="(item.review_status || item.status || '').toUpperCase() === 'PENDING'"
-    [class.status-annotated]="(item.review_status || item.status || '').toLowerCase() === 'manually_annotated'"
-  >
-    {{ item.review_status || item.status || '—' }}
-  </span>
-</td>
-
-
+                    <td>
+                      <span class="status"
+                        [ngClass]="{
+                          'status-manual-review': (item.review_status || item['status'] || '').trim().toUpperCase() === 'MANUAL_REVIEW',
+                          'status-pending': (item.review_status || item['status'] || '').trim().toUpperCase() === 'PENDING',
+                          'status-annotated': (item.review_status || item['status'] || '').trim().toLowerCase() === 'manually_annotated'
+                        }">
+                        {{ item.review_status || item['status'] || '—' }}
+                      </span>
+                    </td>
                     <td>
                       {{
                         item.candidate_id ||
                         (
                           item.source_type === 'TASK1_GRAPH' ||
-                          item.status === 'manually_annotated'
+                          item['status'] === 'manually_annotated'
                             ? 'TASK 1'
                             : '—'
                         )
                       }}
                     </td>
                   </tr>
-
                 }
               </tbody>
             </table>
           </div>
-
-
+        }
 
         <details>
           <summary>View complete JSON response</summary>
           <pre>{{ result | json }}</pre>
         </details>
-
       </div>
     }
   </section>
+
+  <!-- ADVANCED QUERY EXPLORER -->
 
   <section class="panel">
     <div class="section-heading">
@@ -305,13 +280,9 @@
     </div>
 
     <div class="query-form">
-
       <label>
         Query type
-        <select
-          [ngModel]="queryMode()"
-          (ngModelChange)="queryMode.set($event)"
-        >
+        <select [ngModel]="queryMode()" (ngModelChange)="queryMode.set($event)">
           <option value="drug">Drug relationships</option>
           <option value="disease">Drugs for disease</option>
           <option value="manufacturer">Manufacturer</option>
@@ -334,32 +305,21 @@
                   ? 'Manufacturer name'
                   : 'First drug'
           }}
-          <input
-            [ngModel]="queryInput()"
-            (ngModelChange)="queryInput.set($event)"
-            placeholder="Enter a search term"
-          />
+          <input [ngModel]="queryInput()" (ngModelChange)="queryInput.set($event)" placeholder="Enter a search term" />
         </label>
       }
 
       @if (queryMode() === 'interactions' || queryMode() === 'shared-diseases') {
         <label>
           Second drug
-          <input
-            [ngModel]="queryInput2()"
-            (ngModelChange)="queryInput2.set($event)"
-            placeholder="Enter second drug"
-          />
+          <input [ngModel]="queryInput2()" (ngModelChange)="queryInput2.set($event)" placeholder="Enter second drug" />
         </label>
       }
 
       @if (queryMode() === 'top') {
         <label>
           Relation
-          <select
-            [ngModel]="queryRelation()"
-            (ngModelChange)="queryRelation.set($event)"
-          >
+          <select [ngModel]="queryRelation()" (ngModelChange)="queryRelation.set($event)">
             <option value="CAUSES">CAUSES</option>
             <option value="TREATS">TREATS</option>
             <option value="INTERACTS_WITH">INTERACTS_WITH</option>
@@ -370,10 +330,7 @@
       @if (queryMode() === 'review') {
         <label>
           Review status
-          <select
-            [ngModel]="queryReviewStatus()"
-            (ngModelChange)="queryReviewStatus.set($event)"
-          >
+          <select [ngModel]="queryReviewStatus()" (ngModelChange)="queryReviewStatus.set($event)">
             <option value="PENDING">PENDING</option>
             <option value="MANUAL_REVIEW">MANUAL_REVIEW</option>
           </select>
@@ -383,37 +340,22 @@
       @if (queryMode() === 'evidence') {
         <label>
           Candidate ID
-          <input
-            [ngModel]="candidateId()"
-            (ngModelChange)="candidateId.set($event)"
-            placeholder="RB11-000040"
-          />
+          <input [ngModel]="candidateId()" (ngModelChange)="candidateId.set($event)" placeholder="RB11-000040" />
         </label>
       }
 
       @if (['top', 'review'].includes(queryMode())) {
         <label>
           Result limit
-          <input
-            type="number"
-            [ngModel]="queryLimit()"
-            (ngModelChange)="queryLimit.set(+$event)"
-          />
+          <input type="number" [ngModel]="queryLimit()" (ngModelChange)="queryLimit.set(+$event)" />
         </label>
       }
 
-      <button
-        class="primary-button"
-        (click)="runQuery()"
-        [disabled]="queryLoading()"
-      >
+      <button class="primary-button" (click)="runQuery()" [disabled]="queryLoading()">
         {{ queryLoading() ? 'Searching...' : 'Run query' }}
       </button>
 
-      <button class="secondary-button" (click)="resetQuery()">
-        Reset
-      </button>
-
+      <button class="secondary-button" (click)="resetQuery()">Reset</button>
     </div>
 
     @if (queryError()) {
@@ -426,8 +368,87 @@
         <pre>{{ result | json }}</pre>
       </div>
     }
-
   </section>
+
+  <!-- KNOWLEDGE GRAPH VISUALIZATION -->
+
+  <section class="panel graph-panel">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">INTERACTIVE VISUALIZATION</span>
+        <h2>Knowledge Graph Visualization</h2>
+        <p>Explore drugs, diseases, adverse effects and their extracted relationships.</p>
+      </div>
+    </div>
+
+    <div class="graph-toolbar">
+      <label>
+        Search node
+        <input
+          [ngModel]="graphSearchTerm()"
+          (ngModelChange)="graphSearchTerm.set($event); searchGraph()"
+          placeholder="Search drug, disease or effect..."
+        />
+      </label>
+
+      <label>
+        Relationship filter
+        <select
+          [ngModel]="graphRelationFilter()"
+          (ngModelChange)="graphRelationFilter.set($event); updateGraph()"
+        >
+          <option value="ALL">All relationships</option>
+          <option value="TREATS">TREATS</option>
+          <option value="CAUSES">CAUSES</option>
+          <option value="INTERACTS_WITH">INTERACTS_WITH</option>
+        </select>
+      </label>
+
+      <button class="secondary-button" (click)="zoomIn()">+</button>
+      <button class="secondary-button" (click)="zoomOut()">−</button>
+      <button class="secondary-button" (click)="fitGraph()">Fit graph</button>
+      <button class="secondary-button" (click)="resetGraph()">Reset</button>
+    </div>
+
+    <div class="graph-legend">
+      <span><i class="legend-dot drug-dot"></i> Drug</span>
+      <span><i class="legend-dot disease-dot"></i> Disease</span>
+      <span><i class="legend-dot effect-dot"></i> Adverse effect</span>
+      <span><i class="legend-line treats-line"></i> TREATS</span>
+      <span><i class="legend-line causes-line"></i> CAUSES</span>
+      <span><i class="legend-line interaction-line"></i> INTERACTS_WITH</span>
+    </div>
+
+    <div class="graph-stats">
+      <div>
+        <strong>{{ graphNodeCount() }}</strong>
+        <span>Visible nodes</span>
+      </div>
+      <div>
+        <strong>{{ graphEdgeCount() }}</strong>
+        <span>Visible edges</span>
+      </div>
+    </div>
+
+    @if (graphError()) {
+      <div class="notice">{{ graphError() }}</div>
+    }
+
+    <div #knowledgeGraph class="knowledge-graph-canvas"></div>
+
+    @if (selectedGraphNode(); as node) {
+      <div class="node-details">
+        <div>
+          <span class="eyebrow">SELECTED NODE</span>
+          <h3>{{ node.label }}</h3>
+          <p>Type: {{ node.type }}</p>
+        </div>
+        <button class="secondary-button" (click)="selectedGraphNode.set(null)">Close</button>
+      </div>
+    }
+  </section>
+
+  <!-- CANDIDATE RECORDS -->
 
   <section class="panel">
     <div class="section-heading">
@@ -439,32 +460,20 @@
     </div>
 
     <div class="filters">
+      <input placeholder="Search drugs, effects or evidence..." [ngModel]="searchTerm()" (ngModelChange)="searchTerm.set($event)" />
 
-      <input
-        placeholder="Search drugs, effects or evidence..."
-        [ngModel]="searchTerm()"
-        (ngModelChange)="searchTerm.set($event)"
-      />
-
-      <select
-        [ngModel]="selectedRelation()"
-        (ngModelChange)="selectedRelation.set($event)"
-      >
+      <select [ngModel]="selectedRelation()" (ngModelChange)="selectedRelation.set($event)">
         <option value="ALL">All relationships</option>
         <option value="TREATS">TREATS</option>
         <option value="CAUSES">CAUSES</option>
         <option value="INTERACTS_WITH">INTERACTS_WITH</option>
       </select>
 
-      <select
-        [ngModel]="selectedStatus()"
-        (ngModelChange)="selectedStatus.set($event)"
-      >
+      <select [ngModel]="selectedStatus()" (ngModelChange)="selectedStatus.set($event)">
         <option value="ALL">All statuses</option>
         <option value="PENDING">PENDING</option>
         <option value="MANUAL_REVIEW">MANUAL_REVIEW</option>
       </select>
-
     </div>
 
     <div class="table-wrapper">
@@ -487,28 +496,26 @@
               <td>{{ item.subject }}</td>
               <td>{{ item.relation }}</td>
               <td>{{ item.object }}</td>
-   <td>
-  <span
-    class="status"
-     [class.status-manual-review]="(item.review_status || item.status || '').toUpperCase() === 'MANUAL_REVIEW'"
-     [class.status-pending]="(item.review_status || item.status || '').toUpperCase() === 'PENDING'"
-     [class.status-annotated]="(item.review_status || item.status || '').toLowerCase() === 'manually_annotated'"
-  >
-    {{ item.review_status }}
-  </span>
-</td>
+              <td>
+                <span class="status"
+                  [ngClass]="{
+                    'status-manual-review': (item.review_status || item['status'] || '').trim().toUpperCase() === 'MANUAL_REVIEW',
+                    'status-pending': (item.review_status || item['status'] || '').trim().toUpperCase() === 'PENDING',
+                    'status-annotated': (item.review_status || item['status'] || '').trim().toLowerCase() === 'manually_annotated'
+                  }">
+                  {{ item.review_status || item['status'] || '—' }}
+                </span>
+              </td>
               <td class="evidence-cell">{{ item.evidence }}</td>
             </tr>
           }
         </tbody>
-
       </table>
     </div>
 
     @if (filteredCandidates().length === 0 && !loading()) {
       <p class="empty-state">No matching records found.</p>
     }
-
   </section>
 
   <footer>

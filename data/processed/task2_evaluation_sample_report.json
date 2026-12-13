@@ -1,0 +1,14 @@
+{
+    "sample_size": 50,
+    "random_seed": 42,
+    "sampling_method": "stratified_random_sampling",
+    "field_counts": {
+        "drug_interactions": 16,
+        "indications_and_usage": 17,
+        "adverse_reactions": 17
+    },
+    "unique_passage_ids": 50,
+    "unique_source_records": 50,
+    "manual_annotation_status": "PENDING",
+    "evaluation_set_used_for_tuning": false
+}
